@@ -11,7 +11,7 @@ async function walkHtml(dir, out = []) {
   for (const e of entries) {
     const full = path.join(dir, e.name);
     if (e.isDirectory()) await walkHtml(full, out);
-    else if (e.name.endsWith('.html')) out.push(full);
+    else if (e.name.endsWith('.html') && !/^google[a-f0-9]+\.html$/i.test(e.name)) out.push(full);
   }
   return out;
 }
