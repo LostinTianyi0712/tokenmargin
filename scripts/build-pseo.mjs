@@ -1436,6 +1436,7 @@ ${sitemapUrls
     'utf8'
   );
   await fs.writeFile(path.join(DIST, 'llms.txt'), llmsLines.join('\n') + '\n', 'utf8');
+  await fs.writeFile(path.join(DIST, '7b9e4c1a8f2d4e60a3c5b1d8e9f04217.txt'), '7b9e4c1a8f2d4e60a3c5b1d8e9f04217', 'utf8');
   await fs.writeFile(
     path.join(DIST, '_headers'),
     [
