@@ -1,0 +1,29 @@
+Parameter,Value,Notes
+Paying_Users,100,Active monthly paid seats
+SaaS_Price_USD,29,Monthly subscription price per seat
+Runs_Per_User_Per_Month,120,Agent tasks per seat per month
+Turns_Per_Run,8,Multi-turn tool/reasoning loops per task
+Input_Tokens_Per_Turn,24000,Average prompt + context tokens per turn
+Output_Tokens_Per_Turn,1200,Average completion tokens per turn
+Prompt_Cache_Hit_Rate,0.75,Fraction of input tokens served from cache (0 to 0.95)
+Input_Rate_Per_1M_USD,1.5,Uncached input price per 1M tokens
+Cache_Read_Per_1M_USD,0.15,Cached read price per 1M tokens
+Output_Rate_Per_1M_USD,7.5,Output price per 1M tokens
+Payment_Pct_Fee,0.039,MoR or PSP percentage fee (e.g. Creem 3.9% = 0.039)
+Payment_Fixed_Fee_USD,0.4,Fixed per-transaction fee in USD
+,,,
+Metric,Formula_Result,Description
+Monthly_Gross_Revenue_USD,=B2*B3,Paying_Users * SaaS_Price_USD
+Monthly_Input_Tokens_M,=(B2*B4*B5*B6)/1000000,Total monthly input tokens in millions
+Monthly_Output_Tokens_M,=(B2*B4*B5*B7)/1000000,Total monthly output tokens in millions
+Effective_Input_Rate_Per_1M,=B9*(1-B8)+B10*B8,Blended input rate after prompt caching
+Monthly_LLM_API_Cost_USD,=B16*B18+B17*B11,Total monthly LLM API spend
+Monthly_Payment_Fees_USD,=B15*B12+B2*B13,Total monthly MoR / payment gateway fees
+Monthly_Net_Gross_Profit_USD,=B15-B19-B20,Revenue minus API & payment fees
+SaaS_Gross_Margin_Pct,=IF(B15>0,B21/B15,0),Format as percentage
+,,,
+Cohort_Multiplier,API_Cost_Per_User_USD,Net_Profit_Per_User_USD
+1x Average User,=B19/B2,=B3-B25-(B3*B12+B13)
+3x Active User,=(B19/B2)*3,=B3-B26-(B3*B12+B13)
+5x Power User,=(B19/B2)*5,=B3-B27-(B3*B12+B13)
+10x Whale / Abuse,=(B19/B2)*10,=B3-B28-(B3*B12+B13)

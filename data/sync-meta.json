@@ -1,0 +1,89 @@
+{
+  "syncedAt": "2026-12-13T05:22:44.688Z",
+  "totalModels": 318,
+  "featuredModels": 48,
+  "providersCount": 51,
+  "modelsWithExactCache": 227,
+  "modelsWithLongContextCliff": 48,
+  "snapshotDaysTracked": 1,
+  "cheapestModel": {
+    "id": "upstage/solar-mini-4-5",
+    "slug": "upstage-solar-mini-4-5",
+    "providerKey": "upstage",
+    "provider": "Upstage",
+    "name": "Solar Mini 4.5",
+    "fullName": "Upstage: Solar Mini 4.5",
+    "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is a step...",
+    "contextLength": 524288,
+    "created": 1795562304,
+    "inputPer1M": 0.01,
+    "outputPer1M": 0.04,
+    "blendedPer1M": 0.0175,
+    "tier": "ultra-value",
+    "hasExactCache": true,
+    "cacheReadPer1M": 0.001,
+    "cacheDiscountPct": 90,
+    "hasExactBatch": false,
+    "batchInputPer1M": 0.005,
+    "batchOutputPer1M": 0.02,
+    "longContextWarning": null,
+    "webSearchPerReq": null,
+    "isPriorityProvider": false
+  },
+  "newestFeatured": [
+    {
+      "id": "openai/gpt-6.3-astra",
+      "provider": "OpenAI",
+      "name": "GPT-6.3 Astra",
+      "inputPer1M": 8,
+      "outputPer1M": 40,
+      "cacheDiscountPct": 95
+    },
+    {
+      "id": "google/gemini-nano-banana-3",
+      "provider": "Google",
+      "name": "Nano Banana 3",
+      "inputPer1M": 1.5,
+      "outputPer1M": 7.5,
+      "cacheDiscountPct": null
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "provider": "Qwen",
+      "name": "Qwen4 35B A3B",
+      "inputPer1M": 0.024,
+      "outputPer1M": 0.144,
+      "cacheDiscountPct": 95
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "provider": "MiniMax",
+      "name": "MiniMax M4",
+      "inputPer1M": 0.8,
+      "outputPer1M": 3.1,
+      "cacheDiscountPct": 94
+    },
+    {
+      "id": "z-ai/glm-5.4",
+      "provider": "Zhipu AI",
+      "name": "GLM 5.4",
+      "inputPer1M": 1.4,
+      "outputPer1M": 4.4,
+      "cacheDiscountPct": 81
+    },
+    {
+      "id": "mistralai/pixtral-large-2502",
+      "provider": "Mistral",
+      "name": "Pixtral Large 2502",
+      "inputPer1M": 2,
+      "outputPer1M": 6,
+      "cacheDiscountPct": null
+    }
+  ],
+  "diff": {
+    "newModelsCount": 0,
+    "priceDropsCount": 0,
+    "newModels": [],
+    "priceDrops": []
+  }
+}

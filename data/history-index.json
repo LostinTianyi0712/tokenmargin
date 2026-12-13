@@ -1,0 +1,222 @@
+{
+  "updatedAt": "2026-12-13T05:22:44.688Z",
+  "snapshotDaysTracked": 1,
+  "firstSnapshotDate": "2026-12-13",
+  "latestSnapshotDate": "2026-12-13",
+  "comparedAgainstDate": "2026-12-13",
+  "tierStats": [
+    {
+      "tier": "ultra-value",
+      "count": 87,
+      "min": 0.0175,
+      "median": 0.1292,
+      "max": 0.29
+    },
+    {
+      "tier": "value",
+      "count": 103,
+      "min": 0.3,
+      "median": 0.585,
+      "max": 1.15
+    },
+    {
+      "tier": "balanced",
+      "count": 76,
+      "min": 1.2,
+      "median": 3,
+      "max": 4.375
+    },
+    {
+      "tier": "frontier",
+      "count": 52,
+      "min": 4.5,
+      "median": 10,
+      "max": 67.5
+    }
+  ],
+  "priceDrops": [],
+  "priceIncreases": [],
+  "newlyDetected": [],
+  "recentReleases": [
+    {
+      "id": "openai/gpt-6.3-astra",
+      "slug": "openai-gpt-6-3-astra",
+      "provider": "OpenAI",
+      "name": "GPT-6.3 Astra",
+      "createdDate": "2026-12-11",
+      "inputPer1M": 8,
+      "outputPer1M": 40,
+      "blendedPer1M": 16,
+      "cacheDiscountPct": 95,
+      "hasPage": true
+    },
+    {
+      "id": "google/gemini-nano-banana-3",
+      "slug": "google-gemini-nano-banana-3",
+      "provider": "Google",
+      "name": "Nano Banana 3",
+      "createdDate": "2026-12-08",
+      "inputPer1M": 1.5,
+      "outputPer1M": 7.5,
+      "blendedPer1M": 3,
+      "cacheDiscountPct": null,
+      "hasPage": true
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "slug": "qwen-qwen4-35b-a3b",
+      "provider": "Qwen",
+      "name": "Qwen4 35B A3B",
+      "createdDate": "2026-12-04",
+      "inputPer1M": 0.024,
+      "outputPer1M": 0.144,
+      "blendedPer1M": 0.054,
+      "cacheDiscountPct": 95,
+      "hasPage": true
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "slug": "minimax-minimax-m4",
+      "provider": "MiniMax",
+      "name": "MiniMax M4",
+      "createdDate": "2026-12-03",
+      "inputPer1M": 0.8,
+      "outputPer1M": 3.1,
+      "blendedPer1M": 1.375,
+      "cacheDiscountPct": 94,
+      "hasPage": true
+    },
+    {
+      "id": "z-ai/glm-5.4",
+      "slug": "z-ai-glm-5-4",
+      "provider": "Zhipu AI",
+      "name": "GLM 5.4",
+      "createdDate": "2026-12-02",
+      "inputPer1M": 1.4,
+      "outputPer1M": 4.4,
+      "blendedPer1M": 2.15,
+      "cacheDiscountPct": 81,
+      "hasPage": true
+    },
+    {
+      "id": "amazon/ergo-1.0",
+      "slug": "amazon-ergo-1-0",
+      "provider": "Amazon",
+      "name": "Amazon Ergo",
+      "createdDate": "2026-12-01",
+      "inputPer1M": 1,
+      "outputPer1M": 3,
+      "blendedPer1M": 1.5,
+      "cacheDiscountPct": 97,
+      "hasPage": false
+    },
+    {
+      "id": "stepfun/step-5",
+      "slug": "stepfun-step-5",
+      "provider": "Stepfun",
+      "name": "Step 5",
+      "createdDate": "2026-11-30",
+      "inputPer1M": 1,
+      "outputPer1M": 2.7,
+      "blendedPer1M": 1.425,
+      "cacheDiscountPct": 90,
+      "hasPage": false
+    },
+    {
+      "id": "inclusionai/lingsante-3.1-air-vl",
+      "slug": "inclusionai-lingsante-3-1-air-vl",
+      "provider": "Inclusionai",
+      "name": "LingSante 3.1 Air VL",
+      "createdDate": "2026-11-26",
+      "inputPer1M": 0.12,
+      "outputPer1M": 0.36,
+      "blendedPer1M": 0.18,
+      "cacheDiscountPct": 80,
+      "hasPage": false
+    },
+    {
+      "id": "inclusionai/ling-3.2-air",
+      "slug": "inclusionai-ling-3-2-air",
+      "provider": "Inclusionai",
+      "name": "Ling 3.2 Air",
+      "createdDate": "2026-11-25",
+      "inputPer1M": 0.5,
+      "outputPer1M": 1,
+      "blendedPer1M": 0.625,
+      "cacheDiscountPct": 90,
+      "hasPage": false
+    },
+    {
+      "id": "upstage/solar-mini-4-5",
+      "slug": "upstage-solar-mini-4-5",
+      "provider": "Upstage",
+      "name": "Solar Mini 4.5",
+      "createdDate": "2026-11-24",
+      "inputPer1M": 0.01,
+      "outputPer1M": 0.04,
+      "blendedPer1M": 0.0175,
+      "cacheDiscountPct": 90,
+      "hasPage": false
+    },
+    {
+      "id": "upstage/solar-pro-4-contributor",
+      "slug": "upstage-solar-pro-4-contributor",
+      "provider": "Upstage",
+      "name": "Solar Pro 4 Contributor",
+      "createdDate": "2026-11-24",
+      "inputPer1M": 0.09,
+      "outputPer1M": 0.36,
+      "blendedPer1M": 0.1575,
+      "cacheDiscountPct": 80,
+      "hasPage": false
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-flash-mopd",
+      "slug": "xiaomi-mimo-v2-6-flash-mopd",
+      "provider": "Xiaomi",
+      "name": "MiMo-V2.6-Flash-MOPD",
+      "createdDate": "2026-11-23",
+      "inputPer1M": 0.5,
+      "outputPer1M": 1,
+      "blendedPer1M": 0.625,
+      "cacheDiscountPct": 90,
+      "hasPage": false
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini",
+      "slug": "thinkingmachines-inkling-2-mini",
+      "provider": "Thinkingmachines",
+      "name": "Inkling 2 Mini",
+      "createdDate": "2026-11-21",
+      "inputPer1M": 0.06,
+      "outputPer1M": 0.24,
+      "blendedPer1M": 0.105,
+      "cacheDiscountPct": 80,
+      "hasPage": false
+    },
+    {
+      "id": "radixark/daisyrose-27b",
+      "slug": "radixark-daisyrose-27b",
+      "provider": "Radixark",
+      "name": "DaisyRose 27B",
+      "createdDate": "2026-11-21",
+      "inputPer1M": 0.15,
+      "outputPer1M": 1.875,
+      "blendedPer1M": 0.5813,
+      "cacheDiscountPct": 75,
+      "hasPage": false
+    },
+    {
+      "id": "mistralai/pixtral-large-2502",
+      "slug": "mistralai-pixtral-large-2502",
+      "provider": "Mistral",
+      "name": "Pixtral Large 2502",
+      "createdDate": "2026-11-20",
+      "inputPer1M": 2,
+      "outputPer1M": 6,
+      "blendedPer1M": 3,
+      "cacheDiscountPct": null,
+      "hasPage": true
+    }
+  ]
+}

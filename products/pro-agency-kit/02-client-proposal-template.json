@@ -1,0 +1,15 @@
+{
+  "agency": "Apex AI Engineering Studio",
+  "client": "Northstar SaaS Corp.",
+  "title": "Q1 Production AI Agent Budget & 80/20 Model Routing Proposal",
+  "color": "#2563eb",
+  "users": 150,
+  "price": 39,
+  "runs": 140,
+  "turns": 8,
+  "inTokens": 24000,
+  "outTokens": 1200,
+  "cachePct": 75,
+  "useBatch": false,
+  "paymentId": "creem"
+}

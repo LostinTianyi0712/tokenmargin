@@ -1,0 +1,17 @@
+{
+  "name": "tokenmargin",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Automated pSEO AI Agent API Cost & SaaS Margin Calculator Engine",
+  "scripts": {
+    "sync": "node --use-system-ca scripts/sync-models.mjs",
+    "build": "node scripts/build-pseo.mjs",
+    "distribute": "node scripts/generate-distribution.mjs",
+    "pipeline": "npm run sync && npm run build && npm run distribute",
+    "verify": "node scripts/verify-site.mjs",
+    "preview": "node scripts/preview-server.mjs"
+  },
+  "engines": {
+    "node": ">=22.15.0"
+  }
+}

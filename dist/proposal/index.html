@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Cost &amp; SaaS Margin Client Proposal PDF Generator | TokenMargin</title>
+  <meta name="description" content="Build white-label A4 PDF LLM budget proposals with 5x power-user stress tests and 80/20 model routing savings tables." />
+  <link rel="canonical" href="https://tokenmargin.pages.dev/proposal/" />
+  <meta property="og:title" content="AI Cost &amp; SaaS Margin Client Proposal PDF Generator | TokenMargin" />
+  <meta property="og:description" content="Build white-label A4 PDF LLM budget proposals with 5x power-user stress tests and 80/20 model routing savings tables." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tokenmargin.pages.dev/proposal/" />
+  <link rel="stylesheet" href="/assets/style.css" />
+  
+  
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">TM</span>
+        <span>TokenMargin</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/#calculator" data-i18n="nav.calc">Calculator</a>
+        <a href="/price-drops/" data-i18n="nav.radar">Price Radar</a>
+        <a href="/proposal/" data-i18n="nav.proposal">Client PDF Studio</a>
+        <a href="/#comparisons" data-i18n="nav.compare">Comparisons</a>
+        <a href="/#workflows" data-i18n="nav.workflows">Agent Budgets</a>
+        <a href="/saas-margin/" data-i18n="nav.saas">SaaS &amp; MoR</a>
+      </nav>
+      <div class="header-right">
+        <select id="lang-switch" class="lang-switch" aria-label="Language">
+          <option value="en">EN · English</option>
+<option value="zh">简体中文</option>
+<option value="zh-TW">繁體中文</option>
+<option value="ja">日本語</option>
+<option value="ko">한국어</option>
+<option value="es">Español</option>
+<option value="de">Deutsch</option>
+<option value="fr">Français</option>
+        </select>
+        <span class="badge badge-green">Synced 2026-12-13</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <section class="hero no-print">
+      <div class="breadcrumb"><a href="/">Home</a> / Client Proposal PDF Studio</div>
+      <div class="hero-meta">
+        <span class="badge badge-blue">A4 Print-Ready PDF Generator</span>
+        <span id="pro-status-badge" class="badge badge-green">100% FREE · NO WATERMARK</span>
+      </div>
+      <h1 data-i18n="prop.title">Free White-Label AI Cost &amp; SaaS Margin Proposal Studio</h1>
+      <p class="lead" data-i18n="prop.lead">
+        Generate an executive-ready, watermark-free A4 PDF budget &amp; 5x power-user stress-test proposal for your client or board. Completely free, zero sign-up, runs 100% locally in your browser.
+      </p>
+    </section>
+
+    <div id="tm-proposal-studio" class="proposal-layout">
+      <div class="card no-print">
+        <h3 style="margin:0 0 12px" data-i18n="prop.s1">1. Branding &amp; White-Label</h3>
+        <div class="field">
+          <label for="prop-agency" data-i18n="prop.agency">Your Agency / Company Name</label>
+          <input id="prop-agency" type="text" value="Apex AI Engineering" />
+        </div>
+        <div class="field">
+          <label for="prop-client" data-i18n="prop.client">Client / Stakeholder Name</label>
+          <input id="prop-client" type="text" value="Acme SaaS Inc." />
+        </div>
+        <div class="field">
+          <label for="prop-title" data-i18n="prop.docTitle">Proposal Title</label>
+          <input id="prop-title" type="text" value="AI Agent Unit Economics & Monthly API Budget" />
+        </div>
+        <div class="field">
+          <label for="prop-color" data-i18n="prop.color">Brand Accent Color</label>
+          <input id="prop-color" type="color" value="#2563eb" />
+        </div>
+
+        <hr style="border:none;border-top:1px solid var(--border);margin:16px 0" />
+        <h3 style="margin:0 0 12px" data-i18n="prop.s2">2. Workload Parameters</h3>
+        <div class="field">
+          <label for="prop-model">Primary LLM Model</label>
+          <select id="prop-model"></select>
+        </div>
+        <div class="field">
+          <label for="prop-pay">Payment / MoR Provider</label>
+          <select id="prop-pay"></select>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="prop-users">Users</label><input id="prop-users" type="number" min="1" value="100" /></div>
+          <div class="field"><label for="prop-price">SaaS $/mo</label><input id="prop-price" type="number" min="0" value="29" /></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="prop-runs">Runs/User/Mo</label><input id="prop-runs" type="number" min="1" value="120" /></div>
+          <div class="field"><label for="prop-turns">Turns/Run</label><input id="prop-turns" type="number" min="1" value="8" /></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="prop-in">In Tok/Turn</label><input id="prop-in" type="number" min="100" value="24000" /></div>
+          <div class="field"><label for="prop-out">Out Tok/Turn</label><input id="prop-out" type="number" min="50" value="1200" /></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="prop-cache">Cache Hit %</label><input id="prop-cache" type="number" min="0" max="95" value="75" /></div>
+          <div class="field" style="display:flex;align-items:flex-end;padding-bottom:8px">
+            <label style="margin:0;gap:8px;cursor:pointer"><input id="prop-batch" type="checkbox" /> Batch API (-50%)</label>
+          </div>
+        </div>
+
+        <hr style="border:none;border-top:1px solid var(--border);margin:16px 0" />
+        <h3 style="margin:0 0 8px" data-i18n="prop.s3">3. Export Free White-Label PDF</h3>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <button type="button" id="btn-print-pdf" class="btn btn-dark" data-i18n="prop.print">Print / Save as A4 PDF (Free)</button>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+            <button type="button" id="btn-download-json" class="btn btn-outline" data-i18n="prop.export">Export JSON</button>
+            <button type="button" id="btn-import-json" class="btn btn-outline" data-i18n="prop.import">Import JSON</button>
+            <input id="prop-import-file" type="file" accept="application/json" style="display:none" />
+          </div>
+        </div>
+        <div style="margin-top:14px;padding:12px;border-radius:8px;background:var(--surface-muted);border:1px solid var(--border);font-size:0.8rem;color:var(--text-muted)">
+          <strong data-i18n="prop.stack">Recommended Production Stack:</strong>
+          <div style="display:flex;flex-direction:column;gap:6px;margin-top:8px">
+            <a class="btn btn-primary" href="https://openrouter.ai/?utm_source=tokenmargin" data-track="proposal-aff-openrouter" target="_blank" rel="noopener sponsored">Route Models Cheaper &rarr;</a>
+            <a class="btn btn-outline" href="https://www.creem.io/?utm_source=tokenmargin" data-track="proposal-aff-creem" target="_blank" rel="noopener sponsored">Switch to Lower MoR Fees &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <article class="proposal-sheet">
+        <div id="doc-header" class="proposal-header">
+          <div>
+            <div id="doc-agency" style="font-weight:800;font-size:0.95rem;text-transform:uppercase;letter-spacing:0.06em">Apex AI Engineering</div>
+            <h2 id="doc-title" style="margin:6px 0 4px;font-size:1.55rem;letter-spacing:-0.02em">AI Agent Unit Economics &amp; Monthly API Budget</h2>
+            <div id="doc-client" style="font-size:0.86rem;color:var(--text-muted)">Prepared for: Acme SaaS Inc.</div>
+          </div>
+          <span class="badge badge-green">Live Rates · 2026-12-13</span>
+        </div>
+
+        <div class="grid-4" style="margin-bottom:20px">
+          <div class="kpi"><div class="kpi-label">Gross Revenue</div><div class="kpi-value mono" id="doc-k-rev">$0</div></div>
+          <div class="kpi"><div class="kpi-label">LLM API Spend</div><div class="kpi-value mono" id="doc-k-api">$0</div></div>
+          <div class="kpi"><div class="kpi-label">Payment Fees</div><div class="kpi-value mono" id="doc-k-pay">$0</div></div>
+          <div class="kpi"><div class="kpi-label">Net Margin</div><div class="kpi-value mono" id="doc-k-margin">0%</div></div>
+        </div>
+
+        <div style="padding:12px 14px;background:var(--surface-muted);border-radius:8px;font-size:0.86rem;margin-bottom:22px">
+          <strong>Selected Stack:</strong> <span id="doc-model-summary">—</span>
+        </div>
+
+        <h3 style="margin:0 0 10px;font-size:1.05rem">1. Cohort Stress-Test (Average vs. Heavy Power Users)</h3>
+        <div class="table-wrap" style="margin-bottom:22px">
+          <table>
+            <thead>
+              <tr><th>Usage Tier</th><th>API Cost / User</th><th>Pay Fee / User</th><th>Net Profit / User</th><th>Margin</th><th>Status</th></tr>
+            </thead>
+            <tbody id="doc-stress-rows"></tbody>
+          </table>
+        </div>
+
+        <h3 style="margin:0 0 10px;font-size:1.05rem">2. Recommended 80/20 Hybrid Routing Cost-Down Options</h3>
+        <p style="margin:0 0 10px;font-size:0.84rem;color:var(--text-muted)">
+          Routing 80% of deterministic/extraction turns to a lower-cost model while retaining the primary model for complex reasoning preserves output quality while expanding margin:
+        </p>
+        <div class="table-wrap" style="margin-bottom:22px">
+          <table>
+            <thead>
+              <tr><th>Proposed 80/20 Cascade</th><th>New Monthly API Spend</th><th>Projected Margin</th><th>Annual Savings</th></tr>
+            </thead>
+            <tbody id="doc-alt-rows"></tbody>
+          </table>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px;padding-top:18px;border-top:1px solid var(--border);font-size:0.82rem;color:var(--text-soft)">
+          <div><strong>Prepared By:</strong> ___________________________</div>
+          <div><strong>Client Approval:</strong> ________________________</div>
+        </div>
+
+        <div id="doc-watermark" class="proposal-watermark hidden">
+          <span>Generated via TokenMargin (https://tokenmargin.pages.dev)</span>
+          <span>100% Free White-Label Export</span>
+        </div>
+      </article>
+    </div>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div style="max-width:740px">
+        <strong>TokenMargin</strong> — AI Agent API Cost, Prompt Caching &amp; SaaS Unit Economics Calculator
+        <div style="margin-top:4px">API rates are synced daily from live provider feeds (OpenRouter unified catalog). Direct enterprise contracts, regional tiers, or custom cached-write fees may vary—always verify final rates on your provider billing dashboard.</div>
+        <div style="margin-top:6px;font-size:0.78rem;color:var(--text-soft)">Affiliate &amp; Editorial Disclosure: TokenMargin is free and reader-supported. Some outbound partner links (OpenRouter, Helicone, Creem, RunPod) earn a referral commission at zero extra cost to you. Rankings and unit-economics math are strictly algorithmic and never pay-to-play.</div>
+      </div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap">
+        <a href="/price-drops/" data-i18n="nav.radar">Price Drop Radar</a>
+        <a href="/proposal/" data-i18n="nav.proposal">Client PDF Studio</a>
+        <a href="/saas-margin/" data-i18n="nav.saas">SaaS Margin &amp; MoR</a>
+        <a href="/legal/#terms" data-i18n="footer.terms">Terms</a>
+        <a href="/legal/#privacy" data-i18n="footer.privacy">Privacy</a>
+        <a href="/legal/#disclosure" data-i18n="footer.disclosure">Disclosure</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/i18n.js" defer></script>
+  <script src="/assets/app.js" defer></script>
+  
+</body>
+</html>

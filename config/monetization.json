@@ -1,0 +1,137 @@
+{
+  "site": {
+    "name": "TokenMargin",
+    "tagline": "AI Agent API Cost, Prompt Caching & SaaS Unit Economics Calculator",
+    "domain": "https://tokenmargin.pages.dev",
+    "contactEmail": "hello@tokenmargin.pages.dev",
+    "lastUpdatedNote": "Pricing synced daily from live model provider feeds with historical archive."
+  },
+  "analytics": {
+    "cloudflareBeaconToken": ""
+  },
+  "disclosure": {
+    "affiliateNotice": "Affiliate & Editorial Disclosure: TokenMargin is free and reader-supported. Some outbound partner links (OpenRouter, Helicone, Creem, RunPod) earn a referral commission at zero extra cost to you. Rankings and unit-economics math are strictly algorithmic and never pay-to-play.",
+    "pricingDisclaimer": "API rates are synced daily from live provider feeds (OpenRouter unified catalog). Direct enterprise contracts, regional tiers, or custom cached-write fees may vary—always verify final rates on your provider billing dashboard."
+  },
+  "sisterSite": {
+    "name": "MoRSwitch",
+    "url": "https://morswitch.pages.dev",
+    "tagline": "Comparing Creem, Paddle, Polar, Dodo & Stripe fees? Run a full MoR & Lemon Squeezy migration audit on MoRSwitch."
+  },
+  "newsletter": {
+    "enabled": true,
+    "title": "Get Weekly LLM Price Drop & New Model Margin Alerts",
+    "description": "One concise Friday email: which flagship models cut prices, new long-context cliffs to avoid, and the highest-margin routing pairs. Zero fluff.",
+    "formAction": "",
+    "placeholder": "founder@company.com",
+    "buttonText": "Subscribe Free"
+  },
+  "ads": {
+    "enabled": false,
+    "adsenseClientId": "ca-pub-XXXXXXXXXXXXXXXX",
+    "sponsorSlot": {
+      "enabled": false,
+      "badge": "SPONSORED SLOT",
+      "title": "Reach AI Founders & CTOs Budgeting Production LLM Spend",
+      "description": "Feature your inference cloud, observability proxy, or MoR billing tool across 90+ live model cost & SaaS margin pages.",
+      "ctaText": "Book Sponsor Slot ($299/mo)",
+      "ctaUrl": "mailto:hello@tokenmargin.example.com?subject=TokenMargin%20Sponsor%20Slot"
+    }
+  },
+  "proExport": {
+    "enabled": false,
+    "productName": "TokenMargin White-Label Client Proposal Generator",
+    "priceLabel": "100% Free",
+    "checkoutUrl": "",
+    "demoUnlockHint": "",
+    "features": [
+      "100% Free White-Label A4 Client PDF Proposals (custom agency name, client name & brand color)",
+      "Zero watermark, zero login, zero paywall — instant JSON Import/Export presets",
+      "P95 / 5x Power-User Margin Stress-Test & 80/20 Model Cascade Savings Table"
+    ]
+  },
+  "affiliates": [
+    {
+      "id": "openrouter",
+      "category": "routing",
+      "name": "OpenRouter Unified Gateway",
+      "badge": "400+ Models · 1 API Key",
+      "commissionNote": "Swap to partner/ref URL or sponsored placement",
+      "description": "Implement two-tier model cascading and automatic provider fallback without maintaining separate SDKs.",
+      "ctaText": "Route Models Cheaper",
+      "url": "https://openrouter.ai/?utm_source=tokenmargin"
+    },
+    {
+      "id": "helicone",
+      "category": "observability",
+      "name": "Helicone LLM Cost Observability",
+      "badge": "Production Margin Guard",
+      "commissionNote": "Replace with partner referral link",
+      "description": "Track real-time per-user token spend, cache hit ratios, and runaway agent loops in production with 1 line of code.",
+      "ctaText": "Monitor Live Token Spend",
+      "url": "https://www.helicone.ai/?utm_source=tokenmargin"
+    },
+    {
+      "id": "creem",
+      "category": "billing",
+      "name": "Creem (Merchant of Record)",
+      "badge": "3.9% + $0.40 · 0% Intl Fee",
+      "commissionNote": "Replace with your Creem partner referral URL",
+      "description": "Protect low-ticket AI SaaS margins with flat global MoR billing and automated tax compliance in 50+ countries.",
+      "ctaText": "Switch to Lower MoR Fees",
+      "url": "https://www.creem.io/?utm_source=tokenmargin"
+    },
+    {
+      "id": "runpod",
+      "category": "compute",
+      "name": "RunPod Serverless GPU Cloud",
+      "badge": "High-Volume Self-Hosting",
+      "commissionNote": "Replace with your RunPod / cloud GPU affiliate link",
+      "description": "Once monthly API bills cross $5K+, benchmark serverless open-weight inference to slash per-token COGS.",
+      "ctaText": "Estimate Self-Hosted GPUs",
+      "url": "https://www.runpod.io/?utm_source=tokenmargin"
+    }
+  ],
+  "paymentProviders": [
+    {
+      "id": "creem",
+      "name": "Creem (MoR)",
+      "percentFee": 0.039,
+      "fixedFee": 0.40,
+      "handlesGlobalTax": true,
+      "note": "3.9% + $0.40 all-in MoR (0% intl surcharge)"
+    },
+    {
+      "id": "paddle",
+      "name": "Paddle (MoR)",
+      "percentFee": 0.05,
+      "fixedFee": 0.50,
+      "handlesGlobalTax": true,
+      "note": "5.0% + $0.50 all-in global MoR & B2B invoicing"
+    },
+    {
+      "id": "polar_pro",
+      "name": "Polar.sh Pro (MoR)",
+      "percentFee": 0.0455,
+      "fixedFee": 0.40,
+      "handlesGlobalTax": true,
+      "note": "3.8%+$0.40 + 50% intl blend (+1.5%) + $20/mo plan"
+    },
+    {
+      "id": "dodo",
+      "name": "Dodo Payments (MoR)",
+      "percentFee": 0.0525,
+      "fixedFee": 0.40,
+      "handlesGlobalTax": true,
+      "note": "4%+$0.40 + 0.5% sub + 50% intl blend (+1.5%)"
+    },
+    {
+      "id": "stripe_global",
+      "name": "Stripe (Global + Billing + Tax)",
+      "percentFee": 0.056,
+      "fixedFee": 0.30,
+      "handlesGlobalTax": false,
+      "note": "2.9%+$0.30 + ~1.5% intl + 0.7% Billing + 0.5% Tax (you file)"
+    }
+  ]
+}

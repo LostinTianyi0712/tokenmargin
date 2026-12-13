@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "ai-coding-agent",
+    "title": "Autonomous AI Coding Agent",
+    "shortTitle": "Coding Agent",
+    "category": "Developer Tools",
+    "description": "Multi-turn code editing agent with large repo context, tool-calling loops, and high prompt cache reuse across turns.",
+    "defaults": {
+      "users": 100,
+      "runsPerUserPerMonth": 120,
+      "turnsPerRun": 8,
+      "inputTokensPerTurn": 24000,
+      "outputTokensPerTurn": 1200,
+      "cacheHitRate": 0.75,
+      "useBatch": false,
+      "saasPrice": 29
+    },
+    "recommendedTier": "balanced",
+    "tips": [
+      "Enable prompt caching for repository maps and system instructions — coding agents routinely hit 70%–85% cache read rates.",
+      "Use a Frontier model for planning/architecture and route boilerplate edits or test generation to a Value Flash model.",
+      "Watch long-context price cliffs (often >200k–272k tokens) where input rates double automatically."
+    ]
+  },
+  {
+    "slug": "rag-customer-support",
+    "title": "RAG Customer Support Chatbot",
+    "shortTitle": "RAG Support Bot",
+    "category": "Customer Support",
+    "description": "24/7 B2B helpdesk agent retrieving policy docs, order status, and ticket history per customer message.",
+    "defaults": {
+      "users": 250,
+      "runsPerUserPerMonth": 40,
+      "turnsPerRun": 3,
+      "inputTokensPerTurn": 5500,
+      "outputTokensPerTurn": 450,
+      "cacheHitRate": 0.55,
+      "useBatch": false,
+      "saasPrice": 49
+    },
+    "recommendedTier": "value",
+    "tips": [
+      "Keep static product knowledge base prefixes at the top of the prompt to maximize cross-session cache hits.",
+      "Value-tier models typically resolve 85%+ of Tier-1 tickets at 1/10th the cost of frontier models.",
+      "Set strict max_output_tokens (500–700) to prevent verbose answers from inflating completion spend."
+    ]
+  },
+  {
+    "slug": "programmatic-seo-engine",
+    "title": "Programmatic SEO Content Pipeline (10,000 Pages)",
+    "shortTitle": "pSEO Pipeline",
+    "category": "Growth & Marketing",
+    "description": "High-volume structured page generation, FAQ synthesis, metadata enrichment, and quality auditing using asynchronous queues.",
+    "defaults": {
+      "users": 10,
+      "runsPerUserPerMonth": 1000,
+      "turnsPerRun": 2,
+      "inputTokensPerTurn": 3500,
+      "outputTokensPerTurn": 2200,
+      "cacheHitRate": 0.60,
+      "useBatch": true,
+      "saasPrice": 79
+    },
+    "recommendedTier": "value",
+    "tips": [
+      "Always use Batch APIs for programmatic SEO pipelines — you get an instant ~50% discount when 24h turnaround is acceptable.",
+      "Generate structural tables & facts deterministically via code/APIs, reserving LLM output tokens strictly for unique synthesis.",
+      "Pair a cheap model for draft generation with a balanced model solely for final QA scoring."
+    ]
+  },
+  {
+    "slug": "pdf-contract-analyzer",
+    "title": "Legal & Financial PDF Document Analyzer",
+    "shortTitle": "PDF Analyzer",
+    "category": "Enterprise / LegalTech",
+    "description": "Ingesting 50–150 page contracts, SEC filings, or invoices to extract structured JSON clauses and risk flags.",
+    "defaults": {
+      "users": 80,
+      "runsPerUserPerMonth": 25,
+      "turnsPerRun": 3,
+      "inputTokensPerTurn": 65000,
+      "outputTokensPerTurn": 2000,
+      "cacheHitRate": 0.65,
+      "useBatch": false,
+      "saasPrice": 99
+    },
+    "recommendedTier": "balanced",
+    "tips": [
+      "When users ask multiple follow-up questions on the same uploaded PDF, prompt caching slashes repeated document ingestion costs by up to 90%.",
+      "Pre-chunk and OCR documents outside the LLM to strip redundant headers, footers, and whitespace tokens.",
+      "Price by seat + document credit caps to protect gross margins from 500-page enterprise uploads."
+    ]
+  },
+  {
+    "slug": "ai-sdr-lead-enrichment",
+    "title": "AI SDR & B2B Lead Enrichment Agent",
+    "shortTitle": "AI SDR Agent",
+    "category": "Sales Automation",
+    "description": "Researching prospect websites, scoring ICP fit, and drafting personalized outbound sequences at scale.",
+    "defaults": {
+      "users": 50,
+      "runsPerUserPerMonth": 500,
+      "turnsPerRun": 2,
+      "inputTokensPerTurn": 4000,
+      "outputTokensPerTurn": 600,
+      "cacheHitRate": 0.40,
+      "useBatch": true,
+      "saasPrice": 79
+    },
+    "recommendedTier": "value",
+    "tips": [
+      "Enrichment and lead scoring do not need real-time streaming — batch processing cuts compute bills in half.",
+      "Use ultra-value models for HTML-to-JSON company extraction and reserve mid-tier models for the final email copy."
+    ]
+  },
+  {
+    "slug": "meeting-transcript-summarizer",
+    "title": "Meeting Recorder & Action-Item Summarizer",
+    "shortTitle": "Meeting Summarizer",
+    "category": "Productivity SaaS",
+    "description": "Turning 45-minute call transcripts into executive summaries, CRM updates, and follow-up drafts.",
+    "defaults": {
+      "users": 300,
+      "runsPerUserPerMonth": 35,
+      "turnsPerRun": 1,
+      "inputTokensPerTurn": 12000,
+      "outputTokensPerTurn": 1000,
+      "cacheHitRate": 0.15,
+      "useBatch": false,
+      "saasPrice": 19
+    },
+    "recommendedTier": "value",
+    "tips": [
+      "Every meeting transcript is unique, so cache hit rates are low — raw input token price matters most here.",
+      "At a $19/mo retail price, payment fees (~$1.15–$1.45) plus heavy daily callers can compress margins fast if you default to frontier models."
+    ]
+  },
+  {
+    "slug": "ecommerce-catalog-localizer",
+    "title": "E-Commerce Multilingual Catalog Translator",
+    "shortTitle": "Catalog Localizer",
+    "category": "Cross-Border Commerce",
+    "description": "Translating and SEO-optimizing thousands of product listings, specs, and reviews across 10+ languages.",
+    "defaults": {
+      "users": 40,
+      "runsPerUserPerMonth": 800,
+      "turnsPerRun": 1,
+      "inputTokensPerTurn": 1800,
+      "outputTokensPerTurn": 1600,
+      "cacheHitRate": 0.50,
+      "useBatch": true,
+      "saasPrice": 59
+    },
+    "recommendedTier": "ultra-value",
+    "tips": [
+      "Store brand glossaries and tone-of-voice rules in the cached system prompt prefix.",
+      "Batch API + high-efficiency multilingual models (e.g., Qwen / DeepSeek / Gemini Flash) deliver >90% gross margins."
+    ]
+  },
+  {
+    "slug": "deep-research-multi-agent",
+    "title": "Deep Research Multi-Agent Analyst",
+    "shortTitle": "Deep Research Agent",
+    "category": "Intelligence & Research",
+    "description": "Planner + Researcher + Synthesizer agent loop executing 12+ reasoning turns per comprehensive market report.",
+    "defaults": {
+      "users": 60,
+      "runsPerUserPerMonth": 30,
+      "turnsPerRun": 12,
+      "inputTokensPerTurn": 18000,
+      "outputTokensPerTurn": 1800,
+      "cacheHitRate": 0.70,
+      "useBatch": false,
+      "saasPrice": 49
+    },
+    "recommendedTier": "frontier",
+    "tips": [
+      "Multi-turn research agents are the #1 cause of surprise API bills — simulate 12+ turns before launching unlimited plans.",
+      "Split roles: cheap models summarize raw web pages, while only the final synthesis turn invokes a Frontier reasoning model."
+    ]
+  }
+]
