@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-13T05:22:44.688Z",
+  "syncedAt": "2026-12-14T10:08:02.988Z",
   "totalModels": 318,
   "featuredModels": 48,
   "providersCount": 51,
-  "modelsWithExactCache": 227,
+  "modelsWithExactCache": 226,
   "modelsWithLongContextCliff": 48,
-  "snapshotDaysTracked": 1,
+  "snapshotDaysTracked": 2,
   "cheapestModel": {
     "id": "upstage/solar-mini-4-5",
     "slug": "upstage-solar-mini-4-5",
@@ -82,8 +82,39 @@
   ],
   "diff": {
     "newModelsCount": 0,
-    "priceDropsCount": 0,
+    "priceDropsCount": 3,
     "newModels": [],
-    "priceDrops": []
+    "priceDrops": [
+      {
+        "id": "nvidia/nemotron-3.5-lightning",
+        "slug": "nvidia-nemotron-3-5-lightning",
+        "name": "Nemotron 3.5 Lightning",
+        "provider": "NVIDIA",
+        "oldBlended": 0.0775,
+        "newBlended": 0.0375,
+        "dropPct": 52,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "meta/muse-glimmer-30b",
+        "slug": "meta-muse-glimmer-30b",
+        "name": "Muse Glimmer 30B",
+        "provider": "Meta",
+        "oldBlended": 0.525,
+        "newBlended": 0.3225,
+        "dropPct": 39,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "reflection/beam-1.0-501b-a23b",
+        "slug": "reflection-beam-1-0-501b-a23b",
+        "name": "Beam 1.0 501B A23B",
+        "provider": "Reflection",
+        "oldBlended": 0.475,
+        "newBlended": 0.4375,
+        "dropPct": 8,
+        "sinceDate": "2026-12-13"
+      }
+    ]
   }
 }

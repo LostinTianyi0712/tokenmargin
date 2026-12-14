@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-13T05:22:44.688Z",
-  "snapshotDaysTracked": 1,
+  "updatedAt": "2026-12-14T10:08:02.988Z",
+  "snapshotDaysTracked": 2,
   "firstSnapshotDate": "2026-12-13",
-  "latestSnapshotDate": "2026-12-13",
+  "latestSnapshotDate": "2026-12-14",
   "comparedAgainstDate": "2026-12-13",
   "tierStats": [
     {
       "tier": "ultra-value",
       "count": 87,
       "min": 0.0175,
-      "median": 0.1292,
+      "median": 0.1312,
       "max": 0.29
     },
     {
       "tier": "value",
-      "count": 103,
+      "count": 102,
       "min": 0.3,
-      "median": 0.585,
+      "median": 0.59,
       "max": 1.15
     },
     {
       "tier": "balanced",
-      "count": 76,
+      "count": 77,
       "min": 1.2,
       "median": 3,
       "max": 4.375
@@ -34,8 +34,110 @@
       "max": 67.5
     }
   ],
-  "priceDrops": [],
-  "priceIncreases": [],
+  "priceDrops": [
+    {
+      "id": "nvidia/nemotron-3.5-lightning",
+      "slug": "nvidia-nemotron-3-5-lightning",
+      "name": "Nemotron 3.5 Lightning",
+      "provider": "NVIDIA",
+      "oldBlended": 0.0775,
+      "newBlended": 0.0375,
+      "dropPct": 52,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "meta/muse-glimmer-30b",
+      "slug": "meta-muse-glimmer-30b",
+      "name": "Muse Glimmer 30B",
+      "provider": "Meta",
+      "oldBlended": 0.525,
+      "newBlended": 0.3225,
+      "dropPct": 39,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "reflection/beam-1.0-501b-a23b",
+      "slug": "reflection-beam-1-0-501b-a23b",
+      "name": "Beam 1.0 501B A23B",
+      "provider": "Reflection",
+      "oldBlended": 0.475,
+      "newBlended": 0.4375,
+      "dropPct": 8,
+      "sinceDate": "2026-12-13"
+    }
+  ],
+  "priceIncreases": [
+    {
+      "id": "qwen/qwen3.8-27b",
+      "slug": "qwen-qwen3-8-27b",
+      "name": "Qwen3.8 27B",
+      "provider": "Qwen",
+      "oldBlended": 0.535,
+      "newBlended": 1.087,
+      "risePct": 103,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "qwen/qwen3.7-plus",
+      "slug": "qwen-qwen3-7-plus",
+      "name": "Qwen3.7 Plus",
+      "provider": "Qwen",
+      "oldBlended": 0.3858,
+      "newBlended": 0.56,
+      "risePct": 45,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "qwen/qwen3.6-27b",
+      "slug": "qwen-qwen3-6-27b",
+      "name": "Qwen3.6 27B",
+      "provider": "Qwen",
+      "oldBlended": 0.7943,
+      "newBlended": 1.04,
+      "risePct": 31,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "z-ai/glm-5.1",
+      "slug": "z-ai-glm-5-1",
+      "name": "GLM 5.1",
+      "provider": "Zhipu AI",
+      "oldBlended": 1.443,
+      "newBlended": 2.15,
+      "risePct": 49,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "slug": "google-gemma-4-26b-a4b-it",
+      "name": "Gemma 4 26B A4B",
+      "provider": "Google",
+      "oldBlended": 0.1013,
+      "newBlended": 0.135,
+      "risePct": 33,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "qwen/qwen3.5-397b-a17b",
+      "slug": "qwen-qwen3-5-397b-a17b",
+      "name": "Qwen3.5 397B A17B",
+      "provider": "Qwen",
+      "oldBlended": 1.087,
+      "newBlended": 1.35,
+      "risePct": 24,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini",
+      "slug": "thinkingmachines-inkling-2-mini",
+      "name": "Inkling 2 Mini",
+      "provider": "Thinkingmachines",
+      "oldBlended": 0.105,
+      "newBlended": 0.1312,
+      "risePct": 25,
+      "sinceDate": "2026-12-13"
+    }
+  ],
   "newlyDetected": [],
   "recentReleases": [
     {
@@ -188,9 +290,9 @@
       "provider": "Thinkingmachines",
       "name": "Inkling 2 Mini",
       "createdDate": "2026-11-21",
-      "inputPer1M": 0.06,
-      "outputPer1M": 0.24,
-      "blendedPer1M": 0.105,
+      "inputPer1M": 0.075,
+      "outputPer1M": 0.3,
+      "blendedPer1M": 0.1312,
       "cacheDiscountPct": 80,
       "hasPage": false
     },
