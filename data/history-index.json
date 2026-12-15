@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-14T17:47:50.347Z",
-  "snapshotDaysTracked": 2,
+  "updatedAt": "2026-12-15T04:10:30.528Z",
+  "snapshotDaysTracked": 3,
   "firstSnapshotDate": "2026-12-13",
-  "latestSnapshotDate": "2026-12-14",
+  "latestSnapshotDate": "2026-12-15",
   "comparedAgainstDate": "2026-12-13",
   "tierStats": [
     {
       "tier": "ultra-value",
       "count": 88,
       "min": 0.0175,
-      "median": 0.1312,
+      "median": 0.13,
       "max": 0.29
     },
     {
@@ -41,18 +41,8 @@
       "name": "DeepSeek V4.1 Flash 1017",
       "provider": "DeepSeek",
       "oldBlended": 0.2625,
-      "newBlended": 0.0845,
-      "dropPct": 68,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "minimax/minimax-m3.1-flash",
-      "slug": "minimax-minimax-m3-1-flash",
-      "name": "MiniMax M3.1 Flash",
-      "provider": "MiniMax",
-      "oldBlended": 0.2625,
-      "newBlended": 0.1312,
-      "dropPct": 50,
+      "newBlended": 0.152,
+      "dropPct": 42,
       "sinceDate": "2026-12-13"
     },
     {
@@ -63,6 +53,16 @@
       "oldBlended": 0.525,
       "newBlended": 0.3225,
       "dropPct": 39,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "slug": "z-ai-glm-5-3-flash",
+      "name": "GLM 5.3 Flash",
+      "provider": "Zhipu AI",
+      "oldBlended": 0.1155,
+      "newBlended": 0.0775,
+      "dropPct": 33,
       "sinceDate": "2026-12-13"
     },
     {
@@ -86,6 +86,16 @@
       "sinceDate": "2026-12-13"
     },
     {
+      "id": "deepseek/deepseek-v4-pro",
+      "slug": "deepseek-deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro 0423",
+      "provider": "DeepSeek",
+      "oldBlended": 1.044,
+      "newBlended": 0.8874,
+      "dropPct": 15,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "openai/gpt-5.6-sol",
       "slug": "openai-gpt-5-6-sol",
       "name": "GPT-5.6 Sol",
@@ -93,36 +103,6 @@
       "oldBlended": 12.38,
       "newBlended": 11.25,
       "dropPct": 9,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro",
-      "slug": "deepseek-deepseek-v4-pro",
-      "name": "DeepSeek V4 Pro 0423",
-      "provider": "DeepSeek",
-      "oldBlended": 1.044,
-      "newBlended": 0.9624,
-      "dropPct": 8,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "reflection/beam-1.0-501b-a23b",
-      "slug": "reflection-beam-1-0-501b-a23b",
-      "name": "Beam 1.0 501B A23B",
-      "provider": "Reflection",
-      "oldBlended": 0.475,
-      "newBlended": 0.4375,
-      "dropPct": 8,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "qwen/qwen3.5-9b",
-      "slug": "qwen-qwen3-5-9b",
-      "name": "Qwen3.5-9B",
-      "provider": "Qwen",
-      "oldBlended": 0.095,
-      "newBlended": 0.0882,
-      "dropPct": 7,
       "sinceDate": "2026-12-13"
     }
   ],
@@ -173,8 +153,8 @@
       "name": "Gemma 4 26B A4B",
       "provider": "Google",
       "oldBlended": 0.1013,
-      "newBlended": 0.135,
-      "risePct": 33,
+      "newBlended": 0.1147,
+      "risePct": 13,
       "sinceDate": "2026-12-13"
     },
     {
@@ -204,9 +184,9 @@
       "slug": "deepseek-deepseek-v4-1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
-      "blendedPer1M": 0.2625,
-      "inputPer1M": 0.15,
-      "outputPer1M": 0.6
+      "blendedPer1M": 0.085,
+      "inputPer1M": 0.08,
+      "outputPer1M": 0.1
     }
   ],
   "recentReleases": [
@@ -216,10 +196,10 @@
       "provider": "DeepSeek",
       "name": "DeepSeek V4.1 Flash 1214",
       "createdDate": "2026-12-14",
-      "inputPer1M": 0.15,
-      "outputPer1M": 0.6,
-      "blendedPer1M": 0.2625,
-      "cacheDiscountPct": 98,
+      "inputPer1M": 0.08,
+      "outputPer1M": 0.1,
+      "blendedPer1M": 0.085,
+      "cacheDiscountPct": 93,
       "hasPage": true
     },
     {
