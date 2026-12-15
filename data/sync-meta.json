@@ -1,8 +1,8 @@
 {
-  "syncedAt": "2026-12-15T04:10:30.528Z",
-  "totalModels": 319,
+  "syncedAt": "2026-12-15T21:56:00.836Z",
+  "totalModels": 320,
   "featuredModels": 48,
-  "providersCount": 51,
+  "providersCount": 52,
   "modelsWithExactCache": 227,
   "modelsWithLongContextCliff": 48,
   "snapshotDaysTracked": 3,
@@ -32,12 +32,20 @@
   },
   "newestFeatured": [
     {
+      "id": "qwen/qwen3.8-flash-next",
+      "provider": "Qwen",
+      "name": "Qwen3.8 Flash Next",
+      "inputPer1M": 0.15,
+      "outputPer1M": 0.5,
+      "cacheDiscountPct": 80
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "provider": "DeepSeek",
       "name": "DeepSeek V4.1 Flash 1214",
-      "inputPer1M": 0.08,
-      "outputPer1M": 0.1,
-      "cacheDiscountPct": 93
+      "inputPer1M": 0.15,
+      "outputPer1M": 0.6,
+      "cacheDiscountPct": 98
     },
     {
       "id": "openai/gpt-6.3-astra",
@@ -70,31 +78,61 @@
       "inputPer1M": 0.8,
       "outputPer1M": 3.1,
       "cacheDiscountPct": 94
-    },
-    {
-      "id": "z-ai/glm-5.4",
-      "provider": "Zhipu AI",
-      "name": "GLM 5.4",
-      "inputPer1M": 1.4,
-      "outputPer1M": 4.4,
-      "cacheDiscountPct": 81
     }
   ],
   "diff": {
-    "newModelsCount": 1,
-    "priceDropsCount": 7,
+    "newModelsCount": 3,
+    "priceDropsCount": 10,
     "newModels": [
+      {
+        "id": "qwen/qwen3.8-flash-next",
+        "slug": "qwen-qwen3-8-flash-next",
+        "name": "Qwen3.8 Flash Next",
+        "provider": "Qwen",
+        "blendedPer1M": 0.2375,
+        "inputPer1M": 0.15,
+        "outputPer1M": 0.5
+      },
       {
         "id": "deepseek/deepseek-v4.1-flash-1214",
         "slug": "deepseek-deepseek-v4-1-flash-1214",
         "name": "DeepSeek V4.1 Flash 1214",
         "provider": "DeepSeek",
-        "blendedPer1M": 0.085,
-        "inputPer1M": 0.08,
-        "outputPer1M": 0.1
+        "blendedPer1M": 0.2625,
+        "inputPer1M": 0.15,
+        "outputPer1M": 0.6
+      },
+      {
+        "id": "juice/juice-1",
+        "slug": "juice-juice-1",
+        "name": "Juice 1",
+        "provider": "Juice",
+        "blendedPer1M": 8.5,
+        "inputPer1M": 4,
+        "outputPer1M": 22
       }
     ],
     "priceDrops": [
+      {
+        "id": "inclusionai/ling-3.1-flash",
+        "slug": "inclusionai-ling-3-1-flash",
+        "name": "Ling 3.1 Flash",
+        "provider": "Inclusionai",
+        "oldBlended": 0.45,
+        "newBlended": 0.1125,
+        "dropPct": 75,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "minimax/minimax-m3.1-flash",
+        "slug": "minimax-minimax-m3-1-flash",
+        "name": "MiniMax M3.1 Flash",
+        "provider": "MiniMax",
+        "oldBlended": 0.2625,
+        "newBlended": 0.1312,
+        "dropPct": 50,
+        "sinceDate": "2026-12-13"
+      },
       {
         "id": "deepseek/deepseek-v4.1-flash-1017",
         "slug": "deepseek-deepseek-v4-1-flash-1017",
@@ -116,13 +154,13 @@
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "z-ai/glm-5.3-flash",
-        "slug": "z-ai-glm-5-3-flash",
-        "name": "GLM 5.3 Flash",
+        "id": "z-ai/glm-4.7",
+        "slug": "z-ai-glm-4-7",
+        "name": "GLM 4.7",
         "provider": "Zhipu AI",
-        "oldBlended": 0.1155,
-        "newBlended": 0.0775,
-        "dropPct": 33,
+        "oldBlended": 1,
+        "newBlended": 0.7375,
+        "dropPct": 26,
         "sinceDate": "2026-12-13"
       },
       {
@@ -151,8 +189,18 @@
         "name": "DeepSeek V4 Pro 0423",
         "provider": "DeepSeek",
         "oldBlended": 1.044,
-        "newBlended": 0.8874,
-        "dropPct": 15,
+        "newBlended": 0.9019,
+        "dropPct": 14,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "qwen/qwen3.5-9b",
+        "slug": "qwen-qwen3-5-9b",
+        "name": "Qwen3.5-9B",
+        "provider": "Qwen",
+        "oldBlended": 0.095,
+        "newBlended": 0.0825,
+        "dropPct": 13,
         "sinceDate": "2026-12-13"
       },
       {
