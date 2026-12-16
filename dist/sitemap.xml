@@ -43,6 +43,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://tokenmargin.pages.dev/models/meta-muse-ember-1-1/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tokenmargin.pages.dev/models/qwen-qwen4-35b-a3b/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
@@ -301,12 +307,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/models/meta-muse-spark-1-2-contributor/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-deepseek-deepseek-v4-1-flash-1214/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
@@ -338,6 +338,18 @@
   </url>
   <url>
     <loc>https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-google-gemini-4-neon/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-meta-muse-ember-1-1/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-meta-muse-ember/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -391,18 +403,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-meta-muse-ember/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-meta-muse-spark-open/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-moonshotai-kimi-k3-1-pro/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
@@ -451,6 +451,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-meta-muse-ember-1-1/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-meta-muse-ember/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-minimax-minimax-m4/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
@@ -482,18 +494,6 @@
   </url>
   <url>
     <loc>https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-mistralai-mistral-large-4-0/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-anthropic-claude-fable-5-2/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-anthropic-claude-mythos-5-2/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
