@@ -1,6 +1,6 @@
 # TokenMargin
 > AI Agent API Cost, Prompt Caching & SaaS Unit Economics Calculator
-> Live pricing synced: 2026-12-15T21:56:00.836Z (320 paid API models across 52 providers; 3 day(s) of historical price snapshots).
+> Live pricing synced: 2026-12-16T02:04:01.445Z (320 paid API models across 52 providers; 4 day(s) of historical price snapshots).
 
 ## Core Tools & Radar
 - [AI Agent API Cost & SaaS Margin Calculator](https://tokenmargin.pages.dev/)
@@ -20,7 +20,7 @@
 
 ## Featured Model Pricing Pages
 - [Qwen Qwen3.8 Flash Next ($0.15 in / $0.5 out per 1M)](https://tokenmargin.pages.dev/models/qwen-qwen3-8-flash-next/)
-- [DeepSeek DeepSeek V4.1 Flash 1214 ($0.15 in / $0.6 out per 1M)](https://tokenmargin.pages.dev/models/deepseek-deepseek-v4-1-flash-1214/)
+- [DeepSeek DeepSeek V4.1 Flash 1214 ($0.3 in / $1.2 out per 1M)](https://tokenmargin.pages.dev/models/deepseek-deepseek-v4-1-flash-1214/)
 - [OpenAI GPT-6.3 Astra ($8 in / $40 out per 1M)](https://tokenmargin.pages.dev/models/openai-gpt-6-3-astra/)
 - [Google Nano Banana 3 ($1.5 in / $7.5 out per 1M)](https://tokenmargin.pages.dev/models/google-gemini-nano-banana-3/)
 - [Qwen Qwen4 35B A3B ($0.024 in / $0.144 out per 1M)](https://tokenmargin.pages.dev/models/qwen-qwen4-35b-a3b/)
@@ -46,7 +46,7 @@
 - [Anthropic Claude Mythos 5.1 ($10 in / $50 out per 1M)](https://tokenmargin.pages.dev/models/anthropic-claude-mythos-5-1/)
 - [OpenAI GPT-6.1 Terra Pro ($1 in / $5 out per 1M)](https://tokenmargin.pages.dev/models/openai-gpt-6-1-terra-pro/)
 - [Moonshot Kimi K3.1 Pro ($0.21 in / $8.1 out per 1M)](https://tokenmargin.pages.dev/models/moonshotai-kimi-k3-1-pro/)
-- [MiniMax MiniMax M3.1 Flash ($0.075 in / $0.3 out per 1M)](https://tokenmargin.pages.dev/models/minimax-minimax-m3-1-flash/)
+- [MiniMax MiniMax M3.1 Flash ($0.15 in / $0.6 out per 1M)](https://tokenmargin.pages.dev/models/minimax-minimax-m3-1-flash/)
 - [DeepSeek DeepSeek V4.1 Flash 1017 ($0.036 in / $0.5 out per 1M)](https://tokenmargin.pages.dev/models/deepseek-deepseek-v4-1-flash-1017/)
 - [Meta Muse Spark Open ($1.25 in / $4.25 out per 1M)](https://tokenmargin.pages.dev/models/meta-muse-spark-open/)
 - [Google Gemini 4 Argon ($4 in / $20 out per 1M)](https://tokenmargin.pages.dev/models/google-gemini-4-argon/)
@@ -69,14 +69,14 @@
 - [Meta Muse Spark 1.2 Contributor ($0.1 in / $0.2 out per 1M)](https://tokenmargin.pages.dev/models/meta-muse-spark-1-2-contributor/)
 
 ## Head-to-Head Model Comparisons
-- [Qwen3.8 Flash Next vs DeepSeek V4.1 Flash 1214 (Qwen3.8 Flash Next is 10% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-deepseek-deepseek-v4-1-flash-1214/)
+- [Qwen3.8 Flash Next vs DeepSeek V4.1 Flash 1214 (Qwen3.8 Flash Next is 55% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-deepseek-deepseek-v4-1-flash-1214/)
 - [Qwen3.8 Flash Next vs DeepSeek V4.1 Flash 1017 (DeepSeek V4.1 Flash 1017 is 36% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-deepseek-deepseek-v4-1-flash-1017/)
 - [Qwen3.8 Flash Next vs GPT-6.3 Astra (Qwen3.8 Flash Next is 99% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-openai-gpt-6-3-astra/)
 - [Qwen3.8 Flash Next vs GPT-6.2 Astra Pro (Qwen3.8 Flash Next is 99% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-openai-gpt-6-2-astra-pro/)
 - [Qwen3.8 Flash Next vs Nano Banana 3 (Qwen3.8 Flash Next is 92% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-google-gemini-nano-banana-3/)
 - [Qwen3.8 Flash Next vs Gemini 4 Neon (Qwen3.8 Flash Next is 96% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-google-gemini-4-neon/)
 - [Qwen3.8 Flash Next vs MiniMax M4 (Qwen3.8 Flash Next is 83% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-minimax-minimax-m4/)
-- [Qwen3.8 Flash Next vs MiniMax M3.1 Flash (MiniMax M3.1 Flash is 45% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-minimax-minimax-m3-1-flash/)
+- [Qwen3.8 Flash Next vs MiniMax M3.1 Flash (Qwen3.8 Flash Next is 10% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-minimax-minimax-m3-1-flash/)
 - [Qwen3.8 Flash Next vs GLM 5.4 (Qwen3.8 Flash Next is 89% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-z-ai-glm-5-4/)
 - [Qwen3.8 Flash Next vs GLM 5.3 FlashX Legal (Qwen3.8 Flash Next is 60% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-z-ai-glm-5-3-flashx-legal/)
 - [Qwen3.8 Flash Next vs Pixtral Large 2502 (Qwen3.8 Flash Next is 92% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-mistralai-pixtral-large-2502/)
@@ -87,14 +87,14 @@
 - [Qwen3.8 Flash Next vs Muse Spark Open (Qwen3.8 Flash Next is 88% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-meta-muse-spark-open/)
 - [Qwen3.8 Flash Next vs Kimi K3.1 Pro (Qwen3.8 Flash Next is 89% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-moonshotai-kimi-k3-1-pro/)
 - [Qwen3.8 Flash Next vs Grok 4.7 (Qwen3.8 Flash Next is 92% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-x-ai-grok-4-7/)
-- [Qwen4 35B A3B vs DeepSeek V4.1 Flash 1214 (Qwen4 35B A3B is 79% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-deepseek-deepseek-v4-1-flash-1214/)
+- [Qwen4 35B A3B vs DeepSeek V4.1 Flash 1214 (Qwen4 35B A3B is 90% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-deepseek-deepseek-v4-1-flash-1214/)
 - [Qwen4 35B A3B vs DeepSeek V4.1 Flash 1017 (Qwen4 35B A3B is 64% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-deepseek-deepseek-v4-1-flash-1017/)
 - [Qwen4 35B A3B vs GPT-6.3 Astra (Qwen4 35B A3B is 100% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-openai-gpt-6-3-astra/)
 - [Qwen4 35B A3B vs GPT-6.2 Astra Pro (Qwen4 35B A3B is 100% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-openai-gpt-6-2-astra-pro/)
 - [Qwen4 35B A3B vs Nano Banana 3 (Qwen4 35B A3B is 98% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-google-gemini-nano-banana-3/)
 - [Qwen4 35B A3B vs Gemini 4 Neon (Qwen4 35B A3B is 99% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-google-gemini-4-neon/)
 - [Qwen4 35B A3B vs MiniMax M4 (Qwen4 35B A3B is 96% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-minimax-minimax-m4/)
-- [Qwen4 35B A3B vs MiniMax M3.1 Flash (Qwen4 35B A3B is 59% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-minimax-minimax-m3-1-flash/)
+- [Qwen4 35B A3B vs MiniMax M3.1 Flash (Qwen4 35B A3B is 79% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-minimax-minimax-m3-1-flash/)
 - [Qwen4 35B A3B vs GLM 5.4 (Qwen4 35B A3B is 97% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-z-ai-glm-5-4/)
 - [Qwen4 35B A3B vs GLM 5.3 FlashX Legal (Qwen4 35B A3B is 91% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-z-ai-glm-5-3-flashx-legal/)
 - [Qwen4 35B A3B vs Pixtral Large 2502 (Qwen4 35B A3B is 98% cheaper)](https://tokenmargin.pages.dev/compare/qwen-qwen4-35b-a3b-vs-mistralai-pixtral-large-2502/)

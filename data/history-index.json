@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-15T21:56:00.836Z",
-  "snapshotDaysTracked": 3,
+  "updatedAt": "2026-12-16T02:04:01.445Z",
+  "snapshotDaysTracked": 4,
   "firstSnapshotDate": "2026-12-13",
-  "latestSnapshotDate": "2026-12-15",
+  "latestSnapshotDate": "2026-12-16",
   "comparedAgainstDate": "2026-12-13",
   "tierStats": [
     {
       "tier": "ultra-value",
       "count": 89,
-      "min": 0.0175,
+      "min": 0.0293,
       "median": 0.1312,
       "max": 0.29
     },
     {
       "tier": "value",
-      "count": 101,
+      "count": 100,
       "min": 0.3,
       "median": 0.59,
       "max": 1.15
     },
     {
       "tier": "balanced",
-      "count": 77,
+      "count": 78,
       "min": 1.2,
       "median": 3,
       "max": 4.375
@@ -46,12 +46,12 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "minimax/minimax-m3.1-flash",
-      "slug": "minimax-minimax-m3-1-flash",
-      "name": "MiniMax M3.1 Flash",
-      "provider": "MiniMax",
-      "oldBlended": 0.2625,
-      "newBlended": 0.1312,
+      "id": "thinkingmachines/inkling-2-small",
+      "slug": "thinkingmachines-inkling-2-small",
+      "name": "Inkling 2 Small",
+      "provider": "Thinkingmachines",
+      "oldBlended": 0.475,
+      "newBlended": 0.2375,
       "dropPct": 50,
       "sinceDate": "2026-12-13"
     },
@@ -111,8 +111,8 @@
       "name": "DeepSeek V4 Pro 0423",
       "provider": "DeepSeek",
       "oldBlended": 1.044,
-      "newBlended": 0.9019,
-      "dropPct": 14,
+      "newBlended": 0.8148,
+      "dropPct": 22,
       "sinceDate": "2026-12-13"
     },
     {
@@ -121,8 +121,8 @@
       "name": "Qwen3.5-9B",
       "provider": "Qwen",
       "oldBlended": 0.095,
-      "newBlended": 0.0825,
-      "dropPct": 13,
+      "newBlended": 0.0792,
+      "dropPct": 17,
       "sinceDate": "2026-12-13"
     },
     {
@@ -137,6 +137,16 @@
     }
   ],
   "priceIncreases": [
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "slug": "deepseek-deepseek-v4-pro-0813",
+      "name": "DeepSeek V4 Pro 0813",
+      "provider": "DeepSeek",
+      "oldBlended": 0.9125,
+      "newBlended": 1.98,
+      "risePct": 117,
+      "sinceDate": "2026-12-13"
+    },
     {
       "id": "moonshotai/kimi-k3",
       "slug": "moonshotai-kimi-k3",
@@ -188,6 +198,16 @@
       "sinceDate": "2026-12-13"
     },
     {
+      "id": "upstage/solar-mini-4-5",
+      "slug": "upstage-solar-mini-4-5",
+      "name": "Solar Mini 4.5",
+      "provider": "Upstage",
+      "oldBlended": 0.0175,
+      "newBlended": 0.0525,
+      "risePct": 200,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "thinkingmachines/inkling-2-mini",
       "slug": "thinkingmachines-inkling-2-mini",
       "name": "Inkling 2 Mini",
@@ -223,9 +243,9 @@
       "slug": "deepseek-deepseek-v4-1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
-      "blendedPer1M": 0.2625,
-      "inputPer1M": 0.15,
-      "outputPer1M": 0.6
+      "blendedPer1M": 0.525,
+      "inputPer1M": 0.3,
+      "outputPer1M": 1.2
     },
     {
       "id": "juice/juice-1",
@@ -268,9 +288,9 @@
       "provider": "DeepSeek",
       "name": "DeepSeek V4.1 Flash 1214",
       "createdDate": "2026-12-14",
-      "inputPer1M": 0.15,
-      "outputPer1M": 0.6,
-      "blendedPer1M": 0.2625,
+      "inputPer1M": 0.3,
+      "outputPer1M": 1.2,
+      "blendedPer1M": 0.525,
       "cacheDiscountPct": 98,
       "hasPage": true
     },
@@ -388,9 +408,9 @@
       "provider": "Upstage",
       "name": "Solar Mini 4.5",
       "createdDate": "2026-11-24",
-      "inputPer1M": 0.01,
-      "outputPer1M": 0.04,
-      "blendedPer1M": 0.0175,
+      "inputPer1M": 0.03,
+      "outputPer1M": 0.12,
+      "blendedPer1M": 0.0525,
       "cacheDiscountPct": 90,
       "hasPage": false
     },
