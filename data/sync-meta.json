@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-17T02:01:23.845Z",
-  "totalModels": 321,
+  "syncedAt": "2026-12-17T08:41:02.110Z",
+  "totalModels": 320,
   "featuredModels": 48,
   "providersCount": 52,
-  "modelsWithExactCache": 229,
+  "modelsWithExactCache": 227,
   "modelsWithLongContextCliff": 48,
   "snapshotDaysTracked": 5,
   "cheapestModel": {
@@ -31,14 +31,6 @@
     "isPriorityProvider": true
   },
   "newestFeatured": [
-    {
-      "id": "qwen/qwen3.8-flash-next",
-      "provider": "Qwen",
-      "name": "Qwen3.8 Flash Next",
-      "inputPer1M": 0.15,
-      "outputPer1M": 0.5,
-      "cacheDiscountPct": 80
-    },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "provider": "DeepSeek",
@@ -75,24 +67,23 @@
       "id": "qwen/qwen4-35b-a3b",
       "provider": "Qwen",
       "name": "Qwen4 35B A3B",
-      "inputPer1M": 0.024,
-      "outputPer1M": 0.144,
-      "cacheDiscountPct": 95
+      "inputPer1M": 0.02,
+      "outputPer1M": 0.15,
+      "cacheDiscountPct": null
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "provider": "MiniMax",
+      "name": "MiniMax M4",
+      "inputPer1M": 0.8,
+      "outputPer1M": 3.1,
+      "cacheDiscountPct": 94
     }
   ],
   "diff": {
-    "newModelsCount": 4,
-    "priceDropsCount": 12,
+    "newModelsCount": 3,
+    "priceDropsCount": 10,
     "newModels": [
-      {
-        "id": "qwen/qwen3.8-flash-next",
-        "slug": "qwen-qwen3-8-flash-next",
-        "name": "Qwen3.8 Flash Next",
-        "provider": "Qwen",
-        "blendedPer1M": 0.2375,
-        "inputPer1M": 0.15,
-        "outputPer1M": 0.5
-      },
       {
         "id": "deepseek/deepseek-v4.1-flash-1214",
         "slug": "deepseek-deepseek-v4-1-flash-1214",
@@ -140,6 +131,16 @@
         "oldBlended": 0.2625,
         "newBlended": 0.0963,
         "dropPct": 63,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "reflection/beam-1.0-501b-a23b",
+        "slug": "reflection-beam-1-0-501b-a23b",
+        "name": "Beam 1.0 501B A23B",
+        "provider": "Reflection",
+        "oldBlended": 0.475,
+        "newBlended": 0.1938,
+        "dropPct": 59,
         "sinceDate": "2026-12-13"
       },
       {
@@ -203,23 +204,13 @@
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "deepseek/deepseek-v4-pro",
-        "slug": "deepseek-deepseek-v4-pro",
-        "name": "DeepSeek V4 Pro 0423",
-        "provider": "DeepSeek",
-        "oldBlended": 1.044,
-        "newBlended": 0.8247,
-        "dropPct": 21,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "qwen/qwen3.5-9b",
-        "slug": "qwen-qwen3-5-9b",
-        "name": "Qwen3.5-9B",
-        "provider": "Qwen",
-        "oldBlended": 0.095,
-        "newBlended": 0.0825,
-        "dropPct": 13,
+        "id": "openai/gpt-5.6-sol",
+        "slug": "openai-gpt-5-6-sol",
+        "name": "GPT-5.6 Sol",
+        "provider": "OpenAI",
+        "oldBlended": 12.38,
+        "newBlended": 11.25,
+        "dropPct": 9,
         "sinceDate": "2026-12-13"
       }
     ]
