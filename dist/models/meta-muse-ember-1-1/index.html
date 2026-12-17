@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Qwen3.8 Flash Next vs Muse Spark Open API Cost Comparison (88% Price Gap) | TokenMargin</title>
-  <meta name="description" content="Compare Qwen Qwen3.8 Flash Next ($0.2375/1M) vs Meta Muse Spark Open ($2/1M). Exact prompt cache savings, batch pricing, and annual AI SaaS profit impact." />
-  <link rel="canonical" href="https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-meta-muse-spark-open/" />
-  <meta property="og:title" content="Qwen3.8 Flash Next vs Muse Spark Open API Cost Comparison (88% Price Gap) | TokenMargin" />
-  <meta property="og:description" content="Compare Qwen Qwen3.8 Flash Next ($0.2375/1M) vs Meta Muse Spark Open ($2/1M). Exact prompt cache savings, batch pricing, and annual AI SaaS profit impact." />
+  <title>Meta Muse Ember 1.1 API Pricing Calculator ($0.07/$0.35) | TokenMargin</title>
+  <meta name="description" content="Calculate Meta Muse Ember 1.1 API costs with exact prompt caching (-97%), Batch API discounts, and AI SaaS gross margins. Updated 2026-12-17." />
+  <link rel="canonical" href="https://tokenmargin.pages.dev/models/meta-muse-ember-1-1/" />
+  <meta property="og:title" content="Meta Muse Ember 1.1 API Pricing Calculator ($0.07/$0.35) | TokenMargin" />
+  <meta property="og:description" content="Calculate Meta Muse Ember 1.1 API costs with exact prompt caching (-97%), Batch API discounts, and AI SaaS gross margins. Updated 2026-12-17." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://tokenmargin.pages.dev/compare/qwen-qwen3-8-flash-next-vs-meta-muse-spark-open/" />
+  <meta property="og:url" content="https://tokenmargin.pages.dev/models/meta-muse-ember-1-1/" />
   <link rel="stylesheet" href="/assets/style.css" />
   
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much cheaper is Qwen3.8 Flash Next than Muse Spark Open for production AI agents?","acceptedAnswer":{"@type":"Answer","text":"On a 3:1 blended basis, Qwen Qwen3.8 Flash Next ($0.2375/1M) is 88% cheaper (8.4x) than Meta Muse Spark Open ($2/1M). Across our 8 production workloads, annual savings peak at $15,276/yr on Coding Agent and narrow to $1,205/yr on pSEO Pipeline."}},{"@type":"Question","name":"When should I keep Muse Spark Open instead of migrating 100% to Qwen3.8 Flash Next?","acceptedAnswer":{"@type":"Answer","text":"Keep Muse Spark Open for high-stakes reasoning, code synthesis, or complex multi-tool planning (~20% of turns), and cascade the remaining 80% of extraction, routing, and formatting turns to Qwen3.8 Flash Next. Output token rates differ by 8.5x ($0.5 vs $4.25/1M), so routing verbose generation steps yields the fastest margin lift."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does Meta Muse Ember 1.1 API cost per 1 million tokens?","acceptedAnswer":{"@type":"Answer","text":"Meta Muse Ember 1.1 costs $0.07 per 1M input tokens and $0.35 per 1M output tokens (blended 3:1 rate: $0.14/1M) as of 2026-12-17."}},{"@type":"Question","name":"Does Muse Ember 1.1 support prompt caching or Batch API discounts?","acceptedAnswer":{"@type":"Answer","text":"Yes — cached input reads drop to $0.002/1M tokens (a 97% discount off standard input). Batch/async pricing is estimated at $0.035/1M input and $0.175/1M output."}},{"@type":"Question","name":"Is Muse Ember 1.1 profitable for a $29/mo AI SaaS product?","acceptedAnswer":{"@type":"Answer","text":"It depends on turns per task and prompt cache hit rate. Use the calculator above to stress-test 5x power users after deducting Creem (3.9%+$0.40) or Stripe (~5.6%+$0.30) fees."}}]}</script>
 </head>
 <body>
   <header class="site-header">
@@ -40,7 +40,7 @@
 <option value="de">Deutsch</option>
 <option value="fr">Français</option>
         </select>
-        <span class="badge badge-green">Synced 2026-12-16</span>
+        <span class="badge badge-green">Synced 2026-12-17</span>
       </div>
     </div>
   </header>
@@ -48,125 +48,50 @@
   <main class="container">
     
       <section class="hero">
-        <div class="breadcrumb"><a href="/">Home</a> / <a href="/#comparisons">Comparisons</a> / Qwen3.8 Flash Next vs Muse Spark Open</div>
+        <div class="breadcrumb"><a href="/">Home</a> / <a href="/#directory">Models</a> / Meta Muse Ember 1.1</div>
         <div class="hero-meta">
-          <span class="badge badge-green">Qwen3.8 Flash Next is 8.4x cheaper</span>
-          <span class="badge badge-muted">Synced 2026-12-16</span>
+          <span class="badge badge-blue">Meta</span>
+          <span class="badge badge-muted">ultra-value tier</span>
+          <span class="badge badge-green">Context: 1.0M</span>
+          <span class="badge badge-green">Cache Read: -97%</span>
+          
         </div>
-        <h1>Qwen Qwen3.8 Flash Next vs Meta Muse Spark Open: API Cost &amp; Margin Comparison</h1>
-        <p class="lead">
-          Side-by-side token pricing, exact prompt cache discounts, context windows, and annual AI SaaS budget impact. Switching eligible workload turns from <strong>Muse Spark Open</strong> to <strong>Qwen3.8 Flash Next</strong> reduces blended token spend by <strong>88%</strong>.
-        </p>
+        <h1>Meta Muse Ember 1.1 API Pricing &amp; Cost Calculator</h1>
+        <p class="lead">Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...</p>
       </section>
 
-      <section class="section">
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Metric</th>
-                <th><a href="/models/qwen-qwen3-8-flash-next/">Qwen Qwen3.8 Flash Next</a></th>
-                <th><a href="/models/meta-muse-spark-open/">Meta Muse Spark Open</a></th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td><strong>Input / 1M Tokens</strong></td><td class="mono">$0.15</td><td class="mono">$1.25</td></tr>
-              <tr><td><strong>Output / 1M Tokens</strong></td><td class="mono">$0.5</td><td class="mono">$4.25</td></tr>
-              <tr><td><strong>Blended 3:1 Rate</strong></td><td class="mono"><strong>$0.2375</strong></td><td class="mono"><strong>$2</strong></td></tr>
-              <tr><td><strong>Prompt Cache Read</strong></td><td class="mono">$0.03 (-80%)</td><td class="mono">$0.15 (-88%)</td></tr>
-              <tr><td><strong>Batch Input / Output</strong></td><td class="mono">$0.075 / $0.25</td><td class="mono">$0.625 / $2.125</td></tr>
-              <tr><td><strong>Context Window</strong></td><td class="mono">262K</td><td class="mono">1.0M</td></tr>
-              <tr><td><strong>Long-Context Cliff</strong></td><td>None listed</td><td>None listed</td></tr>
-            </tbody>
-          </table>
+      <section class="grid-4" style="margin-bottom:24px">
+        <div class="card">
+          <div style="font-size:0.78rem;color:var(--text-soft);font-weight:700">INPUT / 1M TOKENS</div>
+          <div class="mono" style="font-size:1.6rem;font-weight:800;margin-top:4px">$0.07</div>
+          <div style="font-size:0.8rem;color:var(--text-muted)">Batch: $0.035/1M</div>
+        </div>
+        <div class="card">
+          <div style="font-size:0.78rem;color:var(--text-soft);font-weight:700">OUTPUT / 1M TOKENS</div>
+          <div class="mono" style="font-size:1.6rem;font-weight:800;margin-top:4px">$0.35</div>
+          <div style="font-size:0.8rem;color:var(--text-muted)">Batch: $0.175/1M</div>
+        </div>
+        <div class="card">
+          <div style="font-size:0.78rem;color:var(--text-soft);font-weight:700">PROMPT CACHE READ</div>
+          <div class="mono" style="font-size:1.6rem;font-weight:800;margin-top:4px;color:var(--green)">$0.002</div>
+          <div style="font-size:0.8rem;color:var(--text-muted)">97% off input</div>
+        </div>
+        <div class="card">
+          <div style="font-size:0.78rem;color:var(--text-soft);font-weight:700">BLENDED 3:1 RATE</div>
+          <div class="mono" style="font-size:1.6rem;font-weight:800;margin-top:4px">$0.14</div>
+          <div style="font-size:0.8rem;color:var(--text-muted)">Model ID: <span class="mono">meta/muse-ember-1.1</span></div>
         </div>
       </section>
+
+      
 
       <section class="section">
         <div class="section-head">
-          <h2>Annual Savings Across 8 Real Agent Workflows</h2>
-          <p>How much money you save per year choosing Qwen3.8 Flash Next over Muse Spark Open at production scale.</p>
+          <h2>Interactive Muse Ember 1.1 Monthly Cost &amp; SaaS Margin Simulator</h2>
+          <p>Pre-loaded with live Meta rates — adjust agent turns, caching, and pricing below.</p>
         </div>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr><th>Workflow</th><th>Qwen3.8 Flash Next</th><th>Muse Spark Open</th><th>Annual Delta</th></tr>
-            </thead>
-            <tbody>
-        <tr>
-          <td><a href="/workflows/ai-coding-agent/"><strong>Coding Agent</strong></a></td>
-          <td class="mono">$195.84/mo</td>
-          <td class="mono">$1,469/mo</td>
-          <td class="mono" style="color:var(--green);font-weight:700">Qwen3.8 Flash Next saves $15,276/yr</td>
-        </tr>
-        <tr>
-          <td><a href="/workflows/rag-customer-support/"><strong>RAG Support Bot</strong></a></td>
-          <td class="mono">$20.61/mo</td>
-          <td class="mono">$163.80/mo</td>
-          <td class="mono" style="color:var(--green);font-weight:700">Qwen3.8 Flash Next saves $1,718/yr</td>
-        </tr>
-        <tr>
-          <td><a href="/workflows/programmatic-seo-engine/"><strong>pSEO Pipeline</strong></a></td>
-          <td class="mono">$13.73/mo</td>
-          <td class="mono">$114.15/mo</td>
-          <td class="mono" style="color:var(--green);font-weight:700">Qwen3.8 Flash Next saves $1,205/yr</td>
-        </tr>
-        <tr>
-          <td><a href="/workflows/pdf-contract-analyzer/"><strong>PDF Analyzer</strong></a></td>
-          <td class="mono">$34.08/mo</td>
-          <td class="mono">$259.65/mo</td>
-          <td class="mono" style="color:var(--green);font-weight:700">Qwen3.8 Flash Next saves $2,707/yr</td>
-        </tr>
-        <tr>
-          <td><a href="/workflows/ai-sdr-lead-enrichment/"><strong>AI SDR Agent</strong></a></td>
-          <td class="mono">$17.70/mo</td>
-          <td class="mono">$144.75/mo</td>
-          <td class="mono" style="color:var(--green);font-weight:700">Qwen3.8 Flash Next saves $1,525/yr</td>
-        </tr>
-        <tr>
-          <td><a href="/workflows/meeting-transcript-summarizer/"><strong>Meeting Summarizer</strong></a></td>
-          <td class="mono">$21.88/mo</td>
-          <td class="mono">$181.34/mo</td>
-          <td class="mono" style="color:var(--green);font-weight:700">Qwen3.8 Flash Next saves $1,913/yr</td>
-        </tr>
-        <tr>
-          <td><a href="/workflows/ecommerce-catalog-localizer/"><strong>Catalog Localizer</strong></a></td>
-          <td class="mono">$15.39/mo</td>
-          <td class="mono">$128.96/mo</td>
-          <td class="mono" style="color:var(--green);font-weight:700">Qwen3.8 Flash Next saves $1,363/yr</td>
-        </tr>
-        <tr>
-          <td><a href="/workflows/deep-research-multi-agent/"><strong>Deep Research Agent</strong></a></td>
-          <td class="mono">$45.10/mo</td>
-          <td class="mono">$351.86/mo</td>
-          <td class="mono" style="color:var(--green);font-weight:700">Qwen3.8 Flash Next saves $3,681/yr</td>
-        </tr></tbody>
-          </table>
-        </div>
-      </section>
-
-      <section class="section grid-2">
-        <div class="card">
-          <h2 style="margin-top:0">Engineering Verdict: Qwen3.8 Flash Next vs Muse Spark Open</h2>
-          <p style="color:var(--text-muted);font-size:0.9rem"><strong>Output &amp; Workload Spread:</strong> Output token pricing differs by <strong>8.5x</strong> ($0.5/1M vs $4.25/1M). Among the 8 production benchmarks above, the widest annual gap appears on <strong>Coding Agent</strong> ($15,276/yr), while <strong>pSEO Pipeline</strong> shows the tightest spread ($1,205/yr).</p>
-          <p style="color:var(--text-muted);font-size:0.9rem"><strong>Prompt Caching Dynamics:</strong> Qwen3.8 Flash Next cuts cached input reads by 80% ($0.03/1M) versus Muse Spark Open at 88% ($0.15/1M). On multi-turn agents with 75%+ cache hit rates, cached read pricing dominates total monthly COGS.</p>
-          <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:0"><strong>Context &amp; Cliff Risk:</strong> Neither Qwen3.8 Flash Next (262K) nor Muse Spark Open (1.0M) lists a long-context surcharge cliff in the live feed, though Muse Spark Open provides 4.0x larger total context capacity.</p>
-        </div>
-        <div class="card">
-          <h2 style="margin-top:0">Recommended 80/20 Hybrid Routing Strategy</h2>
-          <p style="color:var(--text-muted);font-size:0.9rem">
-            Route 80% of classification, extraction, and tool-formatting turns to <strong>Qwen Qwen3.8 Flash Next</strong> ($0.2375/1M), and escalate only the hardest 20% of reasoning turns to <strong>Meta Muse Spark Open</strong> ($2/1M). That single routing rule captures roughly <strong>70%</strong> of maximum cost savings without losing flagship quality.
-          </p>
-          <div class="faq-list" style="margin-top:12px">
-            <details open><summary>How much cheaper is Qwen3.8 Flash Next than Muse Spark Open for production AI agents?</summary><p>On a 3:1 blended basis, Qwen Qwen3.8 Flash Next ($0.2375/1M) is 88% cheaper (8.4x) than Meta Muse Spark Open ($2/1M). Across our 8 production workloads, annual savings peak at $15,276/yr on Coding Agent and narrow to $1,205/yr on pSEO Pipeline.</p></details><details open><summary>When should I keep Muse Spark Open instead of migrating 100% to Qwen3.8 Flash Next?</summary><p>Keep Muse Spark Open for high-stakes reasoning, code synthesis, or complex multi-tool planning (~20% of turns), and cascade the remaining 80% of extraction, routing, and formatting turns to Qwen3.8 Flash Next. Output token rates differ by 8.5x ($0.5 vs $4.25/1M), so routing verbose generation steps yields the fastest margin lift.</p></details>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="section-head"><h2>Simulate Custom Traffic for This Pair</h2></div>
         
-  <div id="tm-calc" data-default-model="qwen/qwen3.8-flash-next">
+  <div id="tm-calc" data-default-model="meta/muse-ember-1.1">
     <div class="presets-bar"><button type="button" class="preset-pill active" data-workflow="ai-coding-agent">Coding Agent</button><button type="button" class="preset-pill" data-workflow="rag-customer-support">RAG Support Bot</button><button type="button" class="preset-pill" data-workflow="programmatic-seo-engine">pSEO Pipeline</button><button type="button" class="preset-pill" data-workflow="pdf-contract-analyzer">PDF Analyzer</button><button type="button" class="preset-pill" data-workflow="ai-sdr-lead-enrichment">AI SDR Agent</button><button type="button" class="preset-pill" data-workflow="meeting-transcript-summarizer">Meeting Summarizer</button><button type="button" class="preset-pill" data-workflow="ecommerce-catalog-localizer">Catalog Localizer</button><button type="button" class="preset-pill" data-workflow="deep-research-multi-agent">Deep Research Agent</button></div>
     <div class="calc-layout">
       <div class="card">
@@ -274,6 +199,132 @@
       </div>
     </div>
   </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Real-World Monthly Cost Across 8 Agent Workloads</h2>
+          <p>Calculated using each workload's realistic multi-turn loop count, cache rate, and Creem MoR billing.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Agent Workload</th>
+                <th>Monthly Tokens</th>
+                <th>Est. API Spend</th>
+                <th>Reference SaaS Plan</th>
+                <th>Net Gross Margin</th>
+              </tr>
+            </thead>
+            <tbody>
+        <tr>
+          <td><a href="/workflows/ai-coding-agent/"><strong>Coding Agent</strong></a></td>
+          <td class="mono">2.42B</td>
+          <td class="mono"><strong>$84.10/mo</strong></td>
+          <td class="mono">$29/mo (100 users)</td>
+          <td class="mono" style="color:var(--green);font-weight:700">91.8%</td>
+        </tr>
+        <tr>
+          <td><a href="/workflows/rag-customer-support/"><strong>RAG Support Bot</strong></a></td>
+          <td class="mono">178.5M</td>
+          <td class="mono"><strong>$10.10/mo</strong></td>
+          <td class="mono">$49/mo (250 users)</td>
+          <td class="mono" style="color:var(--green);font-weight:700">95.2%</td>
+        </tr>
+        <tr>
+          <td><a href="/workflows/programmatic-seo-engine/"><strong>pSEO Pipeline</strong></a></td>
+          <td class="mono">114.0M</td>
+          <td class="mono"><strong>$8.722/mo</strong></td>
+          <td class="mono">$79/mo (10 users)</td>
+          <td class="mono" style="color:var(--green);font-weight:700">94.5%</td>
+        </tr>
+        <tr>
+          <td><a href="/workflows/pdf-contract-analyzer/"><strong>PDF Analyzer</strong></a></td>
+          <td class="mono">402.0M</td>
+          <td class="mono"><strong>$14.26/mo</strong></td>
+          <td class="mono">$99/mo (80 users)</td>
+          <td class="mono" style="color:var(--green);font-weight:700">95.5%</td>
+        </tr>
+        <tr>
+          <td><a href="/workflows/ai-sdr-lead-enrichment/"><strong>AI SDR Agent</strong></a></td>
+          <td class="mono">230.0M</td>
+          <td class="mono"><strong>$9.530/mo</strong></td>
+          <td class="mono">$79/mo (50 users)</td>
+          <td class="mono" style="color:var(--green);font-weight:700">95.4%</td>
+        </tr>
+        <tr>
+          <td><a href="/workflows/meeting-transcript-summarizer/"><strong>Meeting Summarizer</strong></a></td>
+          <td class="mono">136.5M</td>
+          <td class="mono"><strong>$11.21/mo</strong></td>
+          <td class="mono">$19/mo (300 users)</td>
+          <td class="mono" style="color:var(--green);font-weight:700">93.8%</td>
+        </tr>
+        <tr>
+          <td><a href="/workflows/ecommerce-catalog-localizer/"><strong>Catalog Localizer</strong></a></td>
+          <td class="mono">108.8M</td>
+          <td class="mono"><strong>$9.997/mo</strong></td>
+          <td class="mono">$59/mo (40 users)</td>
+          <td class="mono" style="color:var(--green);font-weight:700">95.0%</td>
+        </tr>
+        <tr>
+          <td><a href="/workflows/deep-research-multi-agent/"><strong>Deep Research Agent</strong></a></td>
+          <td class="mono">427.7M</td>
+          <td class="mono"><strong>$22.32/mo</strong></td>
+          <td class="mono">$49/mo (60 users)</td>
+          <td class="mono" style="color:var(--green);font-weight:700">94.5%</td>
+        </tr></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section">
+              <div class="section-head">
+                <h2>Compare Muse Ember 1.1 Head-to-Head</h2>
+                <p>See exact annual cost savings against competing frontier and value models.</p>
+              </div>
+              <div class="link-grid">
+                
+                  <a class="link-tile" href="/compare/qwen-qwen3-8-flash-next-vs-meta-muse-ember-1-1/">
+                    <div class="tile-title">Qwen3.8 Flash Next vs Muse Ember 1.1</div>
+                    <div class="tile-meta mono">$0.2375 vs $0.14 / 1M</div>
+                  </a>
+                  <a class="link-tile" href="/compare/qwen-qwen4-35b-a3b-vs-meta-muse-ember-1-1/">
+                    <div class="tile-title">Qwen4 35B A3B vs Muse Ember 1.1</div>
+                    <div class="tile-meta mono">$0.054 vs $0.14 / 1M</div>
+                  </a>
+              </div>
+            </section>
+
+      <section class="section">
+              <div class="section-head">
+                <h2>Lower-Cost Alternatives to Muse Ember 1.1</h2>
+                <p>Route high-volume or boilerplate agent steps to these models to expand SaaS gross margin.</p>
+              </div>
+              <div class="link-grid">
+                
+                  <a class="link-tile" href="/models/meta-muse-spark-1-3-contributor/">
+                    <div class="tile-title">Meta Muse Spark 1.3 Contributor</div>
+                    <div class="tile-meta mono">$0.125/1M · 11% cheaper</div>
+                  </a>
+                  <a class="link-tile" href="/models/z-ai-glm-5-3-flash/">
+                    <div class="tile-title">Zhipu AI GLM 5.3 Flash</div>
+                    <div class="tile-meta mono">$0.1155/1M · 18% cheaper</div>
+                  </a>
+                  <a class="link-tile" href="/models/deepseek-deepseek-v4-1-flash-1017/">
+                    <div class="tile-title">DeepSeek DeepSeek V4.1 Flash 1017</div>
+                    <div class="tile-meta mono">$0.0963/1M · 31% cheaper</div>
+                  </a>
+                  <a class="link-tile" href="/models/qwen-qwen4-35b-a3b/">
+                    <div class="tile-title">Qwen Qwen4 35B A3B</div>
+                    <div class="tile-meta mono">$0.054/1M · 61% cheaper</div>
+                  </a>
+              </div>
+            </section>
+
+      <section class="section faq-list">
+        <div class="section-head"><h2>Frequently Asked Questions</h2></div>
+        <details open><summary>How much does Meta Muse Ember 1.1 API cost per 1 million tokens?</summary><p>Meta Muse Ember 1.1 costs $0.07 per 1M input tokens and $0.35 per 1M output tokens (blended 3:1 rate: $0.14/1M) as of 2026-12-17.</p></details><details open><summary>Does Muse Ember 1.1 support prompt caching or Batch API discounts?</summary><p>Yes — cached input reads drop to $0.002/1M tokens (a 97% discount off standard input). Batch/async pricing is estimated at $0.035/1M input and $0.175/1M output.</p></details><details open><summary>Is Muse Ember 1.1 profitable for a $29/mo AI SaaS product?</summary><p>It depends on turns per task and prompt cache hit rate. Use the calculator above to stress-test 5x power users after deducting Creem (3.9%+$0.40) or Stripe (~5.6%+$0.30) fees.</p></details>
       </section>
 
       

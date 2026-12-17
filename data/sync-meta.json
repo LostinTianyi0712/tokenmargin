@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-16T02:04:01.445Z",
-  "totalModels": 320,
+  "syncedAt": "2026-12-17T02:01:23.845Z",
+  "totalModels": 321,
   "featuredModels": 48,
   "providersCount": 52,
-  "modelsWithExactCache": 227,
+  "modelsWithExactCache": 229,
   "modelsWithLongContextCliff": 48,
-  "snapshotDaysTracked": 4,
+  "snapshotDaysTracked": 5,
   "cheapestModel": {
     "id": "mistralai/mistral-nemo",
     "slug": "mistralai-mistral-nemo",
@@ -43,9 +43,9 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "provider": "DeepSeek",
       "name": "DeepSeek V4.1 Flash 1214",
-      "inputPer1M": 0.3,
-      "outputPer1M": 1.2,
-      "cacheDiscountPct": 98
+      "inputPer1M": 0.034,
+      "outputPer1M": 0.46,
+      "cacheDiscountPct": 74
     },
     {
       "id": "openai/gpt-6.3-astra",
@@ -64,25 +64,25 @@
       "cacheDiscountPct": null
     },
     {
+      "id": "meta/muse-ember-1.1",
+      "provider": "Meta",
+      "name": "Muse Ember 1.1",
+      "inputPer1M": 0.07,
+      "outputPer1M": 0.35,
+      "cacheDiscountPct": 97
+    },
+    {
       "id": "qwen/qwen4-35b-a3b",
       "provider": "Qwen",
       "name": "Qwen4 35B A3B",
       "inputPer1M": 0.024,
       "outputPer1M": 0.144,
       "cacheDiscountPct": 95
-    },
-    {
-      "id": "minimax/minimax-m4",
-      "provider": "MiniMax",
-      "name": "MiniMax M4",
-      "inputPer1M": 0.8,
-      "outputPer1M": 3.1,
-      "cacheDiscountPct": 94
     }
   ],
   "diff": {
-    "newModelsCount": 3,
-    "priceDropsCount": 10,
+    "newModelsCount": 4,
+    "priceDropsCount": 12,
     "newModels": [
       {
         "id": "qwen/qwen3.8-flash-next",
@@ -98,18 +98,27 @@
         "slug": "deepseek-deepseek-v4-1-flash-1214",
         "name": "DeepSeek V4.1 Flash 1214",
         "provider": "DeepSeek",
-        "blendedPer1M": 0.525,
-        "inputPer1M": 0.3,
-        "outputPer1M": 1.2
+        "blendedPer1M": 0.1405,
+        "inputPer1M": 0.034,
+        "outputPer1M": 0.46
+      },
+      {
+        "id": "meta/muse-ember-1.1",
+        "slug": "meta-muse-ember-1-1",
+        "name": "Muse Ember 1.1",
+        "provider": "Meta",
+        "blendedPer1M": 0.14,
+        "inputPer1M": 0.07,
+        "outputPer1M": 0.35
       },
       {
         "id": "juice/juice-1",
         "slug": "juice-juice-1",
         "name": "Juice 1",
         "provider": "Juice",
-        "blendedPer1M": 8.5,
-        "inputPer1M": 4,
-        "outputPer1M": 22
+        "blendedPer1M": 6.8,
+        "inputPer1M": 3.2,
+        "outputPer1M": 17.6
       }
     ],
     "priceDrops": [
@@ -124,6 +133,16 @@
         "sinceDate": "2026-12-13"
       },
       {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "slug": "deepseek-deepseek-v4-1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "provider": "DeepSeek",
+        "oldBlended": 0.2625,
+        "newBlended": 0.0963,
+        "dropPct": 63,
+        "sinceDate": "2026-12-13"
+      },
+      {
         "id": "thinkingmachines/inkling-2-small",
         "slug": "thinkingmachines-inkling-2-small",
         "name": "Inkling 2 Small",
@@ -134,16 +153,6 @@
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "deepseek/deepseek-v4.1-flash-1017",
-        "slug": "deepseek-deepseek-v4-1-flash-1017",
-        "name": "DeepSeek V4.1 Flash 1017",
-        "provider": "DeepSeek",
-        "oldBlended": 0.2625,
-        "newBlended": 0.152,
-        "dropPct": 42,
-        "sinceDate": "2026-12-13"
-      },
-      {
         "id": "meta/muse-glimmer-30b",
         "slug": "meta-muse-glimmer-30b",
         "name": "Muse Glimmer 30B",
@@ -151,6 +160,16 @@
         "oldBlended": 0.525,
         "newBlended": 0.3225,
         "dropPct": 39,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "qwen/qwen3.5-35b-a3b",
+        "slug": "qwen-qwen3-5-35b-a3b",
+        "name": "Qwen3.5-35B-A3B",
+        "provider": "Qwen",
+        "oldBlended": 0.355,
+        "newBlended": 0.2363,
+        "dropPct": 33,
         "sinceDate": "2026-12-13"
       },
       {
@@ -189,8 +208,8 @@
         "name": "DeepSeek V4 Pro 0423",
         "provider": "DeepSeek",
         "oldBlended": 1.044,
-        "newBlended": 0.8148,
-        "dropPct": 22,
+        "newBlended": 0.8247,
+        "dropPct": 21,
         "sinceDate": "2026-12-13"
       },
       {
@@ -199,18 +218,8 @@
         "name": "Qwen3.5-9B",
         "provider": "Qwen",
         "oldBlended": 0.095,
-        "newBlended": 0.0792,
-        "dropPct": 17,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "openai/gpt-5.6-sol",
-        "slug": "openai-gpt-5-6-sol",
-        "name": "GPT-5.6 Sol",
-        "provider": "OpenAI",
-        "oldBlended": 12.38,
-        "newBlended": 11.25,
-        "dropPct": 9,
+        "newBlended": 0.0825,
+        "dropPct": 13,
         "sinceDate": "2026-12-13"
       }
     ]
