@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-17T08:41:02.110Z",
-  "snapshotDaysTracked": 5,
+  "updatedAt": "2026-12-18T08:35:04.352Z",
+  "snapshotDaysTracked": 6,
   "firstSnapshotDate": "2026-12-13",
-  "latestSnapshotDate": "2026-12-17",
+  "latestSnapshotDate": "2026-12-18",
   "comparedAgainstDate": "2026-12-13",
   "tierStats": [
     {
       "tier": "ultra-value",
-      "count": 92,
+      "count": 93,
       "min": 0.0293,
-      "median": 0.1375,
+      "median": 0.14,
       "max": 0.29
     },
     {
       "tier": "value",
       "count": 98,
       "min": 0.3,
-      "median": 0.6,
-      "max": 1.15
+      "median": 0.625,
+      "max": 1.17
     },
     {
       "tier": "balanced",
-      "count": 77,
+      "count": 76,
       "min": 1.2,
       "median": 3,
       "max": 4.375
@@ -46,13 +46,13 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1017",
-      "slug": "deepseek-deepseek-v4-1-flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017",
-      "provider": "DeepSeek",
-      "oldBlended": 0.2625,
-      "newBlended": 0.0963,
-      "dropPct": 63,
+      "id": "thinkingmachines/inkling-2-mini",
+      "slug": "thinkingmachines-inkling-2-mini",
+      "name": "Inkling 2 Mini",
+      "provider": "Thinkingmachines",
+      "oldBlended": 0.105,
+      "newBlended": 0.0433,
+      "dropPct": 59,
       "sinceDate": "2026-12-13"
     },
     {
@@ -76,6 +76,16 @@
       "sinceDate": "2026-12-13"
     },
     {
+      "id": "google/gemma-4-26b-a4b-it",
+      "slug": "google-gemma-4-26b-a4b-it",
+      "name": "Gemma 4 26B A4B",
+      "provider": "Google",
+      "oldBlended": 0.1013,
+      "newBlended": 0.0548,
+      "dropPct": 46,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "meta/muse-glimmer-30b",
       "slug": "meta-muse-glimmer-30b",
       "name": "Muse Glimmer 30B",
@@ -83,6 +93,26 @@
       "oldBlended": 0.525,
       "newBlended": 0.3225,
       "dropPct": 39,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "slug": "deepseek-deepseek-v4-1-flash-1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "provider": "DeepSeek",
+      "oldBlended": 0.2625,
+      "newBlended": 0.175,
+      "dropPct": 33,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "slug": "z-ai-glm-5-3-flash",
+      "name": "GLM 5.3 Flash",
+      "provider": "Zhipu AI",
+      "oldBlended": 0.1155,
+      "newBlended": 0.0775,
+      "dropPct": 33,
       "sinceDate": "2026-12-13"
     },
     {
@@ -96,23 +126,13 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "z-ai/glm-4.7",
-      "slug": "z-ai-glm-4-7",
-      "name": "GLM 4.7",
-      "provider": "Zhipu AI",
-      "oldBlended": 1,
-      "newBlended": 0.7375,
-      "dropPct": 26,
-      "sinceDate": "2026-12-13"
-    },
-    {
       "id": "qwen/qwen3.8-27b",
       "slug": "qwen-qwen3-8-27b",
       "name": "Qwen3.8 27B",
       "provider": "Qwen",
       "oldBlended": 0.535,
-      "newBlended": 0.4012,
-      "dropPct": 25,
+      "newBlended": 0.3675,
+      "dropPct": 31,
       "sinceDate": "2026-12-13"
     },
     {
@@ -126,6 +146,16 @@
       "sinceDate": "2026-12-13"
     },
     {
+      "id": "amazon/ergo-1.0",
+      "slug": "amazon-ergo-1-0",
+      "name": "Amazon Ergo",
+      "provider": "Amazon",
+      "oldBlended": 1.5,
+      "newBlended": 1.17,
+      "dropPct": 22,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "openai/gpt-5.6-sol",
       "slug": "openai-gpt-5-6-sol",
       "name": "GPT-5.6 Sol",
@@ -134,9 +164,29 @@
       "newBlended": 11.25,
       "dropPct": 9,
       "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "deepseek/deepseek-v3.2",
+      "slug": "deepseek-deepseek-v3-2",
+      "name": "DeepSeek V3.2",
+      "provider": "DeepSeek",
+      "oldBlended": 0.315,
+      "newBlended": 0.29,
+      "dropPct": 8,
+      "sinceDate": "2026-12-13"
     }
   ],
   "priceIncreases": [
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "slug": "qwen-qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "provider": "Qwen",
+      "oldBlended": 0.054,
+      "newBlended": 0.135,
+      "risePct": 150,
+      "sinceDate": "2026-12-13"
+    },
     {
       "id": "deepseek/deepseek-v4-pro-0813",
       "slug": "deepseek-deepseek-v4-pro-0813",
@@ -188,16 +238,6 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "google/gemma-4-26b-a4b-it",
-      "slug": "google-gemma-4-26b-a4b-it",
-      "name": "Gemma 4 26B A4B",
-      "provider": "Google",
-      "oldBlended": 0.1013,
-      "newBlended": 0.135,
-      "risePct": 33,
-      "sinceDate": "2026-12-13"
-    },
-    {
       "id": "qwen/qwen3-vl-235b-a22b-instruct",
       "slug": "qwen-qwen3-vl-235b-a22b-instruct",
       "name": "Qwen3 VL 235B A22B Instruct",
@@ -218,17 +258,35 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "thinkingmachines/inkling-2-mini",
-      "slug": "thinkingmachines-inkling-2-mini",
-      "name": "Inkling 2 Mini",
-      "provider": "Thinkingmachines",
-      "oldBlended": 0.105,
-      "newBlended": 0.1312,
-      "risePct": 25,
+      "id": "radixark/daisyrose-27b",
+      "slug": "radixark-daisyrose-27b",
+      "name": "DaisyRose 27B",
+      "provider": "Radixark",
+      "oldBlended": 0.5813,
+      "newBlended": 0.775,
+      "risePct": 33,
       "sinceDate": "2026-12-13"
     }
   ],
   "newlyDetected": [
+    {
+      "id": "mistralai/mistral-5-flash",
+      "slug": "mistralai-mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "provider": "Mistral",
+      "blendedPer1M": 0.123,
+      "inputPer1M": 0.084,
+      "outputPer1M": 0.24
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "slug": "mistralai-mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "provider": "Mistral",
+      "blendedPer1M": 0.0615,
+      "inputPer1M": 0.042,
+      "outputPer1M": 0.12
+    },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "slug": "deepseek-deepseek-v4-1-flash-1214",
@@ -258,6 +316,30 @@
     }
   ],
   "recentReleases": [
+    {
+      "id": "mistralai/mistral-5-flash",
+      "slug": "mistralai-mistral-5-flash",
+      "provider": "Mistral",
+      "name": "Mistral 5 Flash",
+      "createdDate": "2026-12-17",
+      "inputPer1M": 0.084,
+      "outputPer1M": 0.24,
+      "blendedPer1M": 0.123,
+      "cacheDiscountPct": 88,
+      "hasPage": true
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "slug": "mistralai-mistral-5-nano",
+      "provider": "Mistral",
+      "name": "Mistral 5 Nano",
+      "createdDate": "2026-12-17",
+      "inputPer1M": 0.042,
+      "outputPer1M": 0.12,
+      "blendedPer1M": 0.0615,
+      "cacheDiscountPct": 88,
+      "hasPage": true
+    },
     {
       "id": "juice/juice-1",
       "slug": "juice-juice-1",
@@ -324,10 +406,10 @@
       "provider": "Qwen",
       "name": "Qwen4 35B A3B",
       "createdDate": "2026-12-04",
-      "inputPer1M": 0.02,
-      "outputPer1M": 0.15,
-      "blendedPer1M": 0.0525,
-      "cacheDiscountPct": null,
+      "inputPer1M": 0.06,
+      "outputPer1M": 0.36,
+      "blendedPer1M": 0.135,
+      "cacheDiscountPct": 95,
       "hasPage": true
     },
     {
@@ -360,9 +442,9 @@
       "provider": "Amazon",
       "name": "Amazon Ergo",
       "createdDate": "2026-12-01",
-      "inputPer1M": 1,
-      "outputPer1M": 3,
-      "blendedPer1M": 1.5,
+      "inputPer1M": 0.78,
+      "outputPer1M": 2.34,
+      "blendedPer1M": 1.17,
       "cacheDiscountPct": 97,
       "hasPage": false
     },
@@ -411,30 +493,6 @@
       "inputPer1M": 0.03,
       "outputPer1M": 0.12,
       "blendedPer1M": 0.0525,
-      "cacheDiscountPct": 90,
-      "hasPage": false
-    },
-    {
-      "id": "upstage/solar-pro-4-contributor",
-      "slug": "upstage-solar-pro-4-contributor",
-      "provider": "Upstage",
-      "name": "Solar Pro 4 Contributor",
-      "createdDate": "2026-11-24",
-      "inputPer1M": 0.09,
-      "outputPer1M": 0.36,
-      "blendedPer1M": 0.1575,
-      "cacheDiscountPct": 80,
-      "hasPage": false
-    },
-    {
-      "id": "xiaomi/mimo-v2.6-flash-mopd",
-      "slug": "xiaomi-mimo-v2-6-flash-mopd",
-      "provider": "Xiaomi",
-      "name": "MiMo-V2.6-Flash-MOPD",
-      "createdDate": "2026-11-23",
-      "inputPer1M": 0.5,
-      "outputPer1M": 1,
-      "blendedPer1M": 0.625,
       "cacheDiscountPct": 90,
       "hasPage": false
     }

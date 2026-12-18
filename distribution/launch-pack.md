@@ -1,6 +1,6 @@
-# Launch Distribution Pack (2026-12-17)
+# Launch Distribution Pack (2026-12-18)
 
-> Generated automatically from live pricing data (320 paid models synced on 2026-12-17).
+> Generated automatically from live pricing data (320 paid models synced on 2026-12-18).
 > Replace `https://tokenmargin.pages.dev` with your live domain before posting.
 
 ---
@@ -16,14 +16,14 @@ Hi HN,
 While pricing an AI SaaS tool, I noticed almost every LLM token calculator only multiplies `input * price + output * price`. In production, that misses four things that quietly destroy AI SaaS margins:
 
 1. **Multi-turn agent loops** (a single user task often runs 6–12 LLM calls with accumulating context).
-2. **Exact prompt cache read rates** (227 models in our live feed publish exact cache read discounts—up to 98% off on Anthropic Claude Fable 5.2).
+2. **Exact prompt cache read rates** (228 models in our live feed publish exact cache read discounts—up to 98% off on Anthropic Claude Fable 5.2).
 3. **Long-context pricing cliffs** (48 models double input rates past a threshold—for example OpenAI GPT-6.3 Astra jumps past 272K tokens).
 4. **Payment / MoR fees + 5x power users** (combining Creem 3.9%+$0.40, Paddle 5%+$0.50, or Stripe global ~5.6%+$0.30 with heavy users).
 
 So I built TokenMargin (https://tokenmargin.pages.dev): a fast, zero-bloat calculator synced daily against 320 live paid models. It includes 8 agent workflow presets, a 5x power-user stress test, and automatic cheaper-alternative routing suggestions.
 
-Live data highlights from today (2026-12-17):
-- Price spread between flagship (OpenAI GPT-5.6 Cyber at $28.13/1M) and value (Qwen Qwen4 35B A3B at $0.0525/1M) is **536x**.
+Live data highlights from today (2026-12-18):
+- Price spread between flagship (OpenAI GPT-5.6 Cyber at $28.13/1M) and value (Mistral Mistral 5 Nano at $0.0615/1M) is **457x**.
 - Also includes a `/llms.txt` index if you want your own agents to read live model pricing.
 
 Would love feedback on which agent workflow presets or cost factors (e.g., reasoning tokens, tool-search fees) to add next!
@@ -38,8 +38,8 @@ Would love feedback on which agent workflow presets or cost factors (e.g., reaso
 **Body:**
 When building an AI wrapper or agent SaaS, your *average* user might look profitable at 75% gross margin—until your top 10% power users burn 5x the average tokens on multi-turn agent loops.
 
-A few real numbers from today's live model pricing (2026-12-17):
-- There is currently a **536x price gap** between top frontier endpoints (GPT-5.6 Cyber at $28.13/1M blended) and high-efficiency models (Qwen4 35B A3B at $0.0525/1M).
+A few real numbers from today's live model pricing (2026-12-18):
+- There is currently a **457x price gap** between top frontier endpoints (GPT-5.6 Cyber at $28.13/1M blended) and high-efficiency models (Mistral 5 Nano at $0.0615/1M).
 - Exact prompt caching can cut repeated system/repo context costs by up to **98%**.
 - With Lemon Squeezy winding down, payment fees (Creem 3.9%+$0.40 vs Paddle 5%+$0.50 vs Stripe Global ~5.6%+$0.30) eat another 5%–10% on $19–$29 plans before a single token is spent.
 
@@ -57,13 +57,13 @@ Most AI SaaS founders calculate LLM cost wrong.
 
 They multiply Input × Price + Output × Price and stop.
 
-I synced live pricing across 320 paid models today (2026-12-17) and built a free margin stress-tester. Here are 4 pricing traps killing AI SaaS profits 🧵👇
+I synced live pricing across 320 paid models today (2026-12-18) and built a free margin stress-tester. Here are 4 pricing traps killing AI SaaS profits 🧵👇
 
 **Tweet 2 (Price Spread):**
-1/ The price gap between frontier & value models just hit **536x**.
+1/ The price gap between frontier & value models just hit **457x**.
 
 - OpenAI GPT-5.6 Cyber: $28.13 / 1M blended
-- Qwen Qwen4 35B A3B: $0.0525 / 1M blended
+- Mistral Mistral 5 Nano: $0.0615 / 1M blended
 
 Routing 80% of boilerplate agent turns to a value model saves ~75%+ with almost zero quality loss.
 
@@ -95,10 +95,10 @@ Bookmark this before pricing your next AI product.
 **正文：**
 很多独立开发者做 AI 出海工具，定价 $19/$29 一个月，看着毛利很高，上线后被重度用户直接用亏。
 
-今天（2026-12-17）刚同步了全网 320 个最新付费大模型 API 价格，发现几个特别容易踩的坑：
-1. **旗舰 vs 高性价比模型价差高达 536 倍**：比如 GPT-5.6 Cyber 混合价 $28.13/1M，而 Qwen4 35B A3B 只要 $0.0525/1M，用两级路由能直接省掉 70%+ 算力费。
+今天（2026-12-18）刚同步了全网 320 个最新付费大模型 API 价格，发现几个特别容易踩的坑：
+1. **旗舰 vs 高性价比模型价差高达 457 倍**：比如 GPT-5.6 Cyber 混合价 $28.13/1M，而 Mistral 5 Nano 只要 $0.0615/1M，用两级路由能直接省掉 70%+ 算力费。
 2. **隐藏的“超长上下文悬崖”**：有 48 个模型超过阈值（如 200K–272K tokens）后价格直接翻倍！
-3. **缓存读价 + Batch 折扣**：227 个模型支持精确缓存读折扣（最高省 98%）。
+3. **缓存读价 + Batch 折扣**：228 个模型支持精确缓存读折扣（最高省 98%）。
 4. **出海收款损耗**：叠加 Creem (3.9%+$0.40) / Paddle (5%+$0.50) / Stripe 国际卡+税务 (~5.6%+$0.30)，低客单订阅必须提前测算 5 倍重度用户的盈亏线。
 
 所以我用全自动化脚本搭了个免费测算站（每天自动同步最新价格 + 一键导出 CSV 预算表）：

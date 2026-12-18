@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Qwen Qwen4 35B A3B API Pricing Calculator ($0.02/$0.15) | TokenMargin</title>
-  <meta name="description" content="Calculate Qwen Qwen4 35B A3B API costs with exact prompt caching, Batch API discounts, and AI SaaS gross margins. Updated 2026-12-17." />
+  <title>Qwen Qwen4 35B A3B API Pricing Calculator ($0.06/$0.36) | TokenMargin</title>
+  <meta name="description" content="Calculate Qwen Qwen4 35B A3B API costs with exact prompt caching (-95%), Batch API discounts, and AI SaaS gross margins. Updated 2026-12-18." />
   <link rel="canonical" href="https://tokenmargin.pages.dev/models/qwen-qwen4-35b-a3b/" />
-  <meta property="og:title" content="Qwen Qwen4 35B A3B API Pricing Calculator ($0.02/$0.15) | TokenMargin" />
-  <meta property="og:description" content="Calculate Qwen Qwen4 35B A3B API costs with exact prompt caching, Batch API discounts, and AI SaaS gross margins. Updated 2026-12-17." />
+  <meta property="og:title" content="Qwen Qwen4 35B A3B API Pricing Calculator ($0.06/$0.36) | TokenMargin" />
+  <meta property="og:description" content="Calculate Qwen Qwen4 35B A3B API costs with exact prompt caching (-95%), Batch API discounts, and AI SaaS gross margins. Updated 2026-12-18." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://tokenmargin.pages.dev/models/qwen-qwen4-35b-a3b/" />
   <link rel="stylesheet" href="/assets/style.css" />
   
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does Qwen Qwen4 35B A3B API cost per 1 million tokens?","acceptedAnswer":{"@type":"Answer","text":"Qwen Qwen4 35B A3B costs $0.02 per 1M input tokens and $0.15 per 1M output tokens (blended 3:1 rate: $0.0525/1M) as of 2026-12-17."}},{"@type":"Question","name":"Does Qwen4 35B A3B support prompt caching or Batch API discounts?","acceptedAnswer":{"@type":"Answer","text":"Standard cached read pricing is not explicitly listed in the live feed for this endpoint. Batch/async processing can typically reduce compute spend by ~50% where supported."}},{"@type":"Question","name":"Is Qwen4 35B A3B profitable for a $29/mo AI SaaS product?","acceptedAnswer":{"@type":"Answer","text":"It depends on turns per task and prompt cache hit rate. Use the calculator above to stress-test 5x power users after deducting Creem (3.9%+$0.40) or Stripe (~5.6%+$0.30) fees."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does Qwen Qwen4 35B A3B API cost per 1 million tokens?","acceptedAnswer":{"@type":"Answer","text":"Qwen Qwen4 35B A3B costs $0.06 per 1M input tokens and $0.36 per 1M output tokens (blended 3:1 rate: $0.135/1M) as of 2026-12-18."}},{"@type":"Question","name":"Does Qwen4 35B A3B support prompt caching or Batch API discounts?","acceptedAnswer":{"@type":"Answer","text":"Yes — cached input reads drop to $0.003/1M tokens (a 95% discount off standard input). Batch/async pricing is estimated at $0.03/1M input and $0.18/1M output."}},{"@type":"Question","name":"Is Qwen4 35B A3B profitable for a $29/mo AI SaaS product?","acceptedAnswer":{"@type":"Answer","text":"It depends on turns per task and prompt cache hit rate. Use the calculator above to stress-test 5x power users after deducting Creem (3.9%+$0.40) or Stripe (~5.6%+$0.30) fees."}}]}</script>
 </head>
 <body>
   <header class="site-header">
@@ -40,7 +40,7 @@
 <option value="de">Deutsch</option>
 <option value="fr">Français</option>
         </select>
-        <span class="badge badge-green">Synced 2026-12-17</span>
+        <span class="badge badge-green">Synced 2026-12-18</span>
       </div>
     </div>
   </header>
@@ -53,7 +53,7 @@
           <span class="badge badge-blue">Qwen</span>
           <span class="badge badge-muted">ultra-value tier</span>
           <span class="badge badge-green">Context: 1.0M</span>
-          
+          <span class="badge badge-green">Cache Read: -95%</span>
           
         </div>
         <h1>Qwen Qwen4 35B A3B API Pricing &amp; Cost Calculator</h1>
@@ -63,22 +63,22 @@
       <section class="grid-4" style="margin-bottom:24px">
         <div class="card">
           <div style="font-size:0.78rem;color:var(--text-soft);font-weight:700">INPUT / 1M TOKENS</div>
-          <div class="mono" style="font-size:1.6rem;font-weight:800;margin-top:4px">$0.02</div>
-          <div style="font-size:0.8rem;color:var(--text-muted)">Batch: $0.01/1M</div>
+          <div class="mono" style="font-size:1.6rem;font-weight:800;margin-top:4px">$0.06</div>
+          <div style="font-size:0.8rem;color:var(--text-muted)">Batch: $0.03/1M</div>
         </div>
         <div class="card">
           <div style="font-size:0.78rem;color:var(--text-soft);font-weight:700">OUTPUT / 1M TOKENS</div>
-          <div class="mono" style="font-size:1.6rem;font-weight:800;margin-top:4px">$0.15</div>
-          <div style="font-size:0.8rem;color:var(--text-muted)">Batch: $0.075/1M</div>
+          <div class="mono" style="font-size:1.6rem;font-weight:800;margin-top:4px">$0.36</div>
+          <div style="font-size:0.8rem;color:var(--text-muted)">Batch: $0.18/1M</div>
         </div>
         <div class="card">
           <div style="font-size:0.78rem;color:var(--text-soft);font-weight:700">PROMPT CACHE READ</div>
-          <div class="mono" style="font-size:1.6rem;font-weight:800;margin-top:4px;color:var(--green)">N/A</div>
-          <div style="font-size:0.8rem;color:var(--text-muted)">Provider-dependent</div>
+          <div class="mono" style="font-size:1.6rem;font-weight:800;margin-top:4px;color:var(--green)">$0.003</div>
+          <div style="font-size:0.8rem;color:var(--text-muted)">95% off input</div>
         </div>
         <div class="card">
           <div style="font-size:0.78rem;color:var(--text-soft);font-weight:700">BLENDED 3:1 RATE</div>
-          <div class="mono" style="font-size:1.6rem;font-weight:800;margin-top:4px">$0.0525</div>
+          <div class="mono" style="font-size:1.6rem;font-weight:800;margin-top:4px">$0.135</div>
           <div style="font-size:0.8rem;color:var(--text-muted)">Model ID: <span class="mono">qwen/qwen4-35b-a3b</span></div>
         </div>
       </section>
@@ -221,58 +221,58 @@
         <tr>
           <td><a href="/workflows/ai-coding-agent/"><strong>Coding Agent</strong></a></td>
           <td class="mono">2.42B</td>
-          <td class="mono"><strong>$37.44/mo</strong></td>
+          <td class="mono"><strong>$81.22/mo</strong></td>
           <td class="mono">$29/mo (100 users)</td>
-          <td class="mono" style="color:var(--green);font-weight:700">93.4%</td>
+          <td class="mono" style="color:var(--green);font-weight:700">91.9%</td>
         </tr>
         <tr>
           <td><a href="/workflows/rag-customer-support/"><strong>RAG Support Bot</strong></a></td>
           <td class="mono">178.5M</td>
-          <td class="mono"><strong>$3.964/mo</strong></td>
+          <td class="mono"><strong>$9.587/mo</strong></td>
           <td class="mono">$49/mo (250 users)</td>
-          <td class="mono" style="color:var(--green);font-weight:700">95.3%</td>
+          <td class="mono" style="color:var(--green);font-weight:700">95.2%</td>
         </tr>
         <tr>
           <td><a href="/workflows/programmatic-seo-engine/"><strong>pSEO Pipeline</strong></a></td>
           <td class="mono">114.0M</td>
-          <td class="mono"><strong>$3.685/mo</strong></td>
+          <td class="mono"><strong>$8.823/mo</strong></td>
           <td class="mono">$79/mo (10 users)</td>
-          <td class="mono" style="color:var(--green);font-weight:700">95.1%</td>
+          <td class="mono" style="color:var(--green);font-weight:700">94.5%</td>
         </tr>
         <tr>
           <td><a href="/workflows/pdf-contract-analyzer/"><strong>PDF Analyzer</strong></a></td>
           <td class="mono">402.0M</td>
-          <td class="mono"><strong>$5.797/mo</strong></td>
+          <td class="mono"><strong>$13.27/mo</strong></td>
           <td class="mono">$99/mo (80 users)</td>
-          <td class="mono" style="color:var(--green);font-weight:700">95.6%</td>
+          <td class="mono" style="color:var(--green);font-weight:700">95.5%</td>
         </tr>
         <tr>
           <td><a href="/workflows/ai-sdr-lead-enrichment/"><strong>AI SDR Agent</strong></a></td>
           <td class="mono">230.0M</td>
-          <td class="mono"><strong>$3.650/mo</strong></td>
+          <td class="mono"><strong>$9.120/mo</strong></td>
           <td class="mono">$79/mo (50 users)</td>
-          <td class="mono" style="color:var(--green);font-weight:700">95.5%</td>
+          <td class="mono" style="color:var(--green);font-weight:700">95.4%</td>
         </tr>
         <tr>
           <td><a href="/workflows/meeting-transcript-summarizer/"><strong>Meeting Summarizer</strong></a></td>
           <td class="mono">136.5M</td>
-          <td class="mono"><strong>$3.811/mo</strong></td>
+          <td class="mono"><strong>$10.26/mo</strong></td>
           <td class="mono">$19/mo (300 users)</td>
-          <td class="mono" style="color:var(--green);font-weight:700">93.9%</td>
+          <td class="mono" style="color:var(--green);font-weight:700">93.8%</td>
         </tr>
         <tr>
           <td><a href="/workflows/ecommerce-catalog-localizer/"><strong>Catalog Localizer</strong></a></td>
           <td class="mono">108.8M</td>
-          <td class="mono"><strong>$4.200/mo</strong></td>
+          <td class="mono"><strong>$10.12/mo</strong></td>
           <td class="mono">$59/mo (40 users)</td>
-          <td class="mono" style="color:var(--green);font-weight:700">95.2%</td>
+          <td class="mono" style="color:var(--green);font-weight:700">95.0%</td>
         </tr>
         <tr>
           <td><a href="/workflows/deep-research-multi-agent/"><strong>Deep Research Agent</strong></a></td>
           <td class="mono">427.7M</td>
-          <td class="mono"><strong>$9.526/mo</strong></td>
+          <td class="mono"><strong>$21.81/mo</strong></td>
           <td class="mono">$49/mo (60 users)</td>
-          <td class="mono" style="color:var(--green);font-weight:700">95.0%</td>
+          <td class="mono" style="color:var(--green);font-weight:700">94.5%</td>
         </tr></tbody>
           </table>
         </div>
@@ -285,22 +285,42 @@
               </div>
               <div class="link-grid">
                 
-                  <a class="link-tile" href="/compare/deepseek-deepseek-v4-1-flash-1214-vs-qwen-qwen4-35b-a3b/">
-                    <div class="tile-title">DeepSeek V4.1 Flash 1214 vs Qwen4 35B A3B</div>
-                    <div class="tile-meta mono">$0.1405 vs $0.0525 / 1M</div>
+                  <a class="link-tile" href="/compare/mistralai-mistral-5-flash-vs-qwen-qwen4-35b-a3b/">
+                    <div class="tile-title">Mistral 5 Flash vs Qwen4 35B A3B</div>
+                    <div class="tile-meta mono">$0.123 vs $0.135 / 1M</div>
                   </a>
-                  <a class="link-tile" href="/compare/deepseek-deepseek-v4-1-flash-1017-vs-qwen-qwen4-35b-a3b/">
-                    <div class="tile-title">DeepSeek V4.1 Flash 1017 vs Qwen4 35B A3B</div>
-                    <div class="tile-meta mono">$0.0963 vs $0.0525 / 1M</div>
+                  <a class="link-tile" href="/compare/mistralai-mistral-5-nano-vs-qwen-qwen4-35b-a3b/">
+                    <div class="tile-title">Mistral 5 Nano vs Qwen4 35B A3B</div>
+                    <div class="tile-meta mono">$0.0615 vs $0.135 / 1M</div>
                   </a>
               </div>
             </section>
 
-      
+      <section class="section">
+              <div class="section-head">
+                <h2>Lower-Cost Alternatives to Qwen4 35B A3B</h2>
+                <p>Route high-volume or boilerplate agent steps to these models to expand SaaS gross margin.</p>
+              </div>
+              <div class="link-grid">
+                
+                  <a class="link-tile" href="/models/mistralai-mistral-5-flash/">
+                    <div class="tile-title">Mistral Mistral 5 Flash</div>
+                    <div class="tile-meta mono">$0.123/1M · 9% cheaper</div>
+                  </a>
+                  <a class="link-tile" href="/models/z-ai-glm-5-3-flash/">
+                    <div class="tile-title">Zhipu AI GLM 5.3 Flash</div>
+                    <div class="tile-meta mono">$0.0775/1M · 43% cheaper</div>
+                  </a>
+                  <a class="link-tile" href="/models/mistralai-mistral-5-nano/">
+                    <div class="tile-title">Mistral Mistral 5 Nano</div>
+                    <div class="tile-meta mono">$0.0615/1M · 54% cheaper</div>
+                  </a>
+              </div>
+            </section>
 
       <section class="section faq-list">
         <div class="section-head"><h2>Frequently Asked Questions</h2></div>
-        <details open><summary>How much does Qwen Qwen4 35B A3B API cost per 1 million tokens?</summary><p>Qwen Qwen4 35B A3B costs $0.02 per 1M input tokens and $0.15 per 1M output tokens (blended 3:1 rate: $0.0525/1M) as of 2026-12-17.</p></details><details open><summary>Does Qwen4 35B A3B support prompt caching or Batch API discounts?</summary><p>Standard cached read pricing is not explicitly listed in the live feed for this endpoint. Batch/async processing can typically reduce compute spend by ~50% where supported.</p></details><details open><summary>Is Qwen4 35B A3B profitable for a $29/mo AI SaaS product?</summary><p>It depends on turns per task and prompt cache hit rate. Use the calculator above to stress-test 5x power users after deducting Creem (3.9%+$0.40) or Stripe (~5.6%+$0.30) fees.</p></details>
+        <details open><summary>How much does Qwen Qwen4 35B A3B API cost per 1 million tokens?</summary><p>Qwen Qwen4 35B A3B costs $0.06 per 1M input tokens and $0.36 per 1M output tokens (blended 3:1 rate: $0.135/1M) as of 2026-12-18.</p></details><details open><summary>Does Qwen4 35B A3B support prompt caching or Batch API discounts?</summary><p>Yes — cached input reads drop to $0.003/1M tokens (a 95% discount off standard input). Batch/async pricing is estimated at $0.03/1M input and $0.18/1M output.</p></details><details open><summary>Is Qwen4 35B A3B profitable for a $29/mo AI SaaS product?</summary><p>It depends on turns per task and prompt cache hit rate. Use the calculator above to stress-test 5x power users after deducting Creem (3.9%+$0.40) or Stripe (~5.6%+$0.30) fees.</p></details>
       </section>
 
       
