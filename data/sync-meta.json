@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-17T02:01:23.845Z",
-  "totalModels": 321,
+  "syncedAt": "2026-12-19T02:01:18.013Z",
+  "totalModels": 319,
   "featuredModels": 48,
-  "providersCount": 52,
-  "modelsWithExactCache": 229,
+  "providersCount": 53,
+  "modelsWithExactCache": 228,
   "modelsWithLongContextCliff": 48,
-  "snapshotDaysTracked": 5,
+  "snapshotDaysTracked": 6,
   "cheapestModel": {
     "id": "mistralai/mistral-nemo",
     "slug": "mistralai-mistral-nemo",
@@ -32,20 +32,36 @@
   },
   "newestFeatured": [
     {
-      "id": "qwen/qwen3.8-flash-next",
-      "provider": "Qwen",
-      "name": "Qwen3.8 Flash Next",
-      "inputPer1M": 0.15,
-      "outputPer1M": 0.5,
-      "cacheDiscountPct": 80
+      "id": "google/gemini-helium",
+      "provider": "Google",
+      "name": "Gemini Helium",
+      "inputPer1M": 1.5,
+      "outputPer1M": 7.5,
+      "cacheDiscountPct": 95
+    },
+    {
+      "id": "mistralai/mistral-5-flash",
+      "provider": "Mistral",
+      "name": "Mistral 5 Flash",
+      "inputPer1M": 0.084,
+      "outputPer1M": 0.24,
+      "cacheDiscountPct": 88
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "provider": "Mistral",
+      "name": "Mistral 5 Nano",
+      "inputPer1M": 0.042,
+      "outputPer1M": 0.12,
+      "cacheDiscountPct": 88
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "provider": "DeepSeek",
       "name": "DeepSeek V4.1 Flash 1214",
-      "inputPer1M": 0.034,
-      "outputPer1M": 0.46,
-      "cacheDiscountPct": 74
+      "inputPer1M": 0.15,
+      "outputPer1M": 0.6,
+      "cacheDiscountPct": 98
     },
     {
       "id": "openai/gpt-6.3-astra",
@@ -62,45 +78,47 @@
       "inputPer1M": 1.5,
       "outputPer1M": 7.5,
       "cacheDiscountPct": null
-    },
-    {
-      "id": "meta/muse-ember-1.1",
-      "provider": "Meta",
-      "name": "Muse Ember 1.1",
-      "inputPer1M": 0.07,
-      "outputPer1M": 0.35,
-      "cacheDiscountPct": 97
-    },
-    {
-      "id": "qwen/qwen4-35b-a3b",
-      "provider": "Qwen",
-      "name": "Qwen4 35B A3B",
-      "inputPer1M": 0.024,
-      "outputPer1M": 0.144,
-      "cacheDiscountPct": 95
     }
   ],
   "diff": {
-    "newModelsCount": 4,
-    "priceDropsCount": 12,
+    "newModelsCount": 7,
+    "priceDropsCount": 15,
     "newModels": [
       {
-        "id": "qwen/qwen3.8-flash-next",
-        "slug": "qwen-qwen3-8-flash-next",
-        "name": "Qwen3.8 Flash Next",
-        "provider": "Qwen",
-        "blendedPer1M": 0.2375,
-        "inputPer1M": 0.15,
-        "outputPer1M": 0.5
+        "id": "google/gemini-helium",
+        "slug": "google-gemini-helium",
+        "name": "Gemini Helium",
+        "provider": "Google",
+        "blendedPer1M": 3,
+        "inputPer1M": 1.5,
+        "outputPer1M": 7.5
+      },
+      {
+        "id": "mistralai/mistral-5-flash",
+        "slug": "mistralai-mistral-5-flash",
+        "name": "Mistral 5 Flash",
+        "provider": "Mistral",
+        "blendedPer1M": 0.123,
+        "inputPer1M": 0.084,
+        "outputPer1M": 0.24
+      },
+      {
+        "id": "mistralai/mistral-5-nano",
+        "slug": "mistralai-mistral-5-nano",
+        "name": "Mistral 5 Nano",
+        "provider": "Mistral",
+        "blendedPer1M": 0.0615,
+        "inputPer1M": 0.042,
+        "outputPer1M": 0.12
       },
       {
         "id": "deepseek/deepseek-v4.1-flash-1214",
         "slug": "deepseek-deepseek-v4-1-flash-1214",
         "name": "DeepSeek V4.1 Flash 1214",
         "provider": "DeepSeek",
-        "blendedPer1M": 0.1405,
-        "inputPer1M": 0.034,
-        "outputPer1M": 0.46
+        "blendedPer1M": 0.2625,
+        "inputPer1M": 0.15,
+        "outputPer1M": 0.6
       },
       {
         "id": "meta/muse-ember-1.1",
@@ -110,6 +128,15 @@
         "blendedPer1M": 0.14,
         "inputPer1M": 0.07,
         "outputPer1M": 0.35
+      },
+      {
+        "id": "nex-agi/nex-ic",
+        "slug": "nex-agi-nex-ic",
+        "name": "Nex-IC",
+        "provider": "Nex Agi",
+        "blendedPer1M": 1.05,
+        "inputPer1M": 0.6,
+        "outputPer1M": 2.4
       },
       {
         "id": "juice/juice-1",
@@ -133,13 +160,23 @@
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "deepseek/deepseek-v4.1-flash-1017",
-        "slug": "deepseek-deepseek-v4-1-flash-1017",
-        "name": "DeepSeek V4.1 Flash 1017",
-        "provider": "DeepSeek",
-        "oldBlended": 0.2625,
-        "newBlended": 0.0963,
-        "dropPct": 63,
+        "id": "thinkingmachines/inkling-2-mini",
+        "slug": "thinkingmachines-inkling-2-mini",
+        "name": "Inkling 2 Mini",
+        "provider": "Thinkingmachines",
+        "oldBlended": 0.105,
+        "newBlended": 0.0433,
+        "dropPct": 59,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "reflection/beam-1.0-501b-a23b",
+        "slug": "reflection-beam-1-0-501b-a23b",
+        "name": "Beam 1.0 501B A23B",
+        "provider": "Reflection",
+        "oldBlended": 0.475,
+        "newBlended": 0.1938,
+        "dropPct": 59,
         "sinceDate": "2026-12-13"
       },
       {
@@ -153,13 +190,43 @@
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "meta/muse-glimmer-30b",
-        "slug": "meta-muse-glimmer-30b",
-        "name": "Muse Glimmer 30B",
-        "provider": "Meta",
-        "oldBlended": 0.525,
-        "newBlended": 0.3225,
-        "dropPct": 39,
+        "id": "nvidia/nemotron-3.5-lightning",
+        "slug": "nvidia-nemotron-3-5-lightning",
+        "name": "Nemotron 3.5 Lightning",
+        "provider": "NVIDIA",
+        "oldBlended": 0.0775,
+        "newBlended": 0.039,
+        "dropPct": 50,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "z-ai/glm-5",
+        "slug": "z-ai-glm-5",
+        "name": "GLM 5",
+        "provider": "Zhipu AI",
+        "oldBlended": 1.55,
+        "newBlended": 0.93,
+        "dropPct": 40,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "slug": "deepseek-deepseek-v4-1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "provider": "DeepSeek",
+        "oldBlended": 0.2625,
+        "newBlended": 0.175,
+        "dropPct": 33,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "z-ai/glm-5.3-flash",
+        "slug": "z-ai-glm-5-3-flash",
+        "name": "GLM 5.3 Flash",
+        "provider": "Zhipu AI",
+        "oldBlended": 0.1155,
+        "newBlended": 0.0775,
+        "dropPct": 33,
         "sinceDate": "2026-12-13"
       },
       {
@@ -180,46 +247,6 @@
         "oldBlended": 1,
         "newBlended": 0.7375,
         "dropPct": 26,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "qwen/qwen3.8-27b",
-        "slug": "qwen-qwen3-8-27b",
-        "name": "Qwen3.8 27B",
-        "provider": "Qwen",
-        "oldBlended": 0.535,
-        "newBlended": 0.4012,
-        "dropPct": 25,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "nvidia/nemotron-3.5-lightning",
-        "slug": "nvidia-nemotron-3-5-lightning",
-        "name": "Nemotron 3.5 Lightning",
-        "provider": "NVIDIA",
-        "oldBlended": 0.0775,
-        "newBlended": 0.06,
-        "dropPct": 23,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "deepseek/deepseek-v4-pro",
-        "slug": "deepseek-deepseek-v4-pro",
-        "name": "DeepSeek V4 Pro 0423",
-        "provider": "DeepSeek",
-        "oldBlended": 1.044,
-        "newBlended": 0.8247,
-        "dropPct": 21,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "qwen/qwen3.5-9b",
-        "slug": "qwen-qwen3-5-9b",
-        "name": "Qwen3.5-9B",
-        "provider": "Qwen",
-        "oldBlended": 0.095,
-        "newBlended": 0.0825,
-        "dropPct": 13,
         "sinceDate": "2026-12-13"
       }
     ]
