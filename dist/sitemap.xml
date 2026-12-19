@@ -19,6 +19,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://tokenmargin.pages.dev/models/meta-muse-glimmer-1-5/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tokenmargin.pages.dev/models/google-gemini-helium/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
@@ -301,199 +307,193 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/models/z-ai-glm-5-3-flash/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-google-gemini-helium/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-mistralai-mistral-5-flash/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-google-gemini-nano-banana-3/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-mistralai-mistral-5-nano/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-mistralai-mistral-5-flash/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-deepseek-deepseek-v4-1-flash-1214/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-mistralai-mistral-5-nano/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-deepseek-deepseek-v4-1-flash-1017/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-deepseek-deepseek-v4-1-flash-1214/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-openai-gpt-6-3-astra/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-deepseek-deepseek-v4-1-flash-1017/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-openai-gpt-6-2-astra-pro/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-openai-gpt-6-3-astra/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-meta-muse-ember-1-1/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-openai-gpt-6-2-astra-pro/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-meta-muse-ember/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-qwen-qwen4-35b-a3b/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-qwen-qwen4-35b-a3b/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-qwen-qwen4-max/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-qwen-qwen4-max/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-minimax-minimax-m4/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-minimax-minimax-m4/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-minimax-minimax-m3-1-flash/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-minimax-minimax-m3-1-flash/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-z-ai-glm-5-4/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-z-ai-glm-5-4/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-z-ai-glm-5-3-flashx-legal/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-z-ai-glm-5-3-flashx-legal/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-anthropic-claude-fable-5-2/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-anthropic-claude-fable-5-2/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-anthropic-claude-mythos-5-2/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-anthropic-claude-mythos-5-2/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-moonshotai-kimi-k3-1-pro/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-moonshotai-kimi-k3-1-pro/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-x-ai-grok-4-7/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-helium-vs-x-ai-grok-4-7/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-ember-1-1-vs-google-gemini-helium/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-nano-banana-3-vs-mistralai-mistral-5-flash/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-ember-1-1-vs-google-gemini-nano-banana-3/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-nano-banana-3-vs-mistralai-mistral-5-nano/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-ember-1-1-vs-mistralai-mistral-5-flash/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-nano-banana-3-vs-deepseek-deepseek-v4-1-flash-1214/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-ember-1-1-vs-mistralai-mistral-5-nano/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-nano-banana-3-vs-deepseek-deepseek-v4-1-flash-1017/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-ember-1-1-vs-deepseek-deepseek-v4-1-flash-1214/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-nano-banana-3-vs-openai-gpt-6-3-astra/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-ember-1-1-vs-deepseek-deepseek-v4-1-flash-1017/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-nano-banana-3-vs-openai-gpt-6-2-astra-pro/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-ember-1-1-vs-openai-gpt-6-3-astra/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-nano-banana-3-vs-meta-muse-ember-1-1/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-ember-1-1-vs-openai-gpt-6-2-astra-pro/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-nano-banana-3-vs-meta-muse-ember/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-ember-1-1-vs-qwen-qwen4-35b-a3b/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-nano-banana-3-vs-qwen-qwen4-35b-a3b/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-ember-1-1-vs-qwen-qwen4-max/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-nano-banana-3-vs-qwen-qwen4-max/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-ember-1-1-vs-minimax-minimax-m4/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-nano-banana-3-vs-minimax-minimax-m4/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-ember-1-1-vs-minimax-minimax-m3-1-flash/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-nano-banana-3-vs-minimax-minimax-m3-1-flash/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-ember-1-1-vs-z-ai-glm-5-4/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-nano-banana-3-vs-z-ai-glm-5-4/</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://tokenmargin.pages.dev/compare/google-gemini-nano-banana-3-vs-z-ai-glm-5-3-flashx-legal/</loc>
+    <loc>https://tokenmargin.pages.dev/compare/meta-muse-ember-1-1-vs-z-ai-glm-5-3-flashx-legal/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>

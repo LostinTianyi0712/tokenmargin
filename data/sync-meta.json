@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-19T02:01:18.013Z",
-  "totalModels": 319,
+  "syncedAt": "2026-12-19T08:15:34.429Z",
+  "totalModels": 321,
   "featuredModels": 48,
-  "providersCount": 53,
-  "modelsWithExactCache": 228,
+  "providersCount": 54,
+  "modelsWithExactCache": 230,
   "modelsWithLongContextCliff": 48,
-  "snapshotDaysTracked": 6,
+  "snapshotDaysTracked": 7,
   "cheapestModel": {
     "id": "mistralai/mistral-nemo",
     "slug": "mistralai-mistral-nemo",
@@ -31,6 +31,14 @@
     "isPriorityProvider": true
   },
   "newestFeatured": [
+    {
+      "id": "meta/muse-glimmer-1.5",
+      "provider": "Meta",
+      "name": "Muse Glimmer 1.5",
+      "inputPer1M": 0.3,
+      "outputPer1M": 1.2,
+      "cacheDiscountPct": 87
+    },
     {
       "id": "google/gemini-helium",
       "provider": "Google",
@@ -59,9 +67,9 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "provider": "DeepSeek",
       "name": "DeepSeek V4.1 Flash 1214",
-      "inputPer1M": 0.15,
-      "outputPer1M": 0.6,
-      "cacheDiscountPct": 98
+      "inputPer1M": 0.034,
+      "outputPer1M": 0.75,
+      "cacheDiscountPct": 47
     },
     {
       "id": "openai/gpt-6.3-astra",
@@ -70,20 +78,21 @@
       "inputPer1M": 8,
       "outputPer1M": 40,
       "cacheDiscountPct": 95
-    },
-    {
-      "id": "google/gemini-nano-banana-3",
-      "provider": "Google",
-      "name": "Nano Banana 3",
-      "inputPer1M": 1.5,
-      "outputPer1M": 7.5,
-      "cacheDiscountPct": null
     }
   ],
   "diff": {
-    "newModelsCount": 7,
+    "newModelsCount": 9,
     "priceDropsCount": 15,
     "newModels": [
+      {
+        "id": "meta/muse-glimmer-1.5",
+        "slug": "meta-muse-glimmer-1-5",
+        "name": "Muse Glimmer 1.5",
+        "provider": "Meta",
+        "blendedPer1M": 0.525,
+        "inputPer1M": 0.3,
+        "outputPer1M": 1.2
+      },
       {
         "id": "google/gemini-helium",
         "slug": "google-gemini-helium",
@@ -116,9 +125,9 @@
         "slug": "deepseek-deepseek-v4-1-flash-1214",
         "name": "DeepSeek V4.1 Flash 1214",
         "provider": "DeepSeek",
-        "blendedPer1M": 0.2625,
-        "inputPer1M": 0.15,
-        "outputPer1M": 0.6
+        "blendedPer1M": 0.213,
+        "inputPer1M": 0.034,
+        "outputPer1M": 0.75
       },
       {
         "id": "meta/muse-ember-1.1",
@@ -128,6 +137,15 @@
         "blendedPer1M": 0.14,
         "inputPer1M": 0.07,
         "outputPer1M": 0.35
+      },
+      {
+        "id": "prime-intellect/intellect-4",
+        "slug": "prime-intellect-intellect-4",
+        "name": "INTELLECT-4",
+        "provider": "Prime Intellect",
+        "blendedPer1M": 0.175,
+        "inputPer1M": 0.1,
+        "outputPer1M": 0.4
       },
       {
         "id": "nex-agi/nex-ic",
@@ -177,6 +195,16 @@
         "oldBlended": 0.475,
         "newBlended": 0.1938,
         "dropPct": 59,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "openai/gpt-oss-120b",
+        "slug": "openai-gpt-oss-120b",
+        "name": "gpt-oss-120b",
+        "provider": "OpenAI",
+        "oldBlended": 0.1575,
+        "newBlended": 0.0703,
+        "dropPct": 55,
         "sinceDate": "2026-12-13"
       },
       {
@@ -237,16 +265,6 @@
         "oldBlended": 0.355,
         "newBlended": 0.2363,
         "dropPct": 33,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "z-ai/glm-4.7",
-        "slug": "z-ai-glm-4-7",
-        "name": "GLM 4.7",
-        "provider": "Zhipu AI",
-        "oldBlended": 1,
-        "newBlended": 0.7375,
-        "dropPct": 26,
         "sinceDate": "2026-12-13"
       }
     ]
