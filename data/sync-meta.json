@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-20T02:01:11.610Z",
+  "syncedAt": "2026-12-20T08:31:41.939Z",
   "totalModels": 321,
   "featuredModels": 48,
   "providersCount": 54,
@@ -82,7 +82,7 @@
   ],
   "diff": {
     "newModelsCount": 9,
-    "priceDropsCount": 14,
+    "priceDropsCount": 15,
     "newModels": [
       {
         "id": "meta/muse-glimmer-1.5",
@@ -258,13 +258,13 @@
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "z-ai/glm-4.7",
-        "slug": "z-ai-glm-4-7",
-        "name": "GLM 4.7",
-        "provider": "Zhipu AI",
-        "oldBlended": 1,
-        "newBlended": 0.7375,
-        "dropPct": 26,
+        "id": "qwen/qwen3.5-35b-a3b",
+        "slug": "qwen-qwen3-5-35b-a3b",
+        "name": "Qwen3.5-35B-A3B",
+        "provider": "Qwen",
+        "oldBlended": 0.355,
+        "newBlended": 0.2363,
+        "dropPct": 33,
         "sinceDate": "2026-12-13"
       }
     ]

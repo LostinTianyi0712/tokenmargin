@@ -1,6 +1,6 @@
 # TokenMargin
 > AI Agent API Cost, Prompt Caching & SaaS Unit Economics Calculator
-> Live pricing synced: 2026-12-20T02:01:11.610Z (321 paid API models across 54 providers; 8 day(s) of historical price snapshots).
+> Live pricing synced: 2026-12-20T08:31:41.939Z (321 paid API models across 54 providers; 8 day(s) of historical price snapshots).
 
 ## Core Tools & Radar
 - [AI Agent API Cost & SaaS Margin Calculator](https://tokenmargin.pages.dev/)
