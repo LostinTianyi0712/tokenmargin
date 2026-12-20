@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-19T02:01:18.013Z",
-  "snapshotDaysTracked": 6,
+  "updatedAt": "2026-12-20T02:01:11.610Z",
+  "snapshotDaysTracked": 8,
   "firstSnapshotDate": "2026-12-13",
-  "latestSnapshotDate": "2026-12-19",
+  "latestSnapshotDate": "2026-12-20",
   "comparedAgainstDate": "2026-12-13",
   "tierStats": [
     {
       "tier": "ultra-value",
-      "count": 94,
+      "count": 93,
       "min": 0.0293,
-      "median": 0.15,
-      "max": 0.292
+      "median": 0.14,
+      "max": 0.29
     },
     {
       "tier": "value",
-      "count": 98,
+      "count": 100,
       "min": 0.3,
-      "median": 0.625,
+      "median": 0.6125,
       "max": 1.17
     },
     {
       "tier": "balanced",
-      "count": 74,
+      "count": 75,
       "min": 1.2,
       "median": 3,
       "max": 4.375
@@ -66,6 +66,16 @@
       "sinceDate": "2026-12-13"
     },
     {
+      "id": "openai/gpt-oss-120b",
+      "slug": "openai-gpt-oss-120b",
+      "name": "gpt-oss-120b",
+      "provider": "OpenAI",
+      "oldBlended": 0.1575,
+      "newBlended": 0.0703,
+      "dropPct": 55,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "thinkingmachines/inkling-2-small",
       "slug": "thinkingmachines-inkling-2-small",
       "name": "Inkling 2 Small",
@@ -86,6 +96,16 @@
       "sinceDate": "2026-12-13"
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "slug": "deepseek-deepseek-v4-1-flash-1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "provider": "DeepSeek",
+      "oldBlended": 0.2625,
+      "newBlended": 0.147,
+      "dropPct": 44,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "z-ai/glm-5",
       "slug": "z-ai-glm-5",
       "name": "GLM 5",
@@ -96,32 +116,12 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1017",
-      "slug": "deepseek-deepseek-v4-1-flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017",
-      "provider": "DeepSeek",
-      "oldBlended": 0.2625,
-      "newBlended": 0.175,
-      "dropPct": 33,
-      "sinceDate": "2026-12-13"
-    },
-    {
       "id": "z-ai/glm-5.3-flash",
       "slug": "z-ai-glm-5-3-flash",
       "name": "GLM 5.3 Flash",
       "provider": "Zhipu AI",
       "oldBlended": 0.1155,
       "newBlended": 0.0775,
-      "dropPct": 33,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "qwen/qwen3.5-35b-a3b",
-      "slug": "qwen-qwen3-5-35b-a3b",
-      "name": "Qwen3.5-35B-A3B",
-      "provider": "Qwen",
-      "oldBlended": 0.355,
-      "newBlended": 0.2363,
       "dropPct": 33,
       "sinceDate": "2026-12-13"
     },
@@ -174,16 +174,6 @@
       "newBlended": 0.29,
       "dropPct": 8,
       "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "qwen/qwen3.6-35b-a3b",
-      "slug": "qwen-qwen3-6-35b-a3b",
-      "name": "Qwen3.6 35B A3B",
-      "provider": "Qwen",
-      "oldBlended": 0.3073,
-      "newBlended": 0.292,
-      "dropPct": 5,
-      "sinceDate": "2026-12-13"
     }
   ],
   "priceIncreases": [
@@ -225,6 +215,16 @@
       "oldBlended": 0.7943,
       "newBlended": 1.138,
       "risePct": 43,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "moonshotai/kimi-k2.5",
+      "slug": "moonshotai-kimi-k2-5",
+      "name": "Kimi K2.5",
+      "provider": "Moonshot",
+      "oldBlended": 1,
+      "newBlended": 1.2,
+      "risePct": 20,
       "sinceDate": "2026-12-13"
     },
     {
@@ -270,6 +270,15 @@
   ],
   "newlyDetected": [
     {
+      "id": "meta/muse-glimmer-1.5",
+      "slug": "meta-muse-glimmer-1-5",
+      "name": "Muse Glimmer 1.5",
+      "provider": "Meta",
+      "blendedPer1M": 0.525,
+      "inputPer1M": 0.3,
+      "outputPer1M": 1.2
+    },
+    {
       "id": "google/gemini-helium",
       "slug": "google-gemini-helium",
       "name": "Gemini Helium",
@@ -301,8 +310,8 @@
       "slug": "deepseek-deepseek-v4-1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
-      "blendedPer1M": 0.2625,
-      "inputPer1M": 0.15,
+      "blendedPer1M": 0.1755,
+      "inputPer1M": 0.034,
       "outputPer1M": 0.6
     },
     {
@@ -313,6 +322,15 @@
       "blendedPer1M": 0.14,
       "inputPer1M": 0.07,
       "outputPer1M": 0.35
+    },
+    {
+      "id": "prime-intellect/intellect-4",
+      "slug": "prime-intellect-intellect-4",
+      "name": "INTELLECT-4",
+      "provider": "Prime Intellect",
+      "blendedPer1M": 0.175,
+      "inputPer1M": 0.1,
+      "outputPer1M": 0.4
     },
     {
       "id": "nex-agi/nex-ic",
@@ -334,6 +352,30 @@
     }
   ],
   "recentReleases": [
+    {
+      "id": "prime-intellect/intellect-4",
+      "slug": "prime-intellect-intellect-4",
+      "provider": "Prime Intellect",
+      "name": "INTELLECT-4",
+      "createdDate": "2026-12-19",
+      "inputPer1M": 0.1,
+      "outputPer1M": 0.4,
+      "blendedPer1M": 0.175,
+      "cacheDiscountPct": 90,
+      "hasPage": false
+    },
+    {
+      "id": "meta/muse-glimmer-1.5",
+      "slug": "meta-muse-glimmer-1-5",
+      "provider": "Meta",
+      "name": "Muse Glimmer 1.5",
+      "createdDate": "2026-12-18",
+      "inputPer1M": 0.3,
+      "outputPer1M": 1.2,
+      "blendedPer1M": 0.525,
+      "cacheDiscountPct": 87,
+      "hasPage": true
+    },
     {
       "id": "google/gemini-helium",
       "slug": "google-gemini-helium",
@@ -400,10 +442,10 @@
       "provider": "DeepSeek",
       "name": "DeepSeek V4.1 Flash 1214",
       "createdDate": "2026-12-14",
-      "inputPer1M": 0.15,
+      "inputPer1M": 0.034,
       "outputPer1M": 0.6,
-      "blendedPer1M": 0.2625,
-      "cacheDiscountPct": 98,
+      "blendedPer1M": 0.1755,
+      "cacheDiscountPct": 51,
       "hasPage": true
     },
     {
@@ -488,30 +530,6 @@
       "outputPer1M": 2.34,
       "blendedPer1M": 1.17,
       "cacheDiscountPct": 97,
-      "hasPage": false
-    },
-    {
-      "id": "stepfun/step-5",
-      "slug": "stepfun-step-5",
-      "provider": "Stepfun",
-      "name": "Step 5",
-      "createdDate": "2026-11-30",
-      "inputPer1M": 1,
-      "outputPer1M": 2.7,
-      "blendedPer1M": 1.425,
-      "cacheDiscountPct": 90,
-      "hasPage": false
-    },
-    {
-      "id": "inclusionai/lingsante-3.1-air-vl",
-      "slug": "inclusionai-lingsante-3-1-air-vl",
-      "provider": "Inclusionai",
-      "name": "LingSante 3.1 Air VL",
-      "createdDate": "2026-11-26",
-      "inputPer1M": 0.12,
-      "outputPer1M": 0.36,
-      "blendedPer1M": 0.18,
-      "cacheDiscountPct": 80,
       "hasPage": false
     }
   ]
