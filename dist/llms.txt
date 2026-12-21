@@ -1,6 +1,6 @@
 # TokenMargin
 > AI Agent API Cost, Prompt Caching & SaaS Unit Economics Calculator
-> Live pricing synced: 2026-12-21T02:01:24.095Z (321 paid API models across 54 providers; 9 day(s) of historical price snapshots).
+> Live pricing synced: 2026-12-21T09:19:53.665Z (321 paid API models across 54 providers; 9 day(s) of historical price snapshots).
 
 ## Core Tools & Radar
 - [AI Agent API Cost & SaaS Margin Calculator](https://tokenmargin.pages.dev/)
@@ -49,7 +49,7 @@
 - [Anthropic Claude Mythos 5 ($10 in / $50 out per 1M)](https://tokenmargin.pages.dev/models/anthropic-claude-mythos-5/)
 - [Anthropic Claude Mythos 5.1 ($10 in / $50 out per 1M)](https://tokenmargin.pages.dev/models/anthropic-claude-mythos-5-1/)
 - [OpenAI GPT-6.1 Terra Pro ($1 in / $5 out per 1M)](https://tokenmargin.pages.dev/models/openai-gpt-6-1-terra-pro/)
-- [Moonshot Kimi K3.1 Pro ($0.207 in / $8.1 out per 1M)](https://tokenmargin.pages.dev/models/moonshotai-kimi-k3-1-pro/)
+- [Moonshot Kimi K3.1 Pro ($0.2298 in / $8.991 out per 1M)](https://tokenmargin.pages.dev/models/moonshotai-kimi-k3-1-pro/)
 - [MiniMax MiniMax M3.1 Flash ($0.15 in / $0.6 out per 1M)](https://tokenmargin.pages.dev/models/minimax-minimax-m3-1-flash/)
 - [DeepSeek DeepSeek V4.1 Flash 1017 ($0.098 in / $0.294 out per 1M)](https://tokenmargin.pages.dev/models/deepseek-deepseek-v4-1-flash-1017/)
 - [Meta Muse Spark Open ($1.25 in / $4.25 out per 1M)](https://tokenmargin.pages.dev/models/meta-muse-spark-open/)
@@ -85,7 +85,7 @@
 - [Muse Glimmer 1.5 vs GLM 5.3 FlashX Legal (Muse Glimmer 1.5 is 11% cheaper)](https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-z-ai-glm-5-3-flashx-legal/)
 - [Muse Glimmer 1.5 vs Claude Fable 5.2 (Muse Glimmer 1.5 is 97% cheaper)](https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-anthropic-claude-fable-5-2/)
 - [Muse Glimmer 1.5 vs Claude Mythos 5.2 (Muse Glimmer 1.5 is 97% cheaper)](https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-anthropic-claude-mythos-5-2/)
-- [Muse Glimmer 1.5 vs Kimi K3.1 Pro (Muse Glimmer 1.5 is 76% cheaper)](https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-moonshotai-kimi-k3-1-pro/)
+- [Muse Glimmer 1.5 vs Kimi K3.1 Pro (Muse Glimmer 1.5 is 78% cheaper)](https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-moonshotai-kimi-k3-1-pro/)
 - [Muse Glimmer 1.5 vs Grok 4.7 (Muse Glimmer 1.5 is 83% cheaper)](https://tokenmargin.pages.dev/compare/meta-muse-glimmer-1-5-vs-x-ai-grok-4-7/)
 - [Muse Ember 1.1 vs Gemini Helium (Muse Ember 1.1 is 95% cheaper)](https://tokenmargin.pages.dev/compare/meta-muse-ember-1-1-vs-google-gemini-helium/)
 - [Muse Ember 1.1 vs Nano Banana 3 (Muse Ember 1.1 is 95% cheaper)](https://tokenmargin.pages.dev/compare/meta-muse-ember-1-1-vs-google-gemini-nano-banana-3/)
