@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-20T02:01:11.610Z",
+  "syncedAt": "2026-12-21T02:01:24.095Z",
   "totalModels": 321,
   "featuredModels": 48,
   "providersCount": 54,
-  "modelsWithExactCache": 230,
+  "modelsWithExactCache": 231,
   "modelsWithLongContextCliff": 48,
-  "snapshotDaysTracked": 8,
+  "snapshotDaysTracked": 9,
   "cheapestModel": {
     "id": "mistralai/mistral-nemo",
     "slug": "mistralai-mistral-nemo",
@@ -82,7 +82,7 @@
   ],
   "diff": {
     "newModelsCount": 9,
-    "priceDropsCount": 14,
+    "priceDropsCount": 15,
     "newModels": [
       {
         "id": "meta/muse-glimmer-1.5",
@@ -218,16 +218,6 @@
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "nvidia/nemotron-3.5-lightning",
-        "slug": "nvidia-nemotron-3-5-lightning",
-        "name": "Nemotron 3.5 Lightning",
-        "provider": "NVIDIA",
-        "oldBlended": 0.0775,
-        "newBlended": 0.039,
-        "dropPct": 50,
-        "sinceDate": "2026-12-13"
-      },
-      {
         "id": "deepseek/deepseek-v4.1-flash-1017",
         "slug": "deepseek-deepseek-v4-1-flash-1017",
         "name": "DeepSeek V4.1 Flash 1017",
@@ -235,6 +225,16 @@
         "oldBlended": 0.2625,
         "newBlended": 0.147,
         "dropPct": 44,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-lightning",
+        "slug": "nvidia-nemotron-3-5-lightning",
+        "name": "Nemotron 3.5 Lightning",
+        "provider": "NVIDIA",
+        "oldBlended": 0.0775,
+        "newBlended": 0.0438,
+        "dropPct": 43,
         "sinceDate": "2026-12-13"
       },
       {
@@ -258,13 +258,13 @@
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "z-ai/glm-4.7",
-        "slug": "z-ai-glm-4-7",
-        "name": "GLM 4.7",
-        "provider": "Zhipu AI",
-        "oldBlended": 1,
-        "newBlended": 0.7375,
-        "dropPct": 26,
+        "id": "qwen/qwen3.5-35b-a3b",
+        "slug": "qwen-qwen3-5-35b-a3b",
+        "name": "Qwen3.5-35B-A3B",
+        "provider": "Qwen",
+        "oldBlended": 0.355,
+        "newBlended": 0.2363,
+        "dropPct": 33,
         "sinceDate": "2026-12-13"
       }
     ]

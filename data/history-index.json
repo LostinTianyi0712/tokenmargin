@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-20T02:01:11.610Z",
-  "snapshotDaysTracked": 8,
+  "updatedAt": "2026-12-21T02:01:24.095Z",
+  "snapshotDaysTracked": 9,
   "firstSnapshotDate": "2026-12-13",
-  "latestSnapshotDate": "2026-12-20",
+  "latestSnapshotDate": "2026-12-21",
   "comparedAgainstDate": "2026-12-13",
   "tierStats": [
     {
       "tier": "ultra-value",
       "count": 93,
       "min": 0.0293,
-      "median": 0.14,
+      "median": 0.1375,
       "max": 0.29
     },
     {
       "tier": "value",
-      "count": 100,
+      "count": 98,
       "min": 0.3,
-      "median": 0.6125,
-      "max": 1.17
+      "median": 0.6,
+      "max": 1.15
     },
     {
       "tier": "balanced",
-      "count": 75,
+      "count": 77,
       "min": 1.2,
       "median": 3,
       "max": 4.375
@@ -86,16 +86,6 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "nvidia/nemotron-3.5-lightning",
-      "slug": "nvidia-nemotron-3-5-lightning",
-      "name": "Nemotron 3.5 Lightning",
-      "provider": "NVIDIA",
-      "oldBlended": 0.0775,
-      "newBlended": 0.039,
-      "dropPct": 50,
-      "sinceDate": "2026-12-13"
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "slug": "deepseek-deepseek-v4-1-flash-1017",
       "name": "DeepSeek V4.1 Flash 1017",
@@ -103,6 +93,16 @@
       "oldBlended": 0.2625,
       "newBlended": 0.147,
       "dropPct": 44,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning",
+      "slug": "nvidia-nemotron-3-5-lightning",
+      "name": "Nemotron 3.5 Lightning",
+      "provider": "NVIDIA",
+      "oldBlended": 0.0775,
+      "newBlended": 0.0438,
+      "dropPct": 43,
       "sinceDate": "2026-12-13"
     },
     {
@@ -126,6 +126,16 @@
       "sinceDate": "2026-12-13"
     },
     {
+      "id": "qwen/qwen3.5-35b-a3b",
+      "slug": "qwen-qwen3-5-35b-a3b",
+      "name": "Qwen3.5-35B-A3B",
+      "provider": "Qwen",
+      "oldBlended": 0.355,
+      "newBlended": 0.2363,
+      "dropPct": 33,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "z-ai/glm-4.7",
       "slug": "z-ai-glm-4-7",
       "name": "GLM 4.7",
@@ -136,16 +146,6 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "amazon/ergo-1.0",
-      "slug": "amazon-ergo-1-0",
-      "name": "Amazon Ergo",
-      "provider": "Amazon",
-      "oldBlended": 1.5,
-      "newBlended": 1.17,
-      "dropPct": 22,
-      "sinceDate": "2026-12-13"
-    },
-    {
       "id": "google/gemma-4-26b-a4b-it",
       "slug": "google-gemma-4-26b-a4b-it",
       "name": "Gemma 4 26B A4B",
@@ -153,6 +153,16 @@
       "oldBlended": 0.1013,
       "newBlended": 0.0844,
       "dropPct": 17,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "qwen/qwen3.5-9b",
+      "slug": "qwen-qwen3-5-9b",
+      "name": "Qwen3.5-9B",
+      "provider": "Qwen",
+      "oldBlended": 0.095,
+      "newBlended": 0.0837,
+      "dropPct": 12,
       "sinceDate": "2026-12-13"
     },
     {
@@ -178,13 +188,23 @@
   ],
   "priceIncreases": [
     {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "slug": "deepseek-deepseek-v4-1-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "provider": "DeepSeek",
+      "oldBlended": 0.1575,
+      "newBlended": 0.245,
+      "risePct": 56,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "deepseek/deepseek-v4-pro-0813",
       "slug": "deepseek-deepseek-v4-pro-0813",
       "name": "DeepSeek V4 Pro 0813",
       "provider": "DeepSeek",
       "oldBlended": 0.9125,
-      "newBlended": 0.99,
-      "risePct": 8,
+      "newBlended": 1.98,
+      "risePct": 117,
       "sinceDate": "2026-12-13"
     },
     {
@@ -238,13 +258,13 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "google/gemma-3-27b-it",
-      "slug": "google-gemma-3-27b-it",
-      "name": "Gemma 3 27B",
-      "provider": "Google",
-      "oldBlended": 0.1,
-      "newBlended": 0.1725,
-      "risePct": 72,
+      "id": "qwen/qwen3-235b-a22b-2507",
+      "slug": "qwen-qwen3-235b-a22b-2507",
+      "name": "Qwen3 235B A22B Instruct 2507",
+      "provider": "Qwen",
+      "oldBlended": 0.205,
+      "newBlended": 0.305,
+      "risePct": 49,
       "sinceDate": "2026-12-13"
     },
     {
@@ -526,9 +546,9 @@
       "provider": "Amazon",
       "name": "Amazon Ergo",
       "createdDate": "2026-12-01",
-      "inputPer1M": 0.78,
-      "outputPer1M": 2.34,
-      "blendedPer1M": 1.17,
+      "inputPer1M": 1,
+      "outputPer1M": 3,
+      "blendedPer1M": 1.5,
       "cacheDiscountPct": 97,
       "hasPage": false
     }

@@ -1,6 +1,6 @@
 # TokenMargin
 > AI Agent API Cost, Prompt Caching & SaaS Unit Economics Calculator
-> Live pricing synced: 2026-12-20T02:01:11.610Z (321 paid API models across 54 providers; 8 day(s) of historical price snapshots).
+> Live pricing synced: 2026-12-21T02:01:24.095Z (321 paid API models across 54 providers; 9 day(s) of historical price snapshots).
 
 ## Core Tools & Radar
 - [AI Agent API Cost & SaaS Margin Calculator](https://tokenmargin.pages.dev/)
@@ -63,7 +63,7 @@
 - [xAI Grok 4.7 ($2 in / $6 out per 1M)](https://tokenmargin.pages.dev/models/x-ai-grok-4-7/)
 - [Qwen Qwen3.8 Omni Flash ($0.15 in / $0.47 out per 1M)](https://tokenmargin.pages.dev/models/qwen-qwen3-8-omni-flash/)
 - [Zhipu AI GLM 5.3 FlashX ($0.37 in / $1.25 out per 1M)](https://tokenmargin.pages.dev/models/z-ai-glm-5-3-flashx/)
-- [DeepSeek DeepSeek V4.1 Flash ($0.05 in / $0.48 out per 1M)](https://tokenmargin.pages.dev/models/deepseek-deepseek-v4-1-flash/)
+- [DeepSeek DeepSeek V4.1 Flash ($0.13 in / $0.59 out per 1M)](https://tokenmargin.pages.dev/models/deepseek-deepseek-v4-1-flash/)
 - [Qwen Qwen3.8 Max (0902) ($2 in / $6 out per 1M)](https://tokenmargin.pages.dev/models/qwen-qwen3-8-max-0902/)
 - [Meta Muse Spark 1.3 ($1.25 in / $4.25 out per 1M)](https://tokenmargin.pages.dev/models/meta-muse-spark-1-3/)
 - [Qwen Qwen3.8 Flash ($0.15 in / $0.47 out per 1M)](https://tokenmargin.pages.dev/models/qwen-qwen3-8-flash/)
