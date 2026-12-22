@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-22T02:01:17.275Z",
+  "syncedAt": "2026-12-22T09:18:20.083Z",
   "totalModels": 325,
   "featuredModels": 48,
   "providersCount": 55,
-  "modelsWithExactCache": 234,
+  "modelsWithExactCache": 235,
   "modelsWithLongContextCliff": 49,
   "snapshotDaysTracked": 10,
   "cheapestModel": {
@@ -267,13 +267,13 @@
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "z-ai/glm-4.7",
-        "slug": "z-ai-glm-4-7",
-        "name": "GLM 4.7",
-        "provider": "Zhipu AI",
-        "oldBlended": 1,
-        "newBlended": 0.7375,
-        "dropPct": 26,
+        "id": "google/gemma-3-4b-it",
+        "slug": "google-gemma-3-4b-it",
+        "name": "Gemma 3 4B",
+        "provider": "Google",
+        "oldBlended": 0.0625,
+        "newBlended": 0.0425,
+        "dropPct": 32,
         "sinceDate": "2026-12-13"
       }
     ]

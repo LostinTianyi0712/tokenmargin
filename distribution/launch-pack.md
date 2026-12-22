@@ -16,7 +16,7 @@ Hi HN,
 While pricing an AI SaaS tool, I noticed almost every LLM token calculator only multiplies `input * price + output * price`. In production, that misses four things that quietly destroy AI SaaS margins:
 
 1. **Multi-turn agent loops** (a single user task often runs 6–12 LLM calls with accumulating context).
-2. **Exact prompt cache read rates** (234 models in our live feed publish exact cache read discounts—up to 98% off on Anthropic Claude Fable 5.2).
+2. **Exact prompt cache read rates** (235 models in our live feed publish exact cache read discounts—up to 98% off on Anthropic Claude Fable 5.2).
 3. **Long-context pricing cliffs** (49 models double input rates past a threshold—for example OpenAI GPT-6.2 Cyber jumps past 272K tokens).
 4. **Payment / MoR fees + 5x power users** (combining Creem 3.9%+$0.40, Paddle 5%+$0.50, or Stripe global ~5.6%+$0.30 with heavy users).
 
@@ -98,7 +98,7 @@ Bookmark this before pricing your next AI product.
 今天（2026-12-22）刚同步了全网 325 个最新付费大模型 API 价格，发现几个特别容易踩的坑：
 1. **旗舰 vs 高性价比模型价差高达 1524 倍**：比如 GPT-6.2 Cyber 混合价 $80/1M，而 Qwen4 35B A3B 只要 $0.0525/1M，用两级路由能直接省掉 70%+ 算力费。
 2. **隐藏的“超长上下文悬崖”**：有 49 个模型超过阈值（如 200K–272K tokens）后价格直接翻倍！
-3. **缓存读价 + Batch 折扣**：234 个模型支持精确缓存读折扣（最高省 98%）。
+3. **缓存读价 + Batch 折扣**：235 个模型支持精确缓存读折扣（最高省 98%）。
 4. **出海收款损耗**：叠加 Creem (3.9%+$0.40) / Paddle (5%+$0.50) / Stripe 国际卡+税务 (~5.6%+$0.30)，低客单订阅必须提前测算 5 倍重度用户的盈亏线。
 
 所以我用全自动化脚本搭了个免费测算站（每天自动同步最新价格 + 一键导出 CSV 预算表）：

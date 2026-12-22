@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:01:17.275Z",
+  "updatedAt": "2026-12-22T09:18:20.083Z",
   "snapshotDaysTracked": 10,
   "firstSnapshotDate": "2026-12-13",
   "latestSnapshotDate": "2026-12-22",
@@ -126,6 +126,16 @@
       "sinceDate": "2026-12-13"
     },
     {
+      "id": "google/gemma-3-4b-it",
+      "slug": "google-gemma-3-4b-it",
+      "name": "Gemma 3 4B",
+      "provider": "Google",
+      "oldBlended": 0.0625,
+      "newBlended": 0.0425,
+      "dropPct": 32,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "z-ai/glm-4.7",
       "slug": "z-ai-glm-4-7",
       "name": "GLM 4.7",
@@ -153,16 +163,6 @@
       "oldBlended": 0.315,
       "newBlended": 0.29,
       "dropPct": 8,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "google/gemma-4-26b-a4b-it",
-      "slug": "google-gemma-4-26b-a4b-it",
-      "name": "Gemma 4 26B A4B",
-      "provider": "Google",
-      "oldBlended": 0.1013,
-      "newBlended": 0.0957,
-      "dropPct": 6,
       "sinceDate": "2026-12-13"
     }
   ],
@@ -245,6 +245,16 @@
       "oldBlended": 0.7943,
       "newBlended": 1.138,
       "risePct": 43,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "slug": "google-gemma-4-26b-a4b-it",
+      "name": "Gemma 4 26B A4B",
+      "provider": "Google",
+      "oldBlended": 0.1013,
+      "newBlended": 0.1125,
+      "risePct": 11,
       "sinceDate": "2026-12-13"
     },
     {
