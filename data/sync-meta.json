@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-21T02:01:24.095Z",
-  "totalModels": 321,
+  "syncedAt": "2026-12-22T02:01:17.275Z",
+  "totalModels": 325,
   "featuredModels": 48,
-  "providersCount": 54,
-  "modelsWithExactCache": 231,
-  "modelsWithLongContextCliff": 48,
-  "snapshotDaysTracked": 9,
+  "providersCount": 55,
+  "modelsWithExactCache": 234,
+  "modelsWithLongContextCliff": 49,
+  "snapshotDaysTracked": 10,
   "cheapestModel": {
     "id": "mistralai/mistral-nemo",
     "slug": "mistralai-mistral-nemo",
@@ -32,6 +32,30 @@
   },
   "newestFeatured": [
     {
+      "id": "openai/gpt-6.2-cyber",
+      "provider": "OpenAI",
+      "name": "GPT-6.2 Cyber",
+      "inputPer1M": 40,
+      "outputPer1M": 200,
+      "cacheDiscountPct": 95
+    },
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "provider": "Anthropic",
+      "name": "Claude Opus 5.6",
+      "inputPer1M": 4,
+      "outputPer1M": 20,
+      "cacheDiscountPct": 95
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "provider": "Anthropic",
+      "name": "Claude Sonnet 5.6",
+      "inputPer1M": 2,
+      "outputPer1M": 10,
+      "cacheDiscountPct": 95
+    },
+    {
       "id": "meta/muse-glimmer-1.5",
       "provider": "Meta",
       "name": "Muse Glimmer 1.5",
@@ -54,36 +78,39 @@
       "inputPer1M": 0.084,
       "outputPer1M": 0.24,
       "cacheDiscountPct": 88
-    },
-    {
-      "id": "mistralai/mistral-5-nano",
-      "provider": "Mistral",
-      "name": "Mistral 5 Nano",
-      "inputPer1M": 0.042,
-      "outputPer1M": 0.12,
-      "cacheDiscountPct": 88
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "provider": "DeepSeek",
-      "name": "DeepSeek V4.1 Flash 1214",
-      "inputPer1M": 0.034,
-      "outputPer1M": 0.6,
-      "cacheDiscountPct": 51
-    },
-    {
-      "id": "openai/gpt-6.3-astra",
-      "provider": "OpenAI",
-      "name": "GPT-6.3 Astra",
-      "inputPer1M": 8,
-      "outputPer1M": 40,
-      "cacheDiscountPct": 95
     }
   ],
   "diff": {
-    "newModelsCount": 9,
-    "priceDropsCount": 15,
+    "newModelsCount": 13,
+    "priceDropsCount": 13,
     "newModels": [
+      {
+        "id": "openai/gpt-6.2-cyber",
+        "slug": "openai-gpt-6-2-cyber",
+        "name": "GPT-6.2 Cyber",
+        "provider": "OpenAI",
+        "blendedPer1M": 80,
+        "inputPer1M": 40,
+        "outputPer1M": 200
+      },
+      {
+        "id": "anthropic/claude-opus-5.6",
+        "slug": "anthropic-claude-opus-5-6",
+        "name": "Claude Opus 5.6",
+        "provider": "Anthropic",
+        "blendedPer1M": 8,
+        "inputPer1M": 4,
+        "outputPer1M": 20
+      },
+      {
+        "id": "anthropic/claude-sonnet-5.6",
+        "slug": "anthropic-claude-sonnet-5-6",
+        "name": "Claude Sonnet 5.6",
+        "provider": "Anthropic",
+        "blendedPer1M": 4,
+        "inputPer1M": 2,
+        "outputPer1M": 10
+      },
       {
         "id": "meta/muse-glimmer-1.5",
         "slug": "meta-muse-glimmer-1-5",
@@ -125,9 +152,9 @@
         "slug": "deepseek-deepseek-v4-1-flash-1214",
         "name": "DeepSeek V4.1 Flash 1214",
         "provider": "DeepSeek",
-        "blendedPer1M": 0.1755,
+        "blendedPer1M": 0.1405,
         "inputPer1M": 0.034,
-        "outputPer1M": 0.6
+        "outputPer1M": 0.46
       },
       {
         "id": "meta/muse-ember-1.1",
@@ -139,31 +166,13 @@
         "outputPer1M": 0.35
       },
       {
-        "id": "prime-intellect/intellect-4",
-        "slug": "prime-intellect-intellect-4",
-        "name": "INTELLECT-4",
-        "provider": "Prime Intellect",
-        "blendedPer1M": 0.175,
-        "inputPer1M": 0.1,
-        "outputPer1M": 0.4
-      },
-      {
-        "id": "nex-agi/nex-ic",
-        "slug": "nex-agi-nex-ic",
-        "name": "Nex-IC",
-        "provider": "Nex Agi",
-        "blendedPer1M": 1.05,
-        "inputPer1M": 0.6,
-        "outputPer1M": 2.4
-      },
-      {
-        "id": "juice/juice-1",
-        "slug": "juice-juice-1",
-        "name": "Juice 1",
-        "provider": "Juice",
-        "blendedPer1M": 6.8,
-        "inputPer1M": 3.2,
-        "outputPer1M": 17.6
+        "id": "subquadratic/subq-savant-1.5",
+        "slug": "subquadratic-subq-savant-1-5",
+        "name": "SubQ Savant 1.5",
+        "provider": "Subquadratic",
+        "blendedPer1M": 0.1,
+        "inputPer1M": 0.05,
+        "outputPer1M": 0.25
       }
     ],
     "priceDrops": [
@@ -198,22 +207,22 @@
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "openai/gpt-oss-120b",
-        "slug": "openai-gpt-oss-120b",
-        "name": "gpt-oss-120b",
-        "provider": "OpenAI",
-        "oldBlended": 0.1575,
-        "newBlended": 0.0703,
-        "dropPct": 55,
-        "sinceDate": "2026-12-13"
-      },
-      {
         "id": "thinkingmachines/inkling-2-small",
         "slug": "thinkingmachines-inkling-2-small",
         "name": "Inkling 2 Small",
         "provider": "Thinkingmachines",
         "oldBlended": 0.475,
         "newBlended": 0.2375,
+        "dropPct": 50,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+        "slug": "cognitivecomputations-dolphin-mistral-24b-venice-edition",
+        "name": "Uncensored",
+        "provider": "Cognitivecomputations",
+        "oldBlended": 0.375,
+        "newBlended": 0.1875,
         "dropPct": 50,
         "sinceDate": "2026-12-13"
       },
@@ -248,16 +257,6 @@
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "z-ai/glm-5.3-flash",
-        "slug": "z-ai-glm-5-3-flash",
-        "name": "GLM 5.3 Flash",
-        "provider": "Zhipu AI",
-        "oldBlended": 0.1155,
-        "newBlended": 0.0775,
-        "dropPct": 33,
-        "sinceDate": "2026-12-13"
-      },
-      {
         "id": "qwen/qwen3.5-35b-a3b",
         "slug": "qwen-qwen3-5-35b-a3b",
         "name": "Qwen3.5-35B-A3B",
@@ -265,6 +264,16 @@
         "oldBlended": 0.355,
         "newBlended": 0.2363,
         "dropPct": 33,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "z-ai/glm-4.7",
+        "slug": "z-ai-glm-4-7",
+        "name": "GLM 4.7",
+        "provider": "Zhipu AI",
+        "oldBlended": 1,
+        "newBlended": 0.7375,
+        "dropPct": 26,
         "sinceDate": "2026-12-13"
       }
     ]
