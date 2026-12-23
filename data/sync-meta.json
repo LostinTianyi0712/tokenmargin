@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-22T02:01:17.275Z",
-  "totalModels": 325,
+  "syncedAt": "2026-12-23T02:01:18.194Z",
+  "totalModels": 322,
   "featuredModels": 48,
-  "providersCount": 55,
-  "modelsWithExactCache": 234,
+  "providersCount": 54,
+  "modelsWithExactCache": 231,
   "modelsWithLongContextCliff": 49,
-  "snapshotDaysTracked": 10,
+  "snapshotDaysTracked": 11,
   "cheapestModel": {
     "id": "mistralai/mistral-nemo",
     "slug": "mistralai-mistral-nemo",
@@ -257,13 +257,13 @@
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "qwen/qwen3.5-35b-a3b",
-        "slug": "qwen-qwen3-5-35b-a3b",
-        "name": "Qwen3.5-35B-A3B",
-        "provider": "Qwen",
-        "oldBlended": 0.355,
-        "newBlended": 0.2363,
-        "dropPct": 33,
+        "id": "google/gemma-3-4b-it",
+        "slug": "google-gemma-3-4b-it",
+        "name": "Gemma 3 4B",
+        "provider": "Google",
+        "oldBlended": 0.0625,
+        "newBlended": 0.0425,
+        "dropPct": 32,
         "sinceDate": "2026-12-13"
       },
       {
