@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T02:01:18.194Z",
+  "syncedAt": "2026-12-23T08:56:56.466Z",
   "totalModels": 322,
   "featuredModels": 48,
   "providersCount": 54,
@@ -82,7 +82,7 @@
   ],
   "diff": {
     "newModelsCount": 13,
-    "priceDropsCount": 13,
+    "priceDropsCount": 10,
     "newModels": [
       {
         "id": "openai/gpt-6.2-cyber",
@@ -152,9 +152,9 @@
         "slug": "deepseek-deepseek-v4-1-flash-1214",
         "name": "DeepSeek V4.1 Flash 1214",
         "provider": "DeepSeek",
-        "blendedPer1M": 0.1405,
-        "inputPer1M": 0.034,
-        "outputPer1M": 0.46
+        "blendedPer1M": 0.0467,
+        "inputPer1M": 0.019,
+        "outputPer1M": 0.13
       },
       {
         "id": "meta/muse-ember-1.1",
@@ -184,16 +184,6 @@
         "oldBlended": 0.45,
         "newBlended": 0.1125,
         "dropPct": 75,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "thinkingmachines/inkling-2-mini",
-        "slug": "thinkingmachines-inkling-2-mini",
-        "name": "Inkling 2 Mini",
-        "provider": "Thinkingmachines",
-        "oldBlended": 0.105,
-        "newBlended": 0.0433,
-        "dropPct": 59,
         "sinceDate": "2026-12-13"
       },
       {
@@ -274,6 +264,16 @@
         "oldBlended": 1,
         "newBlended": 0.7375,
         "dropPct": 26,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "deepseek/deepseek-v3.2",
+        "slug": "deepseek-deepseek-v3-2",
+        "name": "DeepSeek V3.2",
+        "provider": "DeepSeek",
+        "oldBlended": 0.315,
+        "newBlended": 0.29,
+        "dropPct": 8,
         "sinceDate": "2026-12-13"
       }
     ]
