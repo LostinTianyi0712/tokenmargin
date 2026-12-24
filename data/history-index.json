@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T02:01:22.551Z",
+  "updatedAt": "2026-12-24T09:05:06.020Z",
   "snapshotDaysTracked": 12,
   "firstSnapshotDate": "2026-12-13",
   "latestSnapshotDate": "2026-12-24",
@@ -7,16 +7,16 @@
   "tierStats": [
     {
       "tier": "ultra-value",
-      "count": 92,
-      "min": 0.0293,
-      "median": 0.14,
+      "count": 93,
+      "min": 0.025,
+      "median": 0.1375,
       "max": 0.29
     },
     {
       "tier": "value",
       "count": 98,
       "min": 0.3,
-      "median": 0.6125,
+      "median": 0.6,
       "max": 1.15
     },
     {
@@ -63,6 +63,26 @@
       "oldBlended": 0.475,
       "newBlended": 0.1938,
       "dropPct": 59,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "slug": "meta-llama-llama-3-1-8b-instruct",
+      "name": "Llama 3.1 8B Instruct",
+      "provider": "Meta",
+      "oldBlended": 0.0575,
+      "newBlended": 0.025,
+      "dropPct": 57,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "slug": "tencent-hy4-flash",
+      "name": "Hy4 flash",
+      "provider": "Tencent",
+      "oldBlended": 0.1228,
+      "newBlended": 0.0614,
+      "dropPct": 50,
       "sinceDate": "2026-12-13"
     },
     {
@@ -134,16 +154,6 @@
       "newBlended": 0.29,
       "dropPct": 8,
       "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "google/gemma-4-26b-a4b-it",
-      "slug": "google-gemma-4-26b-a4b-it",
-      "name": "Gemma 4 26B A4B",
-      "provider": "Google",
-      "oldBlended": 0.1013,
-      "newBlended": 0.0957,
-      "dropPct": 6,
-      "sinceDate": "2026-12-13"
     }
   ],
   "priceIncreases": [
@@ -208,6 +218,16 @@
       "sinceDate": "2026-12-13"
     },
     {
+      "id": "google/gemma-4-26b-a4b-it",
+      "slug": "google-gemma-4-26b-a4b-it",
+      "name": "Gemma 4 26B A4B",
+      "provider": "Google",
+      "oldBlended": 0.1013,
+      "newBlended": 0.1125,
+      "risePct": 11,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "moonshotai/kimi-k2.5",
       "slug": "moonshotai-kimi-k2-5",
       "name": "Kimi K2.5",
@@ -255,16 +275,6 @@
       "oldBlended": 0.5813,
       "newBlended": 0.775,
       "risePct": 33,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "nvidia/nemotron-3-ultra-550b-a55b",
-      "slug": "nvidia-nemotron-3-ultra-550b-a55b",
-      "name": "Nemotron 3 Ultra",
-      "provider": "NVIDIA",
-      "oldBlended": 0.525,
-      "newBlended": 0.6875,
-      "risePct": 31,
       "sinceDate": "2026-12-13"
     }
   ],
@@ -337,9 +347,9 @@
       "slug": "deepseek-deepseek-v4-1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
-      "blendedPer1M": 0.039,
-      "inputPer1M": 0.012,
-      "outputPer1M": 0.12
+      "blendedPer1M": 0.04,
+      "inputPer1M": 0.02,
+      "outputPer1M": 0.1
     },
     {
       "id": "meta/muse-ember-1.1",
@@ -349,6 +359,15 @@
       "blendedPer1M": 0.14,
       "inputPer1M": 0.07,
       "outputPer1M": 0.35
+    },
+    {
+      "id": "tencent/hy4.1-flash",
+      "slug": "tencent-hy4-1-flash",
+      "name": "Hy4.1 flash",
+      "provider": "Tencent",
+      "blendedPer1M": 0.0614,
+      "inputPer1M": 0.035,
+      "outputPer1M": 0.1405
     },
     {
       "id": "subquadratic/subq-savant-1.5",
@@ -388,6 +407,18 @@
     }
   ],
   "recentReleases": [
+    {
+      "id": "tencent/hy4.1-flash",
+      "slug": "tencent-hy4-1-flash",
+      "provider": "Tencent",
+      "name": "Hy4.1 flash",
+      "createdDate": "2026-12-24",
+      "inputPer1M": 0.035,
+      "outputPer1M": 0.1405,
+      "blendedPer1M": 0.0614,
+      "cacheDiscountPct": 96,
+      "hasPage": false
+    },
     {
       "id": "openai/gpt-6.2-cyber",
       "slug": "openai-gpt-6-2-cyber",
@@ -526,10 +557,10 @@
       "provider": "DeepSeek",
       "name": "DeepSeek V4.1 Flash 1214",
       "createdDate": "2026-12-14",
-      "inputPer1M": 0.012,
-      "outputPer1M": 0.12,
-      "blendedPer1M": 0.039,
-      "cacheDiscountPct": 17,
+      "inputPer1M": 0.02,
+      "outputPer1M": 0.1,
+      "blendedPer1M": 0.04,
+      "cacheDiscountPct": 10,
       "hasPage": true
     },
     {
@@ -554,18 +585,6 @@
       "outputPer1M": 7.5,
       "blendedPer1M": 3,
       "cacheDiscountPct": null,
-      "hasPage": true
-    },
-    {
-      "id": "meta/muse-ember-1.1",
-      "slug": "meta-muse-ember-1-1",
-      "provider": "Meta",
-      "name": "Muse Ember 1.1",
-      "createdDate": "2026-12-08",
-      "inputPer1M": 0.07,
-      "outputPer1M": 0.35,
-      "blendedPer1M": 0.14,
-      "cacheDiscountPct": 97,
       "hasPage": true
     }
   ]

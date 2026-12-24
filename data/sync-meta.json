@@ -1,31 +1,31 @@
 {
-  "syncedAt": "2026-12-24T02:01:22.551Z",
-  "totalModels": 322,
+  "syncedAt": "2026-12-24T09:05:06.020Z",
+  "totalModels": 323,
   "featuredModels": 48,
   "providersCount": 54,
   "modelsWithExactCache": 230,
   "modelsWithLongContextCliff": 49,
   "snapshotDaysTracked": 12,
   "cheapestModel": {
-    "id": "mistralai/mistral-nemo",
-    "slug": "mistralai-mistral-nemo",
-    "providerKey": "mistralai",
-    "provider": "Mistral",
-    "name": "Mistral Nemo",
-    "fullName": "Mistral: Mistral Nemo",
-    "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
+    "id": "meta-llama/llama-3.1-8b-instruct",
+    "slug": "meta-llama-llama-3-1-8b-instruct",
+    "providerKey": "meta-llama",
+    "provider": "Meta",
+    "name": "Llama 3.1 8B Instruct",
+    "fullName": "Meta: Llama 3.1 8B Instruct",
+    "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
     "contextLength": 131072,
-    "created": 1721347200,
-    "inputPer1M": 0.029,
-    "outputPer1M": 0.03,
-    "blendedPer1M": 0.0293,
+    "created": 1721692800,
+    "inputPer1M": 0.02,
+    "outputPer1M": 0.04,
+    "blendedPer1M": 0.025,
     "tier": "ultra-value",
     "hasExactCache": false,
     "cacheReadPer1M": null,
     "cacheDiscountPct": null,
     "hasExactBatch": false,
-    "batchInputPer1M": 0.0145,
-    "batchOutputPer1M": 0.015,
+    "batchInputPer1M": 0.01,
+    "batchOutputPer1M": 0.02,
     "longContextWarning": null,
     "webSearchPerReq": null,
     "isPriorityProvider": true
@@ -81,8 +81,8 @@
     }
   ],
   "diff": {
-    "newModelsCount": 13,
-    "priceDropsCount": 11,
+    "newModelsCount": 14,
+    "priceDropsCount": 12,
     "newModels": [
       {
         "id": "openai/gpt-6.2-cyber",
@@ -152,9 +152,9 @@
         "slug": "deepseek-deepseek-v4-1-flash-1214",
         "name": "DeepSeek V4.1 Flash 1214",
         "provider": "DeepSeek",
-        "blendedPer1M": 0.039,
-        "inputPer1M": 0.012,
-        "outputPer1M": 0.12
+        "blendedPer1M": 0.04,
+        "inputPer1M": 0.02,
+        "outputPer1M": 0.1
       },
       {
         "id": "meta/muse-ember-1.1",
@@ -166,13 +166,13 @@
         "outputPer1M": 0.35
       },
       {
-        "id": "subquadratic/subq-savant-1.5",
-        "slug": "subquadratic-subq-savant-1-5",
-        "name": "SubQ Savant 1.5",
-        "provider": "Subquadratic",
-        "blendedPer1M": 0.1,
-        "inputPer1M": 0.05,
-        "outputPer1M": 0.25
+        "id": "tencent/hy4.1-flash",
+        "slug": "tencent-hy4-1-flash",
+        "name": "Hy4.1 flash",
+        "provider": "Tencent",
+        "blendedPer1M": 0.0614,
+        "inputPer1M": 0.035,
+        "outputPer1M": 0.1405
       }
     ],
     "priceDrops": [
@@ -204,6 +204,26 @@
         "oldBlended": 0.475,
         "newBlended": 0.1938,
         "dropPct": 59,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "meta-llama/llama-3.1-8b-instruct",
+        "slug": "meta-llama-llama-3-1-8b-instruct",
+        "name": "Llama 3.1 8B Instruct",
+        "provider": "Meta",
+        "oldBlended": 0.0575,
+        "newBlended": 0.025,
+        "dropPct": 57,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "tencent/hy4-flash",
+        "slug": "tencent-hy4-flash",
+        "name": "Hy4 flash",
+        "provider": "Tencent",
+        "oldBlended": 0.1228,
+        "newBlended": 0.0614,
+        "dropPct": 50,
         "sinceDate": "2026-12-13"
       },
       {
@@ -254,26 +274,6 @@
         "oldBlended": 1.55,
         "newBlended": 0.93,
         "dropPct": 40,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "z-ai/glm-4.7",
-        "slug": "z-ai-glm-4-7",
-        "name": "GLM 4.7",
-        "provider": "Zhipu AI",
-        "oldBlended": 1,
-        "newBlended": 0.7375,
-        "dropPct": 26,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "deepseek/deepseek-v3.2",
-        "slug": "deepseek-deepseek-v3-2",
-        "name": "DeepSeek V3.2",
-        "provider": "DeepSeek",
-        "oldBlended": 0.315,
-        "newBlended": 0.29,
-        "dropPct": 8,
         "sinceDate": "2026-12-13"
       }
     ]
