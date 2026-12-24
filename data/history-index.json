@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-23T02:01:18.194Z",
-  "snapshotDaysTracked": 11,
+  "updatedAt": "2026-12-24T02:01:22.551Z",
+  "snapshotDaysTracked": 12,
   "firstSnapshotDate": "2026-12-13",
-  "latestSnapshotDate": "2026-12-23",
+  "latestSnapshotDate": "2026-12-24",
   "comparedAgainstDate": "2026-12-13",
   "tierStats": [
     {
       "tier": "ultra-value",
       "count": 92,
       "min": 0.0293,
-      "median": 0.1454,
+      "median": 0.14,
       "max": 0.29
     },
     {
       "tier": "value",
       "count": 98,
       "min": 0.3,
-      "median": 0.6,
+      "median": 0.6125,
       "max": 1.15
     },
     {
@@ -116,16 +116,6 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "google/gemma-3-4b-it",
-      "slug": "google-gemma-3-4b-it",
-      "name": "Gemma 3 4B",
-      "provider": "Google",
-      "oldBlended": 0.0625,
-      "newBlended": 0.0425,
-      "dropPct": 32,
-      "sinceDate": "2026-12-13"
-    },
-    {
       "id": "z-ai/glm-4.7",
       "slug": "z-ai-glm-4-7",
       "name": "GLM 4.7",
@@ -133,16 +123,6 @@
       "oldBlended": 1,
       "newBlended": 0.7375,
       "dropPct": 26,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "z-ai/glm-5.2",
-      "slug": "z-ai-glm-5-2",
-      "name": "GLM 5.2",
-      "provider": "Zhipu AI",
-      "oldBlended": 1.07,
-      "newBlended": 0.9416,
-      "dropPct": 12,
       "sinceDate": "2026-12-13"
     },
     {
@@ -168,16 +148,6 @@
   ],
   "priceIncreases": [
     {
-      "id": "moonshotai/kimi-k3.1-pro",
-      "slug": "moonshotai-kimi-k3-1-pro",
-      "name": "Kimi K3.1 Pro",
-      "provider": "Moonshot",
-      "oldBlended": 2.215,
-      "newBlended": 2.42,
-      "risePct": 9,
-      "sinceDate": "2026-12-13"
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash",
       "slug": "deepseek-deepseek-v4-1-flash",
       "name": "DeepSeek V4.1 Flash",
@@ -185,16 +155,6 @@
       "oldBlended": 0.1575,
       "newBlended": 0.245,
       "risePct": 56,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "z-ai/glm-5.3-flash",
-      "slug": "z-ai-glm-5-3-flash",
-      "name": "GLM 5.3 Flash",
-      "provider": "Zhipu AI",
-      "oldBlended": 0.1155,
-      "newBlended": 0.2325,
-      "risePct": 101,
       "sinceDate": "2026-12-13"
     },
     {
@@ -296,6 +256,16 @@
       "newBlended": 0.775,
       "risePct": 33,
       "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "slug": "nvidia-nemotron-3-ultra-550b-a55b",
+      "name": "Nemotron 3 Ultra",
+      "provider": "NVIDIA",
+      "oldBlended": 0.525,
+      "newBlended": 0.6875,
+      "risePct": 31,
+      "sinceDate": "2026-12-13"
     }
   ],
   "newlyDetected": [
@@ -367,9 +337,9 @@
       "slug": "deepseek-deepseek-v4-1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
-      "blendedPer1M": 0.1405,
-      "inputPer1M": 0.034,
-      "outputPer1M": 0.46
+      "blendedPer1M": 0.039,
+      "inputPer1M": 0.012,
+      "outputPer1M": 0.12
     },
     {
       "id": "meta/muse-ember-1.1",
@@ -412,9 +382,9 @@
       "slug": "juice-juice-1",
       "name": "Juice 1",
       "provider": "Juice",
-      "blendedPer1M": 6.8,
-      "inputPer1M": 3.2,
-      "outputPer1M": 17.6
+      "blendedPer1M": 8.5,
+      "inputPer1M": 4,
+      "outputPer1M": 22
     }
   ],
   "recentReleases": [
@@ -544,9 +514,9 @@
       "provider": "Juice",
       "name": "Juice 1",
       "createdDate": "2026-12-15",
-      "inputPer1M": 3.2,
-      "outputPer1M": 17.6,
-      "blendedPer1M": 6.8,
+      "inputPer1M": 4,
+      "outputPer1M": 22,
+      "blendedPer1M": 8.5,
       "cacheDiscountPct": null,
       "hasPage": false
     },
@@ -556,10 +526,10 @@
       "provider": "DeepSeek",
       "name": "DeepSeek V4.1 Flash 1214",
       "createdDate": "2026-12-14",
-      "inputPer1M": 0.034,
-      "outputPer1M": 0.46,
-      "blendedPer1M": 0.1405,
-      "cacheDiscountPct": 65,
+      "inputPer1M": 0.012,
+      "outputPer1M": 0.12,
+      "blendedPer1M": 0.039,
+      "cacheDiscountPct": 17,
       "hasPage": true
     },
     {

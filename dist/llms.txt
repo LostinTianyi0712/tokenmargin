@@ -1,6 +1,6 @@
 # TokenMargin
 > AI Agent API Cost, Prompt Caching & SaaS Unit Economics Calculator
-> Live pricing synced: 2026-12-23T02:01:18.194Z (322 paid API models across 54 providers; 11 day(s) of historical price snapshots).
+> Live pricing synced: 2026-12-24T02:01:22.551Z (322 paid API models across 54 providers; 12 day(s) of historical price snapshots).
 
 ## Core Tools & Radar
 - [AI Agent API Cost & SaaS Margin Calculator](https://tokenmargin.pages.dev/)
@@ -26,7 +26,7 @@
 - [Google Gemini Helium ($1.5 in / $7.5 out per 1M)](https://tokenmargin.pages.dev/models/google-gemini-helium/)
 - [Mistral Mistral 5 Flash ($0.084 in / $0.24 out per 1M)](https://tokenmargin.pages.dev/models/mistralai-mistral-5-flash/)
 - [Mistral Mistral 5 Nano ($0.042 in / $0.12 out per 1M)](https://tokenmargin.pages.dev/models/mistralai-mistral-5-nano/)
-- [DeepSeek DeepSeek V4.1 Flash 1214 ($0.034 in / $0.46 out per 1M)](https://tokenmargin.pages.dev/models/deepseek-deepseek-v4-1-flash-1214/)
+- [DeepSeek DeepSeek V4.1 Flash 1214 ($0.012 in / $0.12 out per 1M)](https://tokenmargin.pages.dev/models/deepseek-deepseek-v4-1-flash-1214/)
 - [OpenAI GPT-6.3 Astra ($8 in / $40 out per 1M)](https://tokenmargin.pages.dev/models/openai-gpt-6-3-astra/)
 - [Google Nano Banana 3 ($1.5 in / $7.5 out per 1M)](https://tokenmargin.pages.dev/models/google-gemini-nano-banana-3/)
 - [Meta Muse Ember 1.1 ($0.07 in / $0.35 out per 1M)](https://tokenmargin.pages.dev/models/meta-muse-ember-1-1/)
@@ -51,7 +51,7 @@
 - [OpenAI GPT-5.6 Cyber ($12.5 in / $75 out per 1M)](https://tokenmargin.pages.dev/models/openai-gpt-5-6-cyber/)
 - [Anthropic Claude Mythos 5 ($10 in / $50 out per 1M)](https://tokenmargin.pages.dev/models/anthropic-claude-mythos-5/)
 - [Anthropic Claude Mythos 5.1 ($10 in / $50 out per 1M)](https://tokenmargin.pages.dev/models/anthropic-claude-mythos-5-1/)
-- [Moonshot Kimi K3.1 Pro ($0.2298 in / $8.991 out per 1M)](https://tokenmargin.pages.dev/models/moonshotai-kimi-k3-1-pro/)
+- [Moonshot Kimi K3.1 Pro ($0.3 in / $8 out per 1M)](https://tokenmargin.pages.dev/models/moonshotai-kimi-k3-1-pro/)
 - [MiniMax MiniMax M3.1 Flash ($0.15 in / $0.6 out per 1M)](https://tokenmargin.pages.dev/models/minimax-minimax-m3-1-flash/)
 - [DeepSeek DeepSeek V4.1 Flash 1017 ($0.098 in / $0.294 out per 1M)](https://tokenmargin.pages.dev/models/deepseek-deepseek-v4-1-flash-1017/)
 - [Meta Muse Spark Open ($1.25 in / $4.25 out per 1M)](https://tokenmargin.pages.dev/models/meta-muse-spark-open/)
@@ -95,7 +95,7 @@
 - [GPT-6.3 Astra vs Nano Banana 3 (Nano Banana 3 is 81% cheaper)](https://tokenmargin.pages.dev/compare/openai-gpt-6-3-astra-vs-google-gemini-nano-banana-3/)
 - [GPT-6.3 Astra vs Mistral 5 Flash (Mistral 5 Flash is 99% cheaper)](https://tokenmargin.pages.dev/compare/openai-gpt-6-3-astra-vs-mistralai-mistral-5-flash/)
 - [GPT-6.3 Astra vs Mistral 5 Nano (Mistral 5 Nano is 100% cheaper)](https://tokenmargin.pages.dev/compare/openai-gpt-6-3-astra-vs-mistralai-mistral-5-nano/)
-- [GPT-6.3 Astra vs DeepSeek V4.1 Flash 1214 (DeepSeek V4.1 Flash 1214 is 99% cheaper)](https://tokenmargin.pages.dev/compare/openai-gpt-6-3-astra-vs-deepseek-deepseek-v4-1-flash-1214/)
+- [GPT-6.3 Astra vs DeepSeek V4.1 Flash 1214 (DeepSeek V4.1 Flash 1214 is 100% cheaper)](https://tokenmargin.pages.dev/compare/openai-gpt-6-3-astra-vs-deepseek-deepseek-v4-1-flash-1214/)
 - [GPT-6.3 Astra vs DeepSeek V4.1 Flash 1017 (DeepSeek V4.1 Flash 1017 is 99% cheaper)](https://tokenmargin.pages.dev/compare/openai-gpt-6-3-astra-vs-deepseek-deepseek-v4-1-flash-1017/)
 - [GPT-6.3 Astra vs Qwen4 35B A3B (Qwen4 35B A3B is 100% cheaper)](https://tokenmargin.pages.dev/compare/openai-gpt-6-3-astra-vs-qwen-qwen4-35b-a3b/)
 - [GPT-6.3 Astra vs Qwen4 Max (Qwen4 Max is 87% cheaper)](https://tokenmargin.pages.dev/compare/openai-gpt-6-3-astra-vs-qwen-qwen4-max/)
