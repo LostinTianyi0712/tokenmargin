@@ -1,6 +1,6 @@
 # TokenMargin
 > AI Agent API Cost, Prompt Caching & SaaS Unit Economics Calculator
-> Live pricing synced: 2026-12-24T09:05:06.020Z (323 paid API models across 54 providers; 12 day(s) of historical price snapshots).
+> Live pricing synced: 2026-12-25T09:17:28.080Z (322 paid API models across 54 providers; 13 day(s) of historical price snapshots).
 
 ## Core Tools & Radar
 - [AI Agent API Cost & SaaS Margin Calculator](https://tokenmargin.pages.dev/)
@@ -26,7 +26,7 @@
 - [Google Gemini Helium ($1.5 in / $7.5 out per 1M)](https://tokenmargin.pages.dev/models/google-gemini-helium/)
 - [Mistral Mistral 5 Flash ($0.084 in / $0.24 out per 1M)](https://tokenmargin.pages.dev/models/mistralai-mistral-5-flash/)
 - [Mistral Mistral 5 Nano ($0.042 in / $0.12 out per 1M)](https://tokenmargin.pages.dev/models/mistralai-mistral-5-nano/)
-- [DeepSeek DeepSeek V4.1 Flash 1214 ($0.02 in / $0.1 out per 1M)](https://tokenmargin.pages.dev/models/deepseek-deepseek-v4-1-flash-1214/)
+- [DeepSeek DeepSeek V4.1 Flash 1214 ($0.013 in / $0.21 out per 1M)](https://tokenmargin.pages.dev/models/deepseek-deepseek-v4-1-flash-1214/)
 - [OpenAI GPT-6.3 Astra ($8 in / $40 out per 1M)](https://tokenmargin.pages.dev/models/openai-gpt-6-3-astra/)
 - [Google Nano Banana 3 ($1.5 in / $7.5 out per 1M)](https://tokenmargin.pages.dev/models/google-gemini-nano-banana-3/)
 - [Meta Muse Ember 1.1 ($0.07 in / $0.35 out per 1M)](https://tokenmargin.pages.dev/models/meta-muse-ember-1-1/)

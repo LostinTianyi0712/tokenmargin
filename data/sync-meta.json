@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-24T09:05:06.020Z",
-  "totalModels": 323,
+  "syncedAt": "2026-12-25T09:17:28.080Z",
+  "totalModels": 322,
   "featuredModels": 48,
   "providersCount": 54,
-  "modelsWithExactCache": 230,
+  "modelsWithExactCache": 229,
   "modelsWithLongContextCliff": 49,
-  "snapshotDaysTracked": 12,
+  "snapshotDaysTracked": 13,
   "cheapestModel": {
     "id": "meta-llama/llama-3.1-8b-instruct",
     "slug": "meta-llama-llama-3-1-8b-instruct",
@@ -82,7 +82,7 @@
   ],
   "diff": {
     "newModelsCount": 14,
-    "priceDropsCount": 12,
+    "priceDropsCount": 13,
     "newModels": [
       {
         "id": "openai/gpt-6.2-cyber",
@@ -152,9 +152,9 @@
         "slug": "deepseek-deepseek-v4-1-flash-1214",
         "name": "DeepSeek V4.1 Flash 1214",
         "provider": "DeepSeek",
-        "blendedPer1M": 0.04,
-        "inputPer1M": 0.02,
-        "outputPer1M": 0.1
+        "blendedPer1M": 0.0622,
+        "inputPer1M": 0.013,
+        "outputPer1M": 0.21
       },
       {
         "id": "meta/muse-ember-1.1",
@@ -184,6 +184,16 @@
         "oldBlended": 0.45,
         "newBlended": 0.1125,
         "dropPct": 75,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "google/gemma-4-31b-it",
+        "slug": "google-gemma-4-31b-it",
+        "name": "Gemma 4 31B",
+        "provider": "Google",
+        "oldBlended": 0.25,
+        "newBlended": 0.0805,
+        "dropPct": 68,
         "sinceDate": "2026-12-13"
       },
       {
@@ -264,16 +274,6 @@
         "oldBlended": 0.0775,
         "newBlended": 0.0438,
         "dropPct": 43,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "z-ai/glm-5",
-        "slug": "z-ai-glm-5",
-        "name": "GLM 5",
-        "provider": "Zhipu AI",
-        "oldBlended": 1.55,
-        "newBlended": 0.93,
-        "dropPct": 40,
         "sinceDate": "2026-12-13"
       }
     ]
