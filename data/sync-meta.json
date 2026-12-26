@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-26T02:01:46.768Z",
+  "syncedAt": "2026-12-26T08:52:26.262Z",
   "totalModels": 323,
   "featuredModels": 48,
   "providersCount": 54,
@@ -187,6 +187,16 @@
         "sinceDate": "2026-12-13"
       },
       {
+        "id": "google/gemma-4-31b-it",
+        "slug": "google-gemma-4-31b-it",
+        "name": "Gemma 4 31B",
+        "provider": "Google",
+        "oldBlended": 0.25,
+        "newBlended": 0.0808,
+        "dropPct": 68,
+        "sinceDate": "2026-12-13"
+      },
+      {
         "id": "deepseek/deepseek-v4.1-flash-1017",
         "slug": "deepseek-deepseek-v4-1-flash-1017",
         "name": "DeepSeek V4.1 Flash 1017",
@@ -214,16 +224,6 @@
         "oldBlended": 0.475,
         "newBlended": 0.1938,
         "dropPct": 59,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "google/gemma-4-31b-it",
-        "slug": "google-gemma-4-31b-it",
-        "name": "Gemma 4 31B",
-        "provider": "Google",
-        "oldBlended": 0.25,
-        "newBlended": 0.1038,
-        "dropPct": 58,
         "sinceDate": "2026-12-13"
       },
       {
