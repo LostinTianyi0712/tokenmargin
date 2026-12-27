@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:01:11.928Z",
+  "updatedAt": "2026-12-27T09:07:53.890Z",
   "snapshotDaysTracked": 15,
   "firstSnapshotDate": "2026-12-13",
   "latestSnapshotDate": "2026-12-27",
@@ -9,7 +9,7 @@
       "tier": "ultra-value",
       "count": 93,
       "min": 0.025,
-      "median": 0.1292,
+      "median": 0.13,
       "max": 0.29
     },
     {
@@ -43,16 +43,6 @@
       "oldBlended": 0.45,
       "newBlended": 0.1125,
       "dropPct": 75,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "google/gemma-4-31b-it",
-      "slug": "google-gemma-4-31b-it",
-      "name": "Gemma 4 31B",
-      "provider": "Google",
-      "oldBlended": 0.25,
-      "newBlended": 0.0808,
-      "dropPct": 68,
       "sinceDate": "2026-12-13"
     },
     {
@@ -258,6 +248,16 @@
       "sinceDate": "2026-12-13"
     },
     {
+      "id": "z-ai/glm-5.1",
+      "slug": "z-ai-glm-5-1",
+      "name": "GLM 5.1",
+      "provider": "Zhipu AI",
+      "oldBlended": 1.443,
+      "newBlended": 3.013,
+      "risePct": 109,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "qwen/qwen3.5-397b-a17b",
       "slug": "qwen-qwen3-5-397b-a17b",
       "name": "Qwen3.5 397B A17B",
@@ -370,8 +370,8 @@
       "slug": "meta-muse-glimmer-1-5",
       "name": "Muse Glimmer 1.5",
       "provider": "Meta",
-      "blendedPer1M": 0.525,
-      "inputPer1M": 0.3,
+      "blendedPer1M": 0.5175,
+      "inputPer1M": 0.29,
       "outputPer1M": 1.2
     },
     {
@@ -556,9 +556,9 @@
       "provider": "Meta",
       "name": "Muse Glimmer 1.5",
       "createdDate": "2026-12-18",
-      "inputPer1M": 0.3,
+      "inputPer1M": 0.29,
       "outputPer1M": 1.2,
-      "blendedPer1M": 0.525,
+      "blendedPer1M": 0.5175,
       "cacheDiscountPct": 87,
       "hasPage": true
     },

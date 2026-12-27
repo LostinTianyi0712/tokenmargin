@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-27T02:01:11.928Z",
+  "syncedAt": "2026-12-27T09:07:53.890Z",
   "totalModels": 323,
   "featuredModels": 48,
   "providersCount": 54,
-  "modelsWithExactCache": 233,
+  "modelsWithExactCache": 232,
   "modelsWithLongContextCliff": 49,
   "snapshotDaysTracked": 15,
   "cheapestModel": {
@@ -67,7 +67,7 @@
       "id": "meta/muse-glimmer-1.5",
       "provider": "Meta",
       "name": "Muse Glimmer 1.5",
-      "inputPer1M": 0.3,
+      "inputPer1M": 0.29,
       "outputPer1M": 1.2,
       "cacheDiscountPct": 87
     },
@@ -82,7 +82,7 @@
   ],
   "diff": {
     "newModelsCount": 15,
-    "priceDropsCount": 16,
+    "priceDropsCount": 15,
     "newModels": [
       {
         "id": "moonshotai/kimi-k3.2-flash",
@@ -125,8 +125,8 @@
         "slug": "meta-muse-glimmer-1-5",
         "name": "Muse Glimmer 1.5",
         "provider": "Meta",
-        "blendedPer1M": 0.525,
-        "inputPer1M": 0.3,
+        "blendedPer1M": 0.5175,
+        "inputPer1M": 0.29,
         "outputPer1M": 1.2
       },
       {
@@ -184,16 +184,6 @@
         "oldBlended": 0.45,
         "newBlended": 0.1125,
         "dropPct": 75,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "google/gemma-4-31b-it",
-        "slug": "google-gemma-4-31b-it",
-        "name": "Gemma 4 31B",
-        "provider": "Google",
-        "oldBlended": 0.25,
-        "newBlended": 0.0808,
-        "dropPct": 68,
         "sinceDate": "2026-12-13"
       },
       {
@@ -274,6 +264,16 @@
         "oldBlended": 0.0775,
         "newBlended": 0.0438,
         "dropPct": 43,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "z-ai/glm-5",
+        "slug": "z-ai-glm-5",
+        "name": "GLM 5",
+        "provider": "Zhipu AI",
+        "oldBlended": 1.55,
+        "newBlended": 0.93,
+        "dropPct": 40,
         "sinceDate": "2026-12-13"
       }
     ]
