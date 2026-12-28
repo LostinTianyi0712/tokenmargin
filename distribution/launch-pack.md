@@ -1,6 +1,6 @@
-# Launch Distribution Pack (2026-12-27)
+# Launch Distribution Pack (2026-12-28)
 
-> Generated automatically from live pricing data (323 paid models synced on 2026-12-27).
+> Generated automatically from live pricing data (323 paid models synced on 2026-12-28).
 > Replace `https://tokenmargin.pages.dev` with your live domain before posting.
 
 ---
@@ -22,7 +22,7 @@ While pricing an AI SaaS tool, I noticed almost every LLM token calculator only 
 
 So I built TokenMargin (https://tokenmargin.pages.dev): a fast, zero-bloat calculator synced daily against 323 live paid models. It includes 8 agent workflow presets, a 5x power-user stress test, and automatic cheaper-alternative routing suggestions.
 
-Live data highlights from today (2026-12-27):
+Live data highlights from today (2026-12-28):
 - Price spread between flagship (OpenAI GPT-6.2 Cyber at $80/1M) and value (DeepSeek DeepSeek V4.1 Flash 1214 at $0.04/1M) is **2000x**.
 - Also includes a `/llms.txt` index if you want your own agents to read live model pricing.
 
@@ -38,7 +38,7 @@ Would love feedback on which agent workflow presets or cost factors (e.g., reaso
 **Body:**
 When building an AI wrapper or agent SaaS, your *average* user might look profitable at 75% gross margin—until your top 10% power users burn 5x the average tokens on multi-turn agent loops.
 
-A few real numbers from today's live model pricing (2026-12-27):
+A few real numbers from today's live model pricing (2026-12-28):
 - There is currently a **2000x price gap** between top frontier endpoints (GPT-6.2 Cyber at $80/1M blended) and high-efficiency models (DeepSeek V4.1 Flash 1214 at $0.04/1M).
 - Exact prompt caching can cut repeated system/repo context costs by up to **98%**.
 - With Lemon Squeezy winding down, payment fees (Creem 3.9%+$0.40 vs Paddle 5%+$0.50 vs Stripe Global ~5.6%+$0.30) eat another 5%–10% on $19–$29 plans before a single token is spent.
@@ -57,7 +57,7 @@ Most AI SaaS founders calculate LLM cost wrong.
 
 They multiply Input × Price + Output × Price and stop.
 
-I synced live pricing across 323 paid models today (2026-12-27) and built a free margin stress-tester. Here are 4 pricing traps killing AI SaaS profits 🧵👇
+I synced live pricing across 323 paid models today (2026-12-28) and built a free margin stress-tester. Here are 4 pricing traps killing AI SaaS profits 🧵👇
 
 **Tweet 2 (Price Spread):**
 1/ The price gap between frontier & value models just hit **2000x**.
@@ -95,7 +95,7 @@ Bookmark this before pricing your next AI product.
 **正文：**
 很多独立开发者做 AI 出海工具，定价 $19/$29 一个月，看着毛利很高，上线后被重度用户直接用亏。
 
-今天（2026-12-27）刚同步了全网 323 个最新付费大模型 API 价格，发现几个特别容易踩的坑：
+今天（2026-12-28）刚同步了全网 323 个最新付费大模型 API 价格，发现几个特别容易踩的坑：
 1. **旗舰 vs 高性价比模型价差高达 2000 倍**：比如 GPT-6.2 Cyber 混合价 $80/1M，而 DeepSeek V4.1 Flash 1214 只要 $0.04/1M，用两级路由能直接省掉 70%+ 算力费。
 2. **隐藏的“超长上下文悬崖”**：有 49 个模型超过阈值（如 200K–272K tokens）后价格直接翻倍！
 3. **缓存读价 + Batch 折扣**：233 个模型支持精确缓存读折扣（最高省 98%）。
