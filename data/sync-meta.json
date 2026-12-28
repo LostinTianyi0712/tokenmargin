@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-28T02:01:15.963Z",
+  "syncedAt": "2026-12-28T10:03:51.111Z",
   "totalModels": 323,
   "featuredModels": 48,
   "providersCount": 54,
@@ -82,7 +82,7 @@
   ],
   "diff": {
     "newModelsCount": 15,
-    "priceDropsCount": 15,
+    "priceDropsCount": 12,
     "newModels": [
       {
         "id": "moonshotai/kimi-k3.2-flash",
@@ -177,23 +177,23 @@
     ],
     "priceDrops": [
       {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "slug": "deepseek-deepseek-v4-1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "provider": "DeepSeek",
+        "oldBlended": 0.2625,
+        "newBlended": 0.105,
+        "dropPct": 60,
+        "sinceDate": "2026-12-13"
+      },
+      {
         "id": "google/gemma-4-31b-it",
         "slug": "google-gemma-4-31b-it",
         "name": "Gemma 4 31B",
         "provider": "Google",
         "oldBlended": 0.25,
-        "newBlended": 0.0573,
-        "dropPct": 77,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "inclusionai/ling-3.1-flash",
-        "slug": "inclusionai-ling-3-1-flash",
-        "name": "Ling 3.1 Flash",
-        "provider": "Inclusionai",
-        "oldBlended": 0.45,
-        "newBlended": 0.1125,
-        "dropPct": 75,
+        "newBlended": 0.0993,
+        "dropPct": 60,
         "sinceDate": "2026-12-13"
       },
       {
@@ -247,26 +247,6 @@
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
-        "slug": "cognitivecomputations-dolphin-mistral-24b-venice-edition",
-        "name": "Uncensored",
-        "provider": "Cognitivecomputations",
-        "oldBlended": 0.375,
-        "newBlended": 0.1875,
-        "dropPct": 50,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "deepseek/deepseek-v4.1-flash-1017",
-        "slug": "deepseek-deepseek-v4-1-flash-1017",
-        "name": "DeepSeek V4.1 Flash 1017",
-        "provider": "DeepSeek",
-        "oldBlended": 0.2625,
-        "newBlended": 0.147,
-        "dropPct": 44,
-        "sinceDate": "2026-12-13"
-      },
-      {
         "id": "z-ai/glm-5",
         "slug": "z-ai-glm-5",
         "name": "GLM 5",
@@ -274,6 +254,26 @@
         "oldBlended": 1.55,
         "newBlended": 0.93,
         "dropPct": 40,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "slug": "deepseek-deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "provider": "DeepSeek",
+        "oldBlended": 0.1575,
+        "newBlended": 0.0975,
+        "dropPct": 38,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "z-ai/glm-4.7",
+        "slug": "z-ai-glm-4-7",
+        "name": "GLM 4.7",
+        "provider": "Zhipu AI",
+        "oldBlended": 1,
+        "newBlended": 0.7375,
+        "dropPct": 26,
         "sinceDate": "2026-12-13"
       }
     ]

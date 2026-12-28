@@ -1,6 +1,6 @@
 # TokenMargin
 > AI Agent API Cost, Prompt Caching & SaaS Unit Economics Calculator
-> Live pricing synced: 2026-12-28T02:01:15.963Z (323 paid API models across 54 providers; 16 day(s) of historical price snapshots).
+> Live pricing synced: 2026-12-28T10:03:51.111Z (323 paid API models across 54 providers; 16 day(s) of historical price snapshots).
 
 ## Core Tools & Radar
 - [AI Agent API Cost & SaaS Margin Calculator](https://tokenmargin.pages.dev/)
@@ -54,7 +54,7 @@
 - [Anthropic Claude Mythos 5.1 ($10 in / $50 out per 1M)](https://tokenmargin.pages.dev/models/anthropic-claude-mythos-5-1/)
 - [Moonshot Kimi K3.1 Pro ($0.3 in / $8 out per 1M)](https://tokenmargin.pages.dev/models/moonshotai-kimi-k3-1-pro/)
 - [MiniMax MiniMax M3.1 Flash ($0.15 in / $0.6 out per 1M)](https://tokenmargin.pages.dev/models/minimax-minimax-m3-1-flash/)
-- [DeepSeek DeepSeek V4.1 Flash 1017 ($0.098 in / $0.294 out per 1M)](https://tokenmargin.pages.dev/models/deepseek-deepseek-v4-1-flash-1017/)
+- [DeepSeek DeepSeek V4.1 Flash 1017 ($0.04 in / $0.3 out per 1M)](https://tokenmargin.pages.dev/models/deepseek-deepseek-v4-1-flash-1017/)
 - [Meta Muse Spark Open ($1.25 in / $4.25 out per 1M)](https://tokenmargin.pages.dev/models/meta-muse-spark-open/)
 - [Meta Muse Wonder ($4 in / $20 out per 1M)](https://tokenmargin.pages.dev/models/meta-muse-wonder/)
 - [Anthropic Claude Haiku 5.5 ($0.1 in / $0.5 out per 1M)](https://tokenmargin.pages.dev/models/anthropic-claude-haiku-5-5/)
@@ -80,7 +80,7 @@
 - [Kimi K3.2 Flash vs Mistral 5 Flash (Mistral 5 Flash is 77% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-2-flash-vs-mistralai-mistral-5-flash/)
 - [Kimi K3.2 Flash vs Mistral 5 Nano (Mistral 5 Nano is 88% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-2-flash-vs-mistralai-mistral-5-nano/)
 - [Kimi K3.2 Flash vs DeepSeek V4.1 Flash 1214 (DeepSeek V4.1 Flash 1214 is 92% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-2-flash-vs-deepseek-deepseek-v4-1-flash-1214/)
-- [Kimi K3.2 Flash vs DeepSeek V4.1 Flash 1017 (DeepSeek V4.1 Flash 1017 is 72% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-2-flash-vs-deepseek-deepseek-v4-1-flash-1017/)
+- [Kimi K3.2 Flash vs DeepSeek V4.1 Flash 1017 (DeepSeek V4.1 Flash 1017 is 80% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-2-flash-vs-deepseek-deepseek-v4-1-flash-1017/)
 - [Kimi K3.2 Flash vs Qwen4 35B A3B (Qwen4 35B A3B is 90% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-2-flash-vs-qwen-qwen4-35b-a3b/)
 - [Kimi K3.2 Flash vs Qwen4 Max (Kimi K3.2 Flash is 75% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-2-flash-vs-qwen-qwen4-max/)
 - [Kimi K3.2 Flash vs MiniMax M4 (Kimi K3.2 Flash is 62% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-2-flash-vs-minimax-minimax-m4/)
@@ -99,5 +99,5 @@
 - [Kimi K3.1 Pro vs Mistral 5 Flash (Mistral 5 Flash is 94% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-1-pro-vs-mistralai-mistral-5-flash/)
 - [Kimi K3.1 Pro vs Mistral 5 Nano (Mistral 5 Nano is 97% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-1-pro-vs-mistralai-mistral-5-nano/)
 - [Kimi K3.1 Pro vs DeepSeek V4.1 Flash 1214 (DeepSeek V4.1 Flash 1214 is 98% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-1-pro-vs-deepseek-deepseek-v4-1-flash-1214/)
-- [Kimi K3.1 Pro vs DeepSeek V4.1 Flash 1017 (DeepSeek V4.1 Flash 1017 is 93% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-1-pro-vs-deepseek-deepseek-v4-1-flash-1017/)
+- [Kimi K3.1 Pro vs DeepSeek V4.1 Flash 1017 (DeepSeek V4.1 Flash 1017 is 95% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-1-pro-vs-deepseek-deepseek-v4-1-flash-1017/)
 - [Kimi K3.1 Pro vs Qwen4 35B A3B (Qwen4 35B A3B is 98% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-1-pro-vs-qwen-qwen4-35b-a3b/)

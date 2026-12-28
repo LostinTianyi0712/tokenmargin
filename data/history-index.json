@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:01:15.963Z",
+  "updatedAt": "2026-12-28T10:03:51.111Z",
   "snapshotDaysTracked": 16,
   "firstSnapshotDate": "2026-12-13",
   "latestSnapshotDate": "2026-12-28",
@@ -7,14 +7,14 @@
   "tierStats": [
     {
       "tier": "ultra-value",
-      "count": 93,
+      "count": 91,
       "min": 0.025,
-      "median": 0.13,
+      "median": 0.1292,
       "max": 0.29
     },
     {
       "tier": "value",
-      "count": 97,
+      "count": 99,
       "min": 0.3,
       "median": 0.59,
       "max": 1.15
@@ -36,23 +36,23 @@
   ],
   "priceDrops": [
     {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "slug": "deepseek-deepseek-v4-1-flash-1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "provider": "DeepSeek",
+      "oldBlended": 0.2625,
+      "newBlended": 0.105,
+      "dropPct": 60,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "google/gemma-4-31b-it",
       "slug": "google-gemma-4-31b-it",
       "name": "Gemma 4 31B",
       "provider": "Google",
       "oldBlended": 0.25,
-      "newBlended": 0.0573,
-      "dropPct": 77,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "inclusionai/ling-3.1-flash",
-      "slug": "inclusionai-ling-3-1-flash",
-      "name": "Ling 3.1 Flash",
-      "provider": "Inclusionai",
-      "oldBlended": 0.45,
-      "newBlended": 0.1125,
-      "dropPct": 75,
+      "newBlended": 0.0993,
+      "dropPct": 60,
       "sinceDate": "2026-12-13"
     },
     {
@@ -106,26 +106,6 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
-      "slug": "cognitivecomputations-dolphin-mistral-24b-venice-edition",
-      "name": "Uncensored",
-      "provider": "Cognitivecomputations",
-      "oldBlended": 0.375,
-      "newBlended": 0.1875,
-      "dropPct": 50,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1017",
-      "slug": "deepseek-deepseek-v4-1-flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017",
-      "provider": "DeepSeek",
-      "oldBlended": 0.2625,
-      "newBlended": 0.147,
-      "dropPct": 44,
-      "sinceDate": "2026-12-13"
-    },
-    {
       "id": "z-ai/glm-5",
       "slug": "z-ai-glm-5",
       "name": "GLM 5",
@@ -153,16 +133,6 @@
       "oldBlended": 1,
       "newBlended": 0.7375,
       "dropPct": 26,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "google/gemma-4-26b-a4b-it",
-      "slug": "google-gemma-4-26b-a4b-it",
-      "name": "Gemma 4 26B A4B",
-      "provider": "Google",
-      "oldBlended": 0.1013,
-      "newBlended": 0.0844,
-      "dropPct": 17,
       "sinceDate": "2026-12-13"
     },
     {
@@ -248,6 +218,16 @@
       "sinceDate": "2026-12-13"
     },
     {
+      "id": "google/gemma-4-26b-a4b-it",
+      "slug": "google-gemma-4-26b-a4b-it",
+      "name": "Gemma 4 26B A4B",
+      "provider": "Google",
+      "oldBlended": 0.1013,
+      "newBlended": 0.1125,
+      "risePct": 11,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "qwen/qwen3.5-397b-a17b",
       "slug": "qwen-qwen3-5-397b-a17b",
       "name": "Qwen3.5 397B A17B",
@@ -314,6 +294,16 @@
       "provider": "Radixark",
       "oldBlended": 0.5813,
       "newBlended": 0.775,
+      "risePct": 33,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "inclusionai/ling-3.1-flash",
+      "slug": "inclusionai-ling-3-1-flash",
+      "name": "Ling 3.1 Flash",
+      "provider": "Inclusionai",
+      "oldBlended": 0.45,
+      "newBlended": 0.6,
       "risePct": 33,
       "sinceDate": "2026-12-13"
     }
