@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-28T02:01:15.963Z",
-  "totalModels": 323,
+  "syncedAt": "2026-12-29T02:01:25.522Z",
+  "totalModels": 319,
   "featuredModels": 48,
   "providersCount": 54,
-  "modelsWithExactCache": 233,
-  "modelsWithLongContextCliff": 49,
-  "snapshotDaysTracked": 16,
+  "modelsWithExactCache": 229,
+  "modelsWithLongContextCliff": 48,
+  "snapshotDaysTracked": 17,
   "cheapestModel": {
     "id": "meta-llama/llama-3.1-8b-instruct",
     "slug": "meta-llama-llama-3-1-8b-instruct",
@@ -67,7 +67,7 @@
       "id": "meta/muse-glimmer-1.5",
       "provider": "Meta",
       "name": "Muse Glimmer 1.5",
-      "inputPer1M": 0.29,
+      "inputPer1M": 0.3,
       "outputPer1M": 1.2,
       "cacheDiscountPct": 87
     },
@@ -125,8 +125,8 @@
         "slug": "meta-muse-glimmer-1-5",
         "name": "Muse Glimmer 1.5",
         "provider": "Meta",
-        "blendedPer1M": 0.5175,
-        "inputPer1M": 0.29,
+        "blendedPer1M": 0.525,
+        "inputPer1M": 0.3,
         "outputPer1M": 1.2
       },
       {
@@ -182,18 +182,18 @@
         "name": "Gemma 4 31B",
         "provider": "Google",
         "oldBlended": 0.25,
-        "newBlended": 0.0573,
-        "dropPct": 77,
+        "newBlended": 0.0932,
+        "dropPct": 63,
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "inclusionai/ling-3.1-flash",
-        "slug": "inclusionai-ling-3-1-flash",
-        "name": "Ling 3.1 Flash",
-        "provider": "Inclusionai",
-        "oldBlended": 0.45,
-        "newBlended": 0.1125,
-        "dropPct": 75,
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "slug": "deepseek-deepseek-v4-1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "provider": "DeepSeek",
+        "oldBlended": 0.2625,
+        "newBlended": 0.105,
+        "dropPct": 60,
         "sinceDate": "2026-12-13"
       },
       {
@@ -227,6 +227,16 @@
         "sinceDate": "2026-12-13"
       },
       {
+        "id": "qwen/qwen3-coder-30b-a3b-instruct",
+        "slug": "qwen-qwen3-coder-30b-a3b-instruct",
+        "name": "Qwen3 Coder 30B A3B Instruct",
+        "provider": "Qwen",
+        "oldBlended": 0.2625,
+        "newBlended": 0.1225,
+        "dropPct": 53,
+        "sinceDate": "2026-12-13"
+      },
+      {
         "id": "tencent/hy4-flash",
         "slug": "tencent-hy4-flash",
         "name": "Hy4 flash",
@@ -254,16 +264,6 @@
         "oldBlended": 0.375,
         "newBlended": 0.1875,
         "dropPct": 50,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "deepseek/deepseek-v4.1-flash-1017",
-        "slug": "deepseek-deepseek-v4-1-flash-1017",
-        "name": "DeepSeek V4.1 Flash 1017",
-        "provider": "DeepSeek",
-        "oldBlended": 0.2625,
-        "newBlended": 0.147,
-        "dropPct": 44,
         "sinceDate": "2026-12-13"
       },
       {
