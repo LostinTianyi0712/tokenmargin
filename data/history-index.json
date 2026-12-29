@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:01:25.522Z",
+  "updatedAt": "2026-12-29T09:49:05.119Z",
   "snapshotDaysTracked": 17,
   "firstSnapshotDate": "2026-12-13",
   "latestSnapshotDate": "2026-12-29",
@@ -7,14 +7,14 @@
   "tierStats": [
     {
       "tier": "ultra-value",
-      "count": 93,
+      "count": 92,
       "min": 0.025,
       "median": 0.1292,
       "max": 0.29
     },
     {
       "tier": "value",
-      "count": 95,
+      "count": 96,
       "min": 0.3,
       "median": 0.6,
       "max": 1.15
@@ -41,8 +41,8 @@
       "name": "Gemma 4 31B",
       "provider": "Google",
       "oldBlended": 0.25,
-      "newBlended": 0.0932,
-      "dropPct": 63,
+      "newBlended": 0.097,
+      "dropPct": 61,
       "sinceDate": "2026-12-13"
     },
     {
@@ -106,16 +106,6 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "thinkingmachines/inkling-2-small",
-      "slug": "thinkingmachines-inkling-2-small",
-      "name": "Inkling 2 Small",
-      "provider": "Thinkingmachines",
-      "oldBlended": 0.475,
-      "newBlended": 0.2375,
-      "dropPct": 50,
-      "sinceDate": "2026-12-13"
-    },
-    {
       "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
       "slug": "cognitivecomputations-dolphin-mistral-24b-venice-edition",
       "name": "Uncensored",
@@ -163,16 +153,6 @@
       "oldBlended": 0.315,
       "newBlended": 0.29,
       "dropPct": 8,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "google/gemma-4-26b-a4b-it",
-      "slug": "google-gemma-4-26b-a4b-it",
-      "name": "Gemma 4 26B A4B",
-      "provider": "Google",
-      "oldBlended": 0.1013,
-      "newBlended": 0.0957,
-      "dropPct": 6,
       "sinceDate": "2026-12-13"
     },
     {
@@ -248,6 +228,16 @@
       "sinceDate": "2026-12-13"
     },
     {
+      "id": "google/gemma-4-26b-a4b-it",
+      "slug": "google-gemma-4-26b-a4b-it",
+      "name": "Gemma 4 26B A4B",
+      "provider": "Google",
+      "oldBlended": 0.1013,
+      "newBlended": 0.1125,
+      "risePct": 11,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "qwen/qwen3.5-397b-a17b",
       "slug": "qwen-qwen3-5-397b-a17b",
       "name": "Qwen3.5 397B A17B",
@@ -305,6 +295,16 @@
       "oldBlended": 0.5813,
       "newBlended": 0.775,
       "risePct": 33,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small",
+      "slug": "thinkingmachines-inkling-2-small",
+      "name": "Inkling 2 Small",
+      "provider": "Thinkingmachines",
+      "oldBlended": 0.475,
+      "newBlended": 0.5175,
+      "risePct": 9,
       "sinceDate": "2026-12-13"
     },
     {
@@ -396,9 +396,9 @@
       "slug": "deepseek-deepseek-v4-1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
-      "blendedPer1M": 0.04,
-      "inputPer1M": 0.02,
-      "outputPer1M": 0.1
+      "blendedPer1M": 0.0262,
+      "inputPer1M": 0.015,
+      "outputPer1M": 0.06
     },
     {
       "id": "meta/muse-ember-1.1",
@@ -618,10 +618,10 @@
       "provider": "DeepSeek",
       "name": "DeepSeek V4.1 Flash 1214",
       "createdDate": "2026-12-14",
-      "inputPer1M": 0.02,
-      "outputPer1M": 0.1,
-      "blendedPer1M": 0.04,
-      "cacheDiscountPct": 10,
+      "inputPer1M": 0.015,
+      "outputPer1M": 0.06,
+      "blendedPer1M": 0.0262,
+      "cacheDiscountPct": 98,
       "hasPage": true
     },
     {

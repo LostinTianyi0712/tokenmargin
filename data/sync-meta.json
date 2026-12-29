@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-29T02:01:25.522Z",
+  "syncedAt": "2026-12-29T09:49:05.119Z",
   "totalModels": 319,
   "featuredModels": 48,
   "providersCount": 54,
-  "modelsWithExactCache": 229,
+  "modelsWithExactCache": 228,
   "modelsWithLongContextCliff": 48,
   "snapshotDaysTracked": 17,
   "cheapestModel": {
@@ -82,7 +82,7 @@
   ],
   "diff": {
     "newModelsCount": 15,
-    "priceDropsCount": 15,
+    "priceDropsCount": 13,
     "newModels": [
       {
         "id": "moonshotai/kimi-k3.2-flash",
@@ -161,9 +161,9 @@
         "slug": "deepseek-deepseek-v4-1-flash-1214",
         "name": "DeepSeek V4.1 Flash 1214",
         "provider": "DeepSeek",
-        "blendedPer1M": 0.04,
-        "inputPer1M": 0.02,
-        "outputPer1M": 0.1
+        "blendedPer1M": 0.0262,
+        "inputPer1M": 0.015,
+        "outputPer1M": 0.06
       },
       {
         "id": "meta/muse-ember-1.1",
@@ -182,8 +182,8 @@
         "name": "Gemma 4 31B",
         "provider": "Google",
         "oldBlended": 0.25,
-        "newBlended": 0.0932,
-        "dropPct": 63,
+        "newBlended": 0.097,
+        "dropPct": 61,
         "sinceDate": "2026-12-13"
       },
       {
@@ -247,16 +247,6 @@
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "thinkingmachines/inkling-2-small",
-        "slug": "thinkingmachines-inkling-2-small",
-        "name": "Inkling 2 Small",
-        "provider": "Thinkingmachines",
-        "oldBlended": 0.475,
-        "newBlended": 0.2375,
-        "dropPct": 50,
-        "sinceDate": "2026-12-13"
-      },
-      {
         "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
         "slug": "cognitivecomputations-dolphin-mistral-24b-venice-edition",
         "name": "Uncensored",
@@ -274,6 +264,16 @@
         "oldBlended": 1.55,
         "newBlended": 0.93,
         "dropPct": 40,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "slug": "deepseek-deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "provider": "DeepSeek",
+        "oldBlended": 0.1575,
+        "newBlended": 0.0975,
+        "dropPct": 38,
         "sinceDate": "2026-12-13"
       }
     ]

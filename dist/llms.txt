@@ -1,6 +1,6 @@
 # TokenMargin
 > AI Agent API Cost, Prompt Caching & SaaS Unit Economics Calculator
-> Live pricing synced: 2026-12-29T02:01:25.522Z (319 paid API models across 54 providers; 17 day(s) of historical price snapshots).
+> Live pricing synced: 2026-12-29T09:49:05.119Z (319 paid API models across 54 providers; 17 day(s) of historical price snapshots).
 
 ## Core Tools & Radar
 - [AI Agent API Cost & SaaS Margin Calculator](https://tokenmargin.pages.dev/)
@@ -27,7 +27,7 @@
 - [Google Gemini Helium ($1.5 in / $7.5 out per 1M)](https://tokenmargin.pages.dev/models/google-gemini-helium/)
 - [Mistral Mistral 5 Flash ($0.084 in / $0.24 out per 1M)](https://tokenmargin.pages.dev/models/mistralai-mistral-5-flash/)
 - [Mistral Mistral 5 Nano ($0.042 in / $0.12 out per 1M)](https://tokenmargin.pages.dev/models/mistralai-mistral-5-nano/)
-- [DeepSeek DeepSeek V4.1 Flash 1214 ($0.02 in / $0.1 out per 1M)](https://tokenmargin.pages.dev/models/deepseek-deepseek-v4-1-flash-1214/)
+- [DeepSeek DeepSeek V4.1 Flash 1214 ($0.015 in / $0.06 out per 1M)](https://tokenmargin.pages.dev/models/deepseek-deepseek-v4-1-flash-1214/)
 - [OpenAI GPT-6.3 Astra ($8 in / $40 out per 1M)](https://tokenmargin.pages.dev/models/openai-gpt-6-3-astra/)
 - [Google Nano Banana 3 ($1.5 in / $7.5 out per 1M)](https://tokenmargin.pages.dev/models/google-gemini-nano-banana-3/)
 - [Meta Muse Ember 1.1 ($0.07 in / $0.35 out per 1M)](https://tokenmargin.pages.dev/models/meta-muse-ember-1-1/)
@@ -79,7 +79,7 @@
 - [Kimi K3.2 Flash vs Nano Banana 3 (Kimi K3.2 Flash is 83% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-2-flash-vs-google-gemini-nano-banana-3/)
 - [Kimi K3.2 Flash vs Mistral 5 Flash (Mistral 5 Flash is 77% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-2-flash-vs-mistralai-mistral-5-flash/)
 - [Kimi K3.2 Flash vs Mistral 5 Nano (Mistral 5 Nano is 88% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-2-flash-vs-mistralai-mistral-5-nano/)
-- [Kimi K3.2 Flash vs DeepSeek V4.1 Flash 1214 (DeepSeek V4.1 Flash 1214 is 92% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-2-flash-vs-deepseek-deepseek-v4-1-flash-1214/)
+- [Kimi K3.2 Flash vs DeepSeek V4.1 Flash 1214 (DeepSeek V4.1 Flash 1214 is 95% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-2-flash-vs-deepseek-deepseek-v4-1-flash-1214/)
 - [Kimi K3.2 Flash vs DeepSeek V4.1 Flash 1017 (DeepSeek V4.1 Flash 1017 is 80% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-2-flash-vs-deepseek-deepseek-v4-1-flash-1017/)
 - [Kimi K3.2 Flash vs Qwen4 35B A3B (Qwen4 35B A3B is 90% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-2-flash-vs-qwen-qwen4-35b-a3b/)
 - [Kimi K3.2 Flash vs Qwen4 Max (Kimi K3.2 Flash is 75% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-2-flash-vs-qwen-qwen4-max/)
@@ -98,6 +98,6 @@
 - [Kimi K3.1 Pro vs Nano Banana 3 (Kimi K3.1 Pro is 26% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-1-pro-vs-google-gemini-nano-banana-3/)
 - [Kimi K3.1 Pro vs Mistral 5 Flash (Mistral 5 Flash is 94% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-1-pro-vs-mistralai-mistral-5-flash/)
 - [Kimi K3.1 Pro vs Mistral 5 Nano (Mistral 5 Nano is 97% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-1-pro-vs-mistralai-mistral-5-nano/)
-- [Kimi K3.1 Pro vs DeepSeek V4.1 Flash 1214 (DeepSeek V4.1 Flash 1214 is 98% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-1-pro-vs-deepseek-deepseek-v4-1-flash-1214/)
+- [Kimi K3.1 Pro vs DeepSeek V4.1 Flash 1214 (DeepSeek V4.1 Flash 1214 is 99% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-1-pro-vs-deepseek-deepseek-v4-1-flash-1214/)
 - [Kimi K3.1 Pro vs DeepSeek V4.1 Flash 1017 (DeepSeek V4.1 Flash 1017 is 95% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-1-pro-vs-deepseek-deepseek-v4-1-flash-1017/)
 - [Kimi K3.1 Pro vs Qwen4 35B A3B (Qwen4 35B A3B is 98% cheaper)](https://tokenmargin.pages.dev/compare/moonshotai-kimi-k3-1-pro-vs-qwen-qwen4-35b-a3b/)
