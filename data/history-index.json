@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:01:17.982Z",
+  "updatedAt": "2026-12-30T09:39:55.247Z",
   "snapshotDaysTracked": 18,
   "firstSnapshotDate": "2026-12-13",
   "latestSnapshotDate": "2026-12-30",
@@ -41,8 +41,8 @@
       "name": "Gemma 4 31B",
       "provider": "Google",
       "oldBlended": 0.25,
-      "newBlended": 0.097,
-      "dropPct": 61,
+      "newBlended": 0.0503,
+      "dropPct": 80,
       "sinceDate": "2026-12-13"
     },
     {
@@ -156,16 +156,6 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "google/gemma-4-26b-a4b-it",
-      "slug": "google-gemma-4-26b-a4b-it",
-      "name": "Gemma 4 26B A4B",
-      "provider": "Google",
-      "oldBlended": 0.1013,
-      "newBlended": 0.0957,
-      "dropPct": 6,
-      "sinceDate": "2026-12-13"
-    },
-    {
       "id": "qwen/qwen3-30b-a3b-instruct-2507",
       "slug": "qwen-qwen3-30b-a3b-instruct-2507",
       "name": "Qwen3 30B A3B Instruct 2507",
@@ -248,6 +238,16 @@
       "sinceDate": "2026-12-13"
     },
     {
+      "id": "deepseek/deepseek-v4-pro",
+      "slug": "deepseek-deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro 0423",
+      "provider": "DeepSeek",
+      "oldBlended": 1.044,
+      "newBlended": 1.1,
+      "risePct": 5,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "z-ai/glm-5.1",
       "slug": "z-ai-glm-5-1",
       "name": "GLM 5.1",
@@ -255,6 +255,16 @@
       "oldBlended": 1.443,
       "newBlended": 3.013,
       "risePct": 109,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "slug": "google-gemma-4-26b-a4b-it",
+      "name": "Gemma 4 26B A4B",
+      "provider": "Google",
+      "oldBlended": 0.1013,
+      "newBlended": 0.1125,
+      "risePct": 11,
       "sinceDate": "2026-12-13"
     },
     {
@@ -305,26 +315,6 @@
       "oldBlended": 0.0175,
       "newBlended": 0.0525,
       "risePct": 200,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "radixark/daisyrose-27b",
-      "slug": "radixark-daisyrose-27b",
-      "name": "DaisyRose 27B",
-      "provider": "Radixark",
-      "oldBlended": 0.5813,
-      "newBlended": 0.775,
-      "risePct": 33,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "thinkingmachines/inkling-2-small",
-      "slug": "thinkingmachines-inkling-2-small",
-      "name": "Inkling 2 Small",
-      "provider": "Thinkingmachines",
-      "oldBlended": 0.475,
-      "newBlended": 0.5175,
-      "risePct": 9,
       "sinceDate": "2026-12-13"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-30T02:01:17.982Z",
+  "syncedAt": "2026-12-30T09:39:55.247Z",
   "totalModels": 319,
   "featuredModels": 48,
   "providersCount": 54,
@@ -82,7 +82,7 @@
   ],
   "diff": {
     "newModelsCount": 15,
-    "priceDropsCount": 14,
+    "priceDropsCount": 13,
     "newModels": [
       {
         "id": "moonshotai/kimi-k3.2-flash",
@@ -182,8 +182,8 @@
         "name": "Gemma 4 31B",
         "provider": "Google",
         "oldBlended": 0.25,
-        "newBlended": 0.097,
-        "dropPct": 61,
+        "newBlended": 0.0503,
+        "dropPct": 80,
         "sinceDate": "2026-12-13"
       },
       {
