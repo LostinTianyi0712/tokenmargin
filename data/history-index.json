@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-29T02:01:25.522Z",
-  "snapshotDaysTracked": 17,
+  "updatedAt": "2026-12-30T02:01:17.982Z",
+  "snapshotDaysTracked": 18,
   "firstSnapshotDate": "2026-12-13",
-  "latestSnapshotDate": "2026-12-29",
+  "latestSnapshotDate": "2026-12-30",
   "comparedAgainstDate": "2026-12-13",
   "tierStats": [
     {
       "tier": "ultra-value",
-      "count": 93,
+      "count": 91,
       "min": 0.025,
-      "median": 0.1292,
+      "median": 0.13,
       "max": 0.29
     },
     {
       "tier": "value",
-      "count": 95,
+      "count": 96,
       "min": 0.3,
-      "median": 0.6,
+      "median": 0.59,
       "max": 1.15
     },
     {
       "tier": "balanced",
-      "count": 77,
+      "count": 78,
       "min": 1.2,
       "median": 3,
       "max": 4.375
@@ -41,8 +41,8 @@
       "name": "Gemma 4 31B",
       "provider": "Google",
       "oldBlended": 0.25,
-      "newBlended": 0.0932,
-      "dropPct": 63,
+      "newBlended": 0.097,
+      "dropPct": 61,
       "sinceDate": "2026-12-13"
     },
     {
@@ -96,26 +96,6 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "tencent/hy4-flash",
-      "slug": "tencent-hy4-flash",
-      "name": "Hy4 flash",
-      "provider": "Tencent",
-      "oldBlended": 0.1228,
-      "newBlended": 0.0614,
-      "dropPct": 50,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "thinkingmachines/inkling-2-small",
-      "slug": "thinkingmachines-inkling-2-small",
-      "name": "Inkling 2 Small",
-      "provider": "Thinkingmachines",
-      "oldBlended": 0.475,
-      "newBlended": 0.2375,
-      "dropPct": 50,
-      "sinceDate": "2026-12-13"
-    },
-    {
       "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
       "slug": "cognitivecomputations-dolphin-mistral-24b-venice-edition",
       "name": "Uncensored",
@@ -143,6 +123,16 @@
       "oldBlended": 0.1575,
       "newBlended": 0.0975,
       "dropPct": 38,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "slug": "tencent-hy4-flash",
+      "name": "Hy4 flash",
+      "provider": "Tencent",
+      "oldBlended": 0.1228,
+      "newBlended": 0.0875,
+      "dropPct": 29,
       "sinceDate": "2026-12-13"
     },
     {
@@ -188,13 +178,23 @@
   ],
   "priceIncreases": [
     {
+      "id": "qwen/qwen4-35b-a3b",
+      "slug": "qwen-qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "provider": "Qwen",
+      "oldBlended": 0.054,
+      "newBlended": 0.135,
+      "risePct": 150,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "z-ai/glm-5.3",
       "slug": "z-ai-glm-5-3",
       "name": "GLM 5.3",
       "provider": "Zhipu AI",
       "oldBlended": 0.4023,
-      "newBlended": 0.8375,
-      "risePct": 108,
+      "newBlended": 0.4466,
+      "risePct": 11,
       "sinceDate": "2026-12-13"
     },
     {
@@ -215,6 +215,16 @@
       "oldBlended": 3,
       "newBlended": 4.119,
       "risePct": 37,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "z-ai/glm-5.2",
+      "slug": "z-ai-glm-5-2",
+      "name": "GLM 5.2",
+      "provider": "Zhipu AI",
+      "oldBlended": 1.07,
+      "newBlended": 1.349,
+      "risePct": 26,
       "sinceDate": "2026-12-13"
     },
     {
@@ -308,13 +318,13 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "inclusionai/ling-3.1-flash",
-      "slug": "inclusionai-ling-3-1-flash",
-      "name": "Ling 3.1 Flash",
-      "provider": "Inclusionai",
-      "oldBlended": 0.45,
-      "newBlended": 0.6,
-      "risePct": 33,
+      "id": "thinkingmachines/inkling-2-small",
+      "slug": "thinkingmachines-inkling-2-small",
+      "name": "Inkling 2 Small",
+      "provider": "Thinkingmachines",
+      "oldBlended": 0.475,
+      "newBlended": 0.5175,
+      "risePct": 9,
       "sinceDate": "2026-12-13"
     }
   ],
@@ -396,9 +406,9 @@
       "slug": "deepseek-deepseek-v4-1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
-      "blendedPer1M": 0.04,
-      "inputPer1M": 0.02,
-      "outputPer1M": 0.1
+      "blendedPer1M": 0.525,
+      "inputPer1M": 0.3,
+      "outputPer1M": 1.2
     },
     {
       "id": "meta/muse-ember-1.1",
@@ -618,10 +628,10 @@
       "provider": "DeepSeek",
       "name": "DeepSeek V4.1 Flash 1214",
       "createdDate": "2026-12-14",
-      "inputPer1M": 0.02,
-      "outputPer1M": 0.1,
-      "blendedPer1M": 0.04,
-      "cacheDiscountPct": 10,
+      "inputPer1M": 0.3,
+      "outputPer1M": 1.2,
+      "blendedPer1M": 0.525,
+      "cacheDiscountPct": 98,
       "hasPage": true
     },
     {
