@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-31T02:01:13.255Z",
+  "syncedAt": "2026-12-31T09:40:38.542Z",
   "totalModels": 319,
   "featuredModels": 48,
   "providersCount": 54,
-  "modelsWithExactCache": 232,
+  "modelsWithExactCache": 231,
   "modelsWithLongContextCliff": 48,
   "snapshotDaysTracked": 19,
   "cheapestModel": {
@@ -177,6 +177,16 @@
     ],
     "priceDrops": [
       {
+        "id": "google/gemma-4-31b-it",
+        "slug": "google-gemma-4-31b-it",
+        "name": "Gemma 4 31B",
+        "provider": "Google",
+        "oldBlended": 0.25,
+        "newBlended": 0.0688,
+        "dropPct": 72,
+        "sinceDate": "2026-12-13"
+      },
+      {
         "id": "deepseek/deepseek-v4.1-flash-1017",
         "slug": "deepseek-deepseek-v4-1-flash-1017",
         "name": "DeepSeek V4.1 Flash 1017",
@@ -184,16 +194,6 @@
         "oldBlended": 0.2625,
         "newBlended": 0.105,
         "dropPct": 60,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "google/gemma-4-31b-it",
-        "slug": "google-gemma-4-31b-it",
-        "name": "Gemma 4 31B",
-        "provider": "Google",
-        "oldBlended": 0.25,
-        "newBlended": 0.1018,
-        "dropPct": 59,
         "sinceDate": "2026-12-13"
       },
       {
@@ -247,6 +247,16 @@
         "sinceDate": "2026-12-13"
       },
       {
+        "id": "google/gemma-4-26b-a4b-it",
+        "slug": "google-gemma-4-26b-a4b-it",
+        "name": "Gemma 4 26B A4B",
+        "provider": "Google",
+        "oldBlended": 0.1013,
+        "newBlended": 0.0548,
+        "dropPct": 46,
+        "sinceDate": "2026-12-13"
+      },
+      {
         "id": "z-ai/glm-5",
         "slug": "z-ai-glm-5",
         "name": "GLM 5",
@@ -264,16 +274,6 @@
         "oldBlended": 0.1575,
         "newBlended": 0.0975,
         "dropPct": 38,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "google/gemma-3-4b-it",
-        "slug": "google-gemma-3-4b-it",
-        "name": "Gemma 3 4B",
-        "provider": "Google",
-        "oldBlended": 0.0625,
-        "newBlended": 0.0425,
-        "dropPct": 32,
         "sinceDate": "2026-12-13"
       }
     ]
