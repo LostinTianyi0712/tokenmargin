@@ -1,31 +1,31 @@
 {
-  "syncedAt": "2027-01-01T02:01:20.261Z",
+  "syncedAt": "2027-01-01T09:58:26.648Z",
   "totalModels": 317,
   "featuredModels": 48,
   "providersCount": 53,
-  "modelsWithExactCache": 230,
+  "modelsWithExactCache": 228,
   "modelsWithLongContextCliff": 48,
   "snapshotDaysTracked": 20,
   "cheapestModel": {
-    "id": "mistralai/mistral-nemo",
-    "slug": "mistralai-mistral-nemo",
-    "providerKey": "mistralai",
-    "provider": "Mistral",
-    "name": "Mistral Nemo",
-    "fullName": "Mistral: Mistral Nemo",
-    "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
+    "id": "meta-llama/llama-3.1-8b-instruct",
+    "slug": "meta-llama-llama-3-1-8b-instruct",
+    "providerKey": "meta-llama",
+    "provider": "Meta",
+    "name": "Llama 3.1 8B Instruct",
+    "fullName": "Meta: Llama 3.1 8B Instruct",
+    "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
     "contextLength": 131072,
-    "created": 1721347200,
-    "inputPer1M": 0.029,
-    "outputPer1M": 0.03,
-    "blendedPer1M": 0.0293,
+    "created": 1721692800,
+    "inputPer1M": 0.02,
+    "outputPer1M": 0.04,
+    "blendedPer1M": 0.025,
     "tier": "ultra-value",
     "hasExactCache": false,
     "cacheReadPer1M": null,
     "cacheDiscountPct": null,
     "hasExactBatch": false,
-    "batchInputPer1M": 0.0145,
-    "batchOutputPer1M": 0.015,
+    "batchInputPer1M": 0.01,
+    "batchOutputPer1M": 0.02,
     "longContextWarning": null,
     "webSearchPerReq": null,
     "isPriorityProvider": true
@@ -82,7 +82,7 @@
   ],
   "diff": {
     "newModelsCount": 15,
-    "priceDropsCount": 14,
+    "priceDropsCount": 15,
     "newModels": [
       {
         "id": "moonshotai/kimi-k3.2-flash",
@@ -182,8 +182,8 @@
         "name": "Gemma 4 31B",
         "provider": "Google",
         "oldBlended": 0.25,
-        "newBlended": 0.0922,
-        "dropPct": 63,
+        "newBlended": 0.0688,
+        "dropPct": 72,
         "sinceDate": "2026-12-13"
       },
       {
@@ -207,6 +207,26 @@
         "sinceDate": "2026-12-13"
       },
       {
+        "id": "meta-llama/llama-3.1-8b-instruct",
+        "slug": "meta-llama-llama-3-1-8b-instruct",
+        "name": "Llama 3.1 8B Instruct",
+        "provider": "Meta",
+        "oldBlended": 0.0575,
+        "newBlended": 0.025,
+        "dropPct": 57,
+        "sinceDate": "2026-12-13"
+      },
+      {
+        "id": "openai/gpt-oss-safeguard-20b",
+        "slug": "openai-gpt-oss-safeguard-20b",
+        "name": "gpt-oss-safeguard-20b",
+        "provider": "OpenAI",
+        "oldBlended": 0.2175,
+        "newBlended": 0.1025,
+        "dropPct": 53,
+        "sinceDate": "2026-12-13"
+      },
+      {
         "id": "qwen/qwen3-coder-30b-a3b-instruct",
         "slug": "qwen-qwen3-coder-30b-a3b-instruct",
         "name": "Qwen3 Coder 30B A3B Instruct",
@@ -227,16 +247,6 @@
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "google/gemma-4-26b-a4b-it",
-        "slug": "google-gemma-4-26b-a4b-it",
-        "name": "Gemma 4 26B A4B",
-        "provider": "Google",
-        "oldBlended": 0.1013,
-        "newBlended": 0.0548,
-        "dropPct": 46,
-        "sinceDate": "2026-12-13"
-      },
-      {
         "id": "z-ai/glm-5",
         "slug": "z-ai-glm-5",
         "name": "GLM 5",
@@ -244,16 +254,6 @@
         "oldBlended": 1.55,
         "newBlended": 0.93,
         "dropPct": 40,
-        "sinceDate": "2026-12-13"
-      },
-      {
-        "id": "deepseek/deepseek-v4.1-flash",
-        "slug": "deepseek-deepseek-v4-1-flash",
-        "name": "DeepSeek V4.1 Flash",
-        "provider": "DeepSeek",
-        "oldBlended": 0.1575,
-        "newBlended": 0.0975,
-        "dropPct": 38,
         "sinceDate": "2026-12-13"
       },
       {
