@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-31T02:01:13.255Z",
-  "snapshotDaysTracked": 19,
+  "updatedAt": "2027-01-01T02:01:20.261Z",
+  "snapshotDaysTracked": 20,
   "firstSnapshotDate": "2026-12-13",
-  "latestSnapshotDate": "2026-12-31",
+  "latestSnapshotDate": "2027-01-01",
   "comparedAgainstDate": "2026-12-13",
   "tierStats": [
     {
       "tier": "ultra-value",
-      "count": 91,
-      "min": 0.025,
+      "count": 90,
+      "min": 0.0293,
       "median": 0.13,
       "max": 0.29
     },
     {
       "tier": "value",
-      "count": 96,
+      "count": 94,
       "min": 0.3,
-      "median": 0.59,
+      "median": 0.585,
       "max": 1.15
     },
     {
       "tier": "balanced",
-      "count": 78,
+      "count": 79,
       "min": 1.2,
       "median": 3,
       "max": 4.375
@@ -36,6 +36,16 @@
   ],
   "priceDrops": [
     {
+      "id": "google/gemma-4-31b-it",
+      "slug": "google-gemma-4-31b-it",
+      "name": "Gemma 4 31B",
+      "provider": "Google",
+      "oldBlended": 0.25,
+      "newBlended": 0.0922,
+      "dropPct": 63,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "slug": "deepseek-deepseek-v4-1-flash-1017",
       "name": "DeepSeek V4.1 Flash 1017",
@@ -46,16 +56,6 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "google/gemma-4-31b-it",
-      "slug": "google-gemma-4-31b-it",
-      "name": "Gemma 4 31B",
-      "provider": "Google",
-      "oldBlended": 0.25,
-      "newBlended": 0.1018,
-      "dropPct": 59,
-      "sinceDate": "2026-12-13"
-    },
-    {
       "id": "thinkingmachines/inkling-2-mini",
       "slug": "thinkingmachines-inkling-2-mini",
       "name": "Inkling 2 Mini",
@@ -63,26 +63,6 @@
       "oldBlended": 0.105,
       "newBlended": 0.0433,
       "dropPct": 59,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "reflection/beam-1.0-501b-a23b",
-      "slug": "reflection-beam-1-0-501b-a23b",
-      "name": "Beam 1.0 501B A23B",
-      "provider": "Reflection",
-      "oldBlended": 0.475,
-      "newBlended": 0.1938,
-      "dropPct": 59,
-      "sinceDate": "2026-12-13"
-    },
-    {
-      "id": "meta-llama/llama-3.1-8b-instruct",
-      "slug": "meta-llama-llama-3-1-8b-instruct",
-      "name": "Llama 3.1 8B Instruct",
-      "provider": "Meta",
-      "oldBlended": 0.0575,
-      "newBlended": 0.025,
-      "dropPct": 57,
       "sinceDate": "2026-12-13"
     },
     {
@@ -106,6 +86,16 @@
       "sinceDate": "2026-12-13"
     },
     {
+      "id": "google/gemma-4-26b-a4b-it",
+      "slug": "google-gemma-4-26b-a4b-it",
+      "name": "Gemma 4 26B A4B",
+      "provider": "Google",
+      "oldBlended": 0.1013,
+      "newBlended": 0.0548,
+      "dropPct": 46,
+      "sinceDate": "2026-12-13"
+    },
+    {
       "id": "z-ai/glm-5",
       "slug": "z-ai-glm-5",
       "name": "GLM 5",
@@ -123,6 +113,16 @@
       "oldBlended": 0.1575,
       "newBlended": 0.0975,
       "dropPct": 38,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "qwen/qwen3.5-27b",
+      "slug": "qwen-qwen3-5-27b",
+      "name": "Qwen3.5-27B",
+      "provider": "Qwen",
+      "oldBlended": 0.845,
+      "newBlended": 0.5363,
+      "dropPct": 37,
       "sinceDate": "2026-12-13"
     },
     {
@@ -156,16 +156,6 @@
       "sinceDate": "2026-12-13"
     },
     {
-      "id": "google/gemma-4-26b-a4b-it",
-      "slug": "google-gemma-4-26b-a4b-it",
-      "name": "Gemma 4 26B A4B",
-      "provider": "Google",
-      "oldBlended": 0.1013,
-      "newBlended": 0.0894,
-      "dropPct": 12,
-      "sinceDate": "2026-12-13"
-    },
-    {
       "id": "deepseek/deepseek-v3.2",
       "slug": "deepseek-deepseek-v3-2",
       "name": "DeepSeek V3.2",
@@ -174,19 +164,19 @@
       "newBlended": 0.29,
       "dropPct": 8,
       "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "reflection/beam-1.0-501b-a23b",
+      "slug": "reflection-beam-1-0-501b-a23b",
+      "name": "Beam 1.0 501B A23B",
+      "provider": "Reflection",
+      "oldBlended": 0.475,
+      "newBlended": 0.445,
+      "dropPct": 6,
+      "sinceDate": "2026-12-13"
     }
   ],
   "priceIncreases": [
-    {
-      "id": "qwen/qwen4-35b-a3b",
-      "slug": "qwen-qwen4-35b-a3b",
-      "name": "Qwen4 35B A3B",
-      "provider": "Qwen",
-      "oldBlended": 0.054,
-      "newBlended": 0.135,
-      "risePct": 150,
-      "sinceDate": "2026-12-13"
-    },
     {
       "id": "z-ai/glm-5.3",
       "slug": "z-ai-glm-5-3",
@@ -243,8 +233,8 @@
       "name": "Qwen3.6 27B",
       "provider": "Qwen",
       "oldBlended": 0.7943,
-      "newBlended": 1.138,
-      "risePct": 43,
+      "newBlended": 1.04,
+      "risePct": 31,
       "sinceDate": "2026-12-13"
     },
     {
@@ -253,8 +243,8 @@
       "name": "DeepSeek V4 Pro 0423",
       "provider": "DeepSeek",
       "oldBlended": 1.044,
-      "newBlended": 1.1,
-      "risePct": 5,
+      "newBlended": 1.625,
+      "risePct": 56,
       "sinceDate": "2026-12-13"
     },
     {
@@ -325,6 +315,16 @@
       "oldBlended": 0.0175,
       "newBlended": 0.0525,
       "risePct": 200,
+      "sinceDate": "2026-12-13"
+    },
+    {
+      "id": "radixark/daisyrose-27b",
+      "slug": "radixark-daisyrose-27b",
+      "name": "DaisyRose 27B",
+      "provider": "Radixark",
+      "oldBlended": 0.5813,
+      "newBlended": 0.775,
+      "risePct": 33,
       "sinceDate": "2026-12-13"
     }
   ],
@@ -406,9 +406,9 @@
       "slug": "deepseek-deepseek-v4-1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
-      "blendedPer1M": 0.525,
-      "inputPer1M": 0.3,
-      "outputPer1M": 1.2
+      "blendedPer1M": 0.2625,
+      "inputPer1M": 0.15,
+      "outputPer1M": 0.6
     },
     {
       "id": "meta/muse-ember-1.1",
@@ -628,9 +628,9 @@
       "provider": "DeepSeek",
       "name": "DeepSeek V4.1 Flash 1214",
       "createdDate": "2026-12-14",
-      "inputPer1M": 0.3,
-      "outputPer1M": 1.2,
-      "blendedPer1M": 0.525,
+      "inputPer1M": 0.15,
+      "outputPer1M": 0.6,
+      "blendedPer1M": 0.2625,
       "cacheDiscountPct": 98,
       "hasPage": true
     },
