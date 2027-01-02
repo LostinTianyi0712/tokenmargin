@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2027-01-01T02:01:20.261Z",
-  "totalModels": 317,
+  "syncedAt": "2027-01-02T02:01:18.970Z",
+  "totalModels": 318,
   "featuredModels": 48,
-  "providersCount": 53,
-  "modelsWithExactCache": 230,
+  "providersCount": 54,
+  "modelsWithExactCache": 232,
   "modelsWithLongContextCliff": 48,
-  "snapshotDaysTracked": 20,
+  "snapshotDaysTracked": 21,
   "cheapestModel": {
     "id": "mistralai/mistral-nemo",
     "slug": "mistralai-mistral-nemo",
@@ -81,7 +81,7 @@
     }
   ],
   "diff": {
-    "newModelsCount": 15,
+    "newModelsCount": 16,
     "priceDropsCount": 14,
     "newModels": [
       {
@@ -143,18 +143,18 @@
         "slug": "mistralai-mistral-5-flash",
         "name": "Mistral 5 Flash",
         "provider": "Mistral",
-        "blendedPer1M": 0.123,
-        "inputPer1M": 0.084,
-        "outputPer1M": 0.24
+        "blendedPer1M": 0.246,
+        "inputPer1M": 0.168,
+        "outputPer1M": 0.48
       },
       {
         "id": "mistralai/mistral-5-nano",
         "slug": "mistralai-mistral-5-nano",
         "name": "Mistral 5 Nano",
         "provider": "Mistral",
-        "blendedPer1M": 0.0615,
-        "inputPer1M": 0.042,
-        "outputPer1M": 0.12
+        "blendedPer1M": 0.123,
+        "inputPer1M": 0.084,
+        "outputPer1M": 0.24
       },
       {
         "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -207,12 +207,12 @@
         "sinceDate": "2026-12-13"
       },
       {
-        "id": "qwen/qwen3-coder-30b-a3b-instruct",
-        "slug": "qwen-qwen3-coder-30b-a3b-instruct",
-        "name": "Qwen3 Coder 30B A3B Instruct",
-        "provider": "Qwen",
-        "oldBlended": 0.2625,
-        "newBlended": 0.1225,
+        "id": "openai/gpt-oss-safeguard-20b",
+        "slug": "openai-gpt-oss-safeguard-20b",
+        "name": "gpt-oss-safeguard-20b",
+        "provider": "OpenAI",
+        "oldBlended": 0.2175,
+        "newBlended": 0.1025,
         "dropPct": 53,
         "sinceDate": "2026-12-13"
       },
